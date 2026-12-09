@@ -1,0 +1,502 @@
+{
+  "app_name": "ClipNova Monitor",
+  "version": "6.0.0",
+  "generated_at": "2026-12-09T20:21:24+00:00",
+  "timezone": "America/Santiago",
+  "totals": {
+    "subscribers": 7,
+    "views": 2746,
+    "videos": 16,
+    "best_tier1_pct": 10.42,
+    "best_tier2_pct": 0.22,
+    "daily_quota": 5
+  },
+  "channels": [
+    {
+      "key": "shorts",
+      "connected": true,
+      "title": "ClipNova Shorts",
+      "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
+      "subscribers": 4,
+      "views": 2239,
+      "videos_count": 8,
+      "shorts_count": 5,
+      "long_count": 3,
+      "uploads_90d": 8,
+      "shorts_views_90d": 4313,
+      "watch_hours_est_365d": 1.4,
+      "total_likes": 70,
+      "total_comments": 0,
+      "avg_views_per_video": 279.9,
+      "like_rate_pct": 1.61,
+      "monetization": {
+        "tier1_fan_funding": {
+          "overall_pct": 10.42,
+          "subs_pct": 0.8,
+          "subs_target": 500,
+          "shorts_pct": 0.14,
+          "shorts_target": 3000000,
+          "hours_pct": 0.05,
+          "hours_target": 3000,
+          "uploads_pct": 100.0,
+          "uploads_target": 3
+        },
+        "tier2_adsense": {
+          "overall_pct": 0.22,
+          "subs_pct": 0.4,
+          "subs_target": 1000,
+          "shorts_pct": 0.04,
+          "shorts_target": 10000000,
+          "hours_pct": 0.04,
+          "hours_target": 4000
+        }
+      }
+    },
+    {
+      "key": "politics",
+      "connected": true,
+      "title": "Clipnova politic",
+      "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
+      "subscribers": 3,
+      "views": 507,
+      "videos_count": 8,
+      "shorts_count": 4,
+      "long_count": 4,
+      "uploads_90d": 8,
+      "shorts_views_90d": 685,
+      "watch_hours_est_365d": 1.3,
+      "total_likes": 20,
+      "total_comments": 4,
+      "avg_views_per_video": 63.4,
+      "like_rate_pct": 2.77,
+      "monetization": {
+        "tier1_fan_funding": {
+          "overall_pct": 10.29,
+          "subs_pct": 0.6,
+          "subs_target": 500,
+          "shorts_pct": 0.02,
+          "shorts_target": 3000000,
+          "hours_pct": 0.04,
+          "hours_target": 3000,
+          "uploads_pct": 100.0,
+          "uploads_target": 3
+        },
+        "tier2_adsense": {
+          "overall_pct": 0.16,
+          "subs_pct": 0.3,
+          "subs_target": 1000,
+          "shorts_pct": 0.01,
+          "shorts_target": 10000000,
+          "hours_pct": 0.03,
+          "hours_target": 4000
+        }
+      }
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "AusVH78-8Nw",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "Cuenta de la luz en Chile: causas de las alzas y proyecciones tarifarias",
+      "published_at": "2026-12-09T19:15:35Z",
+      "views": 27,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 67,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/AusVH78-8Nw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/AusVH78-8Nw",
+      "audit_score": 97,
+      "vision_score": 83
+    },
+    {
+      "video_id": "GhvKT_G02P0",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Por qué las ventanas de los aviones tienen un agujero?",
+      "published_at": "2026-12-09T18:15:30Z",
+      "views": 481,
+      "likes": 10,
+      "comments": 0,
+      "duration_seconds": 33,
+      "format": "Short",
+      "like_rate_pct": 2.1,
+      "thumbnail": "https://i.ytimg.com/vi/GhvKT_G02P0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/GhvKT_G02P0",
+      "audit_score": 100,
+      "vision_score": null
+    },
+    {
+      "video_id": "8Je7YMHH16A",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "Presupuesto 2027: El primer erario fiscal de la administración Kast bajo la lupa del TC",
+      "published_at": "2026-12-09T17:33:45Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 430,
+      "format": "16:9 Largo",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/8Je7YMHH16A/hqdefault.jpg",
+      "url": "https://youtu.be/8Je7YMHH16A",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "c7VdC2VgMm4",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "La trampa oculta del CAE en Chile",
+      "published_at": "2026-12-09T16:59:30Z",
+      "views": 725,
+      "likes": 17,
+      "comments": 0,
+      "duration_seconds": 46,
+      "format": "Short",
+      "like_rate_pct": 2.3,
+      "thumbnail": "https://i.ytimg.com/vi/c7VdC2VgMm4/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/c7VdC2VgMm4",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "QefvF2SEWB0",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
+      "published_at": "2026-12-09T16:02:18Z",
+      "views": 186,
+      "likes": 4,
+      "comments": 1,
+      "duration_seconds": 85,
+      "format": "Short",
+      "like_rate_pct": 2.2,
+      "thumbnail": "https://i.ytimg.com/vi/QefvF2SEWB0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/QefvF2SEWB0",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "HHqNQVLy8CU",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "La ruta del cobro: Radiografía al plan fiscal del CAE y su crisis judicial",
+      "published_at": "2026-12-09T15:41:38Z",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 304,
+      "format": "16:9 Largo",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/HHqNQVLy8CU/hqdefault.jpg",
+      "url": "https://youtu.be/HHqNQVLy8CU",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "DSGg7m8yfH8",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "Sobrevivió a dos bombas atómicas",
+      "published_at": "2026-12-09T14:41:50Z",
+      "views": 874,
+      "likes": 8,
+      "comments": 0,
+      "duration_seconds": 44,
+      "format": "Short",
+      "like_rate_pct": 0.9,
+      "thumbnail": "https://i.ytimg.com/vi/DSGg7m8yfH8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/DSGg7m8yfH8",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "RDgyX3hxNKU",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¡Robaron Londres con un queso!",
+      "published_at": "2026-12-08T23:50:07Z",
+      "views": 1144,
+      "likes": 12,
+      "comments": 0,
+      "duration_seconds": 38,
+      "format": "Short",
+      "like_rate_pct": 1.0,
+      "thumbnail": "https://i.ytimg.com/vi/RDgyX3hxNKU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/RDgyX3hxNKU",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "UMXagutX8as",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "El accidente de chicle que creó el caucho sintético",
+      "published_at": "2026-12-08T23:50:02Z",
+      "views": 1089,
+      "likes": 16,
+      "comments": 0,
+      "duration_seconds": 45,
+      "format": "Short",
+      "like_rate_pct": 1.5,
+      "thumbnail": "https://i.ytimg.com/vi/UMXagutX8as/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/UMXagutX8as",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "xmcqDggSld0",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "Petróleo desbocado y plan fiscal: El choque que sacude a La Moneda",
+      "published_at": "2026-12-08T23:44:50Z",
+      "views": 105,
+      "likes": 4,
+      "comments": 0,
+      "duration_seconds": 122,
+      "format": "Short",
+      "like_rate_pct": 3.8,
+      "thumbnail": "https://i.ytimg.com/vi/xmcqDggSld0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/xmcqDggSld0",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "F-45epRLuQ0",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "La batalla por el subsuelo: El proyecto de tierras raras en Penco",
+      "published_at": "2026-12-07T21:08:51Z",
+      "views": 367,
+      "likes": 8,
+      "comments": 1,
+      "duration_seconds": 122,
+      "format": "Short",
+      "like_rate_pct": 2.2,
+      "thumbnail": "https://i.ytimg.com/vi/F-45epRLuQ0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/F-45epRLuQ0",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "N-evwQ_pAU0",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "La ruta fatal: claves y pistas tras la muerte de Maximiliano Rosas",
+      "published_at": "2026-12-07T20:23:18Z",
+      "views": 17,
+      "likes": 2,
+      "comments": 1,
+      "duration_seconds": 250,
+      "format": "16:9 Largo",
+      "like_rate_pct": 11.8,
+      "thumbnail": "https://i.ytimg.com/vi/N-evwQ_pAU0/hqdefault.jpg",
+      "url": "https://youtu.be/N-evwQ_pAU0",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "tAACe_ublB0",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "La salida de Iván Poduje del Minvu: pugnas internas, despidos y el detonante final",
+      "published_at": "2026-12-07T17:33:36Z",
+      "views": 19,
+      "likes": 2,
+      "comments": 1,
+      "duration_seconds": 274,
+      "format": "16:9 Largo",
+      "like_rate_pct": 10.5,
+      "thumbnail": "https://i.ytimg.com/vi/tAACe_ublB0/hqdefault.jpg",
+      "url": "https://youtu.be/tAACe_ublB0",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "bluDnHEF8T4",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "Melodía y las Patitas · Cap. 2: Melodía y las Patitas: El baile de las mariposas",
+      "published_at": "2026-12-03T03:00:08Z",
+      "views": 6,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 290,
+      "format": "16:9 Largo",
+      "like_rate_pct": 16.7,
+      "thumbnail": "https://i.ytimg.com/vi/bluDnHEF8T4/hqdefault.jpg",
+      "url": "https://youtu.be/bluDnHEF8T4",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "zu03D0HccNk",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "Melodía y las Patitas · Cap. 3: Melodía y las Patitas - Capítulo 3: El Bosque de las Hojas Mágicas",
+      "published_at": "2026-12-02T11:37:36Z",
+      "views": 2,
+      "likes": 1,
+      "comments": 0,
+      "duration_seconds": 327,
+      "format": "16:9 Largo",
+      "like_rate_pct": 50.0,
+      "thumbnail": "https://i.ytimg.com/vi/zu03D0HccNk/hqdefault.jpg",
+      "url": "https://youtu.be/zu03D0HccNk",
+      "audit_score": null,
+      "vision_score": null
+    },
+    {
+      "video_id": "6OxCQ17e5oI",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "Misu y los Exploradores de Curiosidades · Cap. 1: La Pequeña Caja Musical",
+      "published_at": "2026-12-02T11:37:29Z",
+      "views": 36,
+      "likes": 5,
+      "comments": 0,
+      "duration_seconds": 249,
+      "format": "16:9 Largo",
+      "like_rate_pct": 13.9,
+      "thumbnail": "https://i.ytimg.com/vi/6OxCQ17e5oI/hqdefault.jpg",
+      "url": "https://youtu.be/6OxCQ17e5oI",
+      "audit_score": null,
+      "vision_score": null
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "Fuerte",
+      "category": "Contenido Ganador",
+      "title": "Replica el ángulo de tu video top (1.144 vistas)",
+      "detail": "'¡Robaron Londres con un queso!' en ClipNova Shorts lidera tus vistas. Crea una parte 2 o un tema hermano con el mismo gancho visual en los primeros 2 segundos."
+    },
+    {
+      "priority": "Alta",
+      "category": "Suscriptores YPP",
+      "title": "Activa un CTA de suscripción en el segundo 85% del video",
+      "detail": "Llevas 7 suscriptores combinados. Añadir una pregunta abierta al final del guion ('¿Conocías este dato? Comenta abajo y suscríbete') suele duplicar la conversión de vistas a suscriptores."
+    },
+    {
+      "priority": "Media",
+      "category": "Retención y Likes",
+      "title": "Sube la tasa de likes en ClipNova Shorts, Clipnova politic",
+      "detail": "Cuando la tasa de likes está bajo 3%, prueba ganchos de intriga con cifra concreta en el primer segundo y fija un comentario provocador en YouTube apenas se publique el video."
+    },
+    {
+      "priority": "Óptimo",
+      "category": "Fábrica 24/7 + Vision Gate v6.0",
+      "title": "Cola saludable en la nube: 20 Curiosidades y 13 Política listos",
+      "detail": "La fábrica en GitHub Actions publica 5 videos/día con PC apagado y renueva el banco cada lunes a las 08:00 AM. Mantén la constancia durante 30 días continuos (150 videos) para que el algoritmo consolide audiencia fija."
+    },
+    {
+      "priority": "Media",
+      "category": "CTR y Búsqueda",
+      "title": "Usa títulos bajo 58 caracteres con contraste o pregunta",
+      "detail": "En celular los títulos largos se cortan. Prioriza fórmulas como 'Por qué...', 'El error que...' o cifras en pesos/dólares para disparar el CTR en el feed de inicio y Shorts."
+    }
+  ],
+  "schedule": [
+    {
+      "slot": "curiosidades_1",
+      "hour": "09:00",
+      "channel": "ClipNova Shorts",
+      "aspect_ratio": "9:16",
+      "label": "Short Curiosidades Mañana (Ciencia / Ingeniería)"
+    },
+    {
+      "slot": "politica_1",
+      "hour": "12:30",
+      "channel": "Clipnova politic",
+      "aspect_ratio": "9:16",
+      "label": "Flash Político Mediodía (9:16 Contingencia)"
+    },
+    {
+      "slot": "curiosidades_2",
+      "hour": "15:30",
+      "channel": "ClipNova Shorts",
+      "aspect_ratio": "9:16",
+      "label": "Short Curiosidades Tarde (Historia / Misterios)"
+    },
+    {
+      "slot": "politica_2",
+      "hour": "19:00",
+      "channel": "Clipnova politic",
+      "aspect_ratio": "16:9",
+      "label": "Dossier Político Estelar (16:9 Horizontal Alto RPM)"
+    },
+    {
+      "slot": "curiosidades_3",
+      "hour": "21:30",
+      "channel": "ClipNova Shorts",
+      "aspect_ratio": "9:16",
+      "label": "Short Curiosidades Noche (Psicología / Datos Virales)"
+    }
+  ],
+  "upcoming_ideas": [
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "La guerra real de 1932 en Australia donde un ejército perdió contra pájaros emúes",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Por qué los barcos de 100 mil toneladas de acero flotan y no se hunden",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Qué le pasa a tu cerebro si pasas 72 horas sin dormir",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Cómo un error de 10 segundos y un chocolate derretido crearon el microondas",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Por qué las tapas de alcantarilla son redondas y casi nunca cuadradas",
+      "format": "9:16"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Presupuesto 2027 en Chile: dónde se van los 25 mil millones de dólares de deuda y fallo del TC",
+      "format": "16:9"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Litio y tierras raras en Chile: la disputa geopolítica entre Estados Unidos y China",
+      "format": "16:9"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Banco Central de Chile: inflación, tasa de interés y dólar hoy explicados en simple",
+      "format": "9:16"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Reforma de pensiones en Chile: qué cambia realmente en la liquidación de sueldo",
+      "format": "16:9"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Permisología en Chile: los proyectos millonarios trabados y su impacto en el empleo",
+      "format": "9:16"
+    }
+  ],
+  "cloud_actions_url": "https://github.com/joanfloresaez/clipnova-studio-fabrica/actions"
+}

@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ClipNova" />
+  <title>ClipNova Monitor · YouTube 24/7</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #1b2742;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --lime: #c6f94d;
+      --gold: #f2b705;
+      --sky: #38bdf8;
+      --rose: #fb7185;
+      --emerald: #34d399;
+      --radius: 18px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bot: env(safe-area-inset-bottom, 0px);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      min-height: 100dvh; overscroll-behavior-y: contain;
+    }
+    .app-shell {
+      max-width: 540px; margin: 0 auto;
+      padding: calc(14px + var(--safe-top)) 16px calc(92px + var(--safe-bot));
+    }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand img {
+      width: 40px; height: 40px; border-radius: 12px;
+      border: 1.5px solid rgba(198,249,77,.55);
+    }
+    .brand h1 { font-size: 17px; margin: 0; font-weight: 800; letter-spacing: -0.2px; }
+    .brand small { display: block; font-size: 11px; color: var(--muted); }
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+    .icon-btn {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      border-radius: 12px; padding: 8px 11px; font-size: 12px; font-weight: 700;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .icon-btn.accent { background: var(--lime); color: #0b1120; border-color: var(--lime); }
+    .icon-btn:active { transform: scale(0.96); }
+
+    .install-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 12px;
+      background: linear-gradient(135deg, rgba(198,249,77,.16), rgba(56,189,248,.12));
+      border: 1px solid rgba(198,249,77,.35); border-radius: var(--radius);
+      padding: 12px 14px; margin-bottom: 14px;
+    }
+    .install-banner.show { display: flex; }
+    .install-banner p { margin: 0; font-size: 12.5px; line-height: 1.35; }
+    .install-banner strong { color: var(--lime); }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 15px; margin-bottom: 13px;
+    }
+    .card-title {
+      font-size: 12px; text-transform: uppercase; letter-spacing: 0.7px;
+      color: var(--muted); font-weight: 700; margin: 0 0 10px; display: flex;
+      justify-content: space-between; align-items: center;
+    }
+
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 13px;
+    }
+    .kpi {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px;
+    }
+    .kpi .lbl { font-size: 11px; color: var(--muted); font-weight: 600; }
+    .kpi .val { font-size: 24px; font-weight: 900; margin-top: 4px; letter-spacing: -0.5px; }
+    .kpi .sub { font-size: 11px; color: var(--emerald); margin-top: 3px; font-weight: 600; }
+
+    .next-slot {
+      background: linear-gradient(135deg, #16233d, #101b30);
+      border: 1px solid rgba(242,183,5,.32);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 800;
+      padding: 4px 9px; border-radius: 999px; background: rgba(198,249,77,.15); color: var(--lime);
+    }
+    .pill.gold { background: rgba(242,183,5,.16); color: var(--gold); }
+    .pill.sky { background: rgba(56,189,248,.16); color: var(--sky); }
+    .pill.rose { background: rgba(251,113,133,.16); color: var(--rose); }
+
+    .channel-row {
+      display: flex; flex-direction: column; gap: 10px;
+      background: var(--surface-2); border-radius: 14px; padding: 13px; margin-bottom: 10px;
+      border: 1px solid var(--border);
+    }
+    .channel-head { display: flex; justify-content: space-between; align-items: center; }
+    .channel-name { font-weight: 800; font-size: 15px; }
+    .mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; }
+    .mini-stats div { background: rgba(11,17,32,.55); border-radius: 10px; padding: 8px 6px; }
+    .mini-stats strong { display: block; font-size: 15px; }
+    .mini-stats span { font-size: 10.5px; color: var(--muted); }
+
+    .progress-wrap { margin-top: 8px; }
+    .progress-head { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 5px; }
+    .bar { height: 9px; border-radius: 999px; background: rgba(148,163,184,.18); overflow: hidden; }
+    .bar > i { display: block; height: 100%; border-radius: 999px; transition: width .5s ease; }
+
+    .ring-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 12px; }
+    .ring-box {
+      background: var(--surface-2); border-radius: 14px; padding: 14px 10px; text-align: center;
+      border: 1px solid var(--border);
+    }
+    .ring-box svg { width: 92px; height: 92px; transform: rotate(-90deg); }
+    .ring-pct { font-size: 18px; font-weight: 900; margin-top: -58px; margin-bottom: 34px; }
+    .ring-lbl { font-size: 11.5px; font-weight: 700; color: var(--text); }
+    .ring-sub { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+
+    .chips { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; }
+    .chip {
+      border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+      border-radius: 999px; padding: 7px 13px; font-size: 12px; font-weight: 700;
+      white-space: nowrap; cursor: pointer;
+    }
+    .chip.active { background: var(--lime); color: #0b1120; border-color: var(--lime); }
+
+    .video-item {
+      display: flex; gap: 11px; padding: 11px; border-radius: 15px;
+      background: var(--surface); border: 1px solid var(--border);
+      margin-bottom: 10px; text-decoration: none; color: inherit; align-items: center;
+    }
+    .video-thumb {
+      width: 96px; height: 64px; border-radius: 10px; object-fit: cover; flex-shrink: 0;
+      background: #0f172a;
+    }
+    .video-meta { flex: 1; min-width: 0; }
+    .video-title {
+      font-size: 13.5px; font-weight: 700; line-height: 1.28;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .video-sub {
+      font-size: 11.5px; color: var(--muted); margin-top: 5px;
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+
+    .rec-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-left: 4px solid var(--lime); border-radius: 14px; padding: 13px 14px; margin-bottom: 10px;
+    }
+    .rec-card.alta { border-left-color: var(--rose); }
+    .rec-card.media { border-left-color: var(--gold); }
+    .rec-card.fuerte { border-left-color: var(--sky); }
+    .rec-card h3 { margin: 6px 0 5px; font-size: 14.5px; line-height: 1.3; }
+    .rec-card p { margin: 0; font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+    .schedule-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 12.5px;
+    }
+    .schedule-row:last-child { border-bottom: none; }
+
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; animation: fadeIn .18s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+    .bottom-nav {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      background: rgba(11, 17, 32, 0.94); backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding: 8px 10px calc(8px + var(--safe-bot));
+    }
+    .bottom-nav-inner {
+      max-width: 540px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
+    }
+    .nav-btn {
+      background: none; border: none; color: var(--muted); padding: 6px 4px;
+      border-radius: 12px; cursor: pointer; display: flex; flex-direction: column;
+      align-items: center; gap: 3px; font-size: 11px; font-weight: 700;
+    }
+    .nav-btn .ico { font-size: 19px; line-height: 1; }
+    .nav-btn.active { color: var(--lime); background: rgba(198,249,77,.10); }
+
+    .muted-note { font-size: 11px; color: var(--muted); line-height: 1.45; }
+    .cloud-link {
+      display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 13px;
+      background: var(--surface-2); color: var(--sky); border: 1px solid rgba(56,189,248,.35);
+      border-radius: 13px; padding: 11px; margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="./icons/icon-192.png" alt="ClipNova" />
+        <div>
+          <h1>ClipNova Monitor</h1>
+          <small id="lastSync">Cargando métricas reales...</small>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="btnInstallTop" class="icon-btn accent" style="display:none;">📲 Instalar</button>
+        <button id="btnRefresh" class="icon-btn" title="Actualizar datos">🔄</button>
+      </div>
+    </header>
+
+    <div id="installBanner" class="install-banner">
+      <p><strong>Instala ClipNova en tu celular</strong> para abrirla en pantalla completa como app nativa.</p>
+      <button id="btnInstallBanner" class="icon-btn accent">Instalar</button>
+    </div>
+
+    <!-- TAB 1: RESUMEN -->
+    <section id="tab-home" class="tab-pane active">
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="lbl">Suscriptores Totales</div>
+          <div class="val" id="kSubs">—</div>
+          <div class="sub">Meta YPP: 500 / 1.000</div>
+        </div>
+        <div class="kpi">
+          <div class="lbl">Vistas Totales</div>
+          <div class="val" id="kViews">—</div>
+          <div class="sub" id="kVideos">— videos públicos</div>
+        </div>
+        <div class="kpi">
+          <div class="lbl">Avance Monetiz. N1</div>
+          <div class="val" id="kTier1" style="color:var(--lime);">—%</div>
+          <div class="sub">Membresías / Fan Funding</div>
+        </div>
+        <div class="kpi">
+          <div class="lbl">Avance AdSense N2</div>
+          <div class="val" id="kTier2" style="color:var(--gold);">—%</div>
+          <div class="sub">Ingresos por Anuncios</div>
+        </div>
+      </div>
+
+      <div class="card next-slot">
+        <div>
+          <span class="pill gold">⚡ FÁBRICA 24/7 EN LA NUBE</span>
+          <div style="font-size:14.5px;font-weight:800;margin-top:6px;" id="nextSlotTitle">Calculando próximo envío...</div>
+          <div class="muted-note" id="nextSlotSub">5 videos diarios automáticos (PC apagado)</div>
+        </div>
+        <div style="text-align:right;flex-shrink:0;">
+          <div style="font-size:20px;font-weight:900;color:var(--lime);" id="nextCountdown">--:--</div>
+          <div class="muted-note">Hora Chile</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>Tus Canales Conectados</span>
+          <span class="pill">v6.0 Vision QA</span>
+        </div>
+        <div id="channelsSummary"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>Últimos Videos Subidos</span><span id="homeVidCount"></span></div>
+        <div id="homeRecentVideos"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: MONETIZACIÓN -->
+    <section id="tab-money" class="tab-pane">
+      <div class="card">
+        <div class="card-title"><span>Progreso Real a Monetización YouTube (YPP)</span></div>
+        <p class="muted-note" style="margin-top:0;">
+          YouTube tiene 2 niveles: <strong>Nivel 1 (Fan Funding)</strong> pide 500 suscriptores + (3M vistas Shorts en 90 días o 3.000 h).
+          <strong>Nivel 2 (Anuncios AdSense)</strong> pide 1.000 suscriptores + (10M vistas Shorts en 90 días o 4.000 h).
+        </p>
+        <div id="monetizationContainer"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: VIDEOS Y COLA -->
+    <section id="tab-videos" class="tab-pane">
+      <div class="chips" id="videoFilters">
+        <button class="chip active" data-filter="all">Todos</button>
+        <button class="chip" data-filter="shorts">✨ ClipNova Shorts</button>
+        <button class="chip" data-filter="politics">🏛️ Clipnova politic</button>
+      </div>
+      <div id="videosList"></div>
+
+      <div class="card" style="margin-top:14px;">
+        <div class="card-title"><span>Próximos Temas en Cola (Nube)</span></div>
+        <div id="upcomingList"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>Horarios Automáticos (Chile)</span></div>
+        <div id="scheduleList"></div>
+        <a id="cloudActionsBtn" class="cloud-link" href="https://github.com/joanfloresaez/clipnova-studio-fabrica/actions" target="_blank" rel="noopener">
+          ☁️ Abrir Fábrica en GitHub Actions
+        </a>
+      </div>
+    </section>
+
+    <!-- TAB 4: MEJORAS IA -->
+    <section id="tab-recs" class="tab-pane">
+      <div class="card">
+        <div class="card-title"><span>Plan de Mejoras Recomendadas (IA)</span><span class="pill sky">En vivo</span></div>
+        <p class="muted-note" style="margin-top:0;">
+          Diagnóstico automático calculado sobre tus vistas, likes, formatos y avance hacia monetización en ambos canales.
+        </p>
+      </div>
+      <div id="recsList"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="bottom-nav-inner">
+      <button class="nav-btn active" data-tab="home"><span class="ico">📊</span><span>Resumen</span></button>
+      <button class="nav-btn" data-tab="money"><span class="ico">💰</span><span>Monetizar</span></button>
+      <button class="nav-btn" data-tab="videos"><span class="ico">🎬</span><span>Videos</span></button>
+      <button class="nav-btn" data-tab="recs"><span class="ico">🚀</span><span>Mejoras</span></button>
+    </div>
+  </nav>
+
+  <script>
+    const fmt = (n) => new Intl.NumberFormat("es-CL").format(Number(n || 0));
+    let appData = null;
+    let videoFilter = "all";
+    let deferredPrompt = null;
+
+    // Navegación inferior
+    document.querySelectorAll(".nav-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".tab-pane").forEach((p) => p.classList.toggle("active", p.id === `tab-${target}`));
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    // Filtros de videos
+    document.querySelectorAll("#videoFilters .chip").forEach((ch) => {
+      ch.addEventListener("click", () => {
+        videoFilter = ch.dataset.filter;
+        document.querySelectorAll("#videoFilters .chip").forEach((c) => c.classList.toggle("active", c === ch));
+        renderVideos();
+      });
+    });
+
+    // Instalación PWA (Android / Chrome)
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      document.getElementById("installBanner").classList.add("show");
+      document.getElementById("btnInstallTop").style.display = "inline-flex";
+    });
+    async function triggerInstall() {
+      if (!deferredPrompt) {
+        alert("En iPhone (Safari): toca Compartir (⬆️) y luego 'Agregar a pantalla de inicio'.\nEn Android (Chrome): toca menú (⋮) -> 'Instalar aplicación'.");
+        return;
+      }
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      document.getElementById("installBanner").classList.remove("show");
+      document.getElementById("btnInstallTop").style.display = "none";
+    }
+    document.getElementById("btnInstallTop").addEventListener("click", triggerInstall);
+    document.getElementById("btnInstallBanner").addEventListener("click", triggerInstall);
+
+    function ringSvg(pct, color) {
+      const r = 38, c = 2 * Math.PI * r;
+      const clamped = Math.max(0, Math.min(100, Number(pct || 0)));
+      const off = c - (clamped / 100) * c;
+      return `
+        <svg viewBox="0 0 92 92">
+          <circle cx="46" cy="46" r="${r}" fill="none" stroke="rgba(148,163,184,.18)" stroke-width="8"></circle>
+          <circle cx="46" cy="46" r="${r}" fill="none" stroke="${color}" stroke-width="8" stroke-linecap="round"
+            stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"></circle>
+        </svg>
+        <div class="ring-pct" style="color:${color}">${clamped.toFixed(1)}%</div>
+      `;
+    }
+
+    function videoCardHtml(v) {
+      const badge = v.channel_key === "politics" ? "🏛️ Política" : "✨ Curiosidades";
+      const auditTxt = v.audit_score ? ` · IA ${v.audit_score}/100` : "";
+      const dt = v.published_at ? new Date(v.published_at).toLocaleDateString("es-CL", { day: "2-digit", month: "short" }) : "";
+      return `
+        <a class="video-item" href="${v.url}" target="_blank" rel="noopener">
+          <img class="video-thumb" src="${v.thumbnail}" alt="" loading="lazy" />
+          <div class="video-meta">
+            <div class="video-title">${v.title}</div>
+            <div class="video-sub">
+              <span>${badge}</span>
+              <span>👁️ ${fmt(v.views)}</span>
+              <span>👍 ${fmt(v.likes)}</span>
+              <span>${dt}${auditTxt}</span>
+            </div>
+          </div>
+        </a>
+      `;
+    }
+
+    function renderVideos() {
+      if (!appData) return;
+      const list = (appData.videos || []).filter((v) => videoFilter === "all" || v.channel_key === videoFilter);
+      document.getElementById("videosList").innerHTML = list.length
+        ? list.map(videoCardHtml).join("")
+        : `<div class="card muted-note">Aún no hay videos en este filtro.</div>`;
+    }
+
+    function updateCountdown() {
+      if (!appData || !appData.schedule) return;
+      // Hora actual en America/Santiago
+      const now = new Date();
+      const clStr = now.toLocaleTimeString("en-GB", { timeZone: "America/Santiago", hour12: false });
+      const [hh, mm, ss] = clStr.split(":").map(Number);
+      const curSec = hh * 3600 + mm * 60 + ss;
+
+      let best = null, bestDiff = Infinity;
+      for (const s of appData.schedule) {
+        const [sh, sm] = s.hour.split(":").map(Number);
+        let diff = (sh * 3600 + sm * 60) - curSec;
+        if (diff <= 0) diff += 86400;
+        if (diff < bestDiff) { bestDiff = diff; best = s; }
+      }
+      if (best) {
+        const dh = Math.floor(bestDiff / 3600);
+        const dm = Math.floor((bestDiff % 3600) / 60);
+        document.getElementById("nextSlotTitle").textContent = `${best.hour} · ${best.channel} (${best.aspect_ratio})`;
+        document.getElementById("nextSlotSub").textContent = best.label;
+        document.getElementById("nextCountdown").textContent = `${String(dh).padStart(2, "0")}h ${String(dm).padStart(2, "0")}m`;
+      }
+    }
+
+    function renderAll(data) {
+      appData = data;
+      const genDate = data.generated_at ? new Date(data.generated_at).toLocaleString("es-CL", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
+      document.getElementById("lastSync").textContent = `Actualizado ${genDate}`;
+
+      const t = data.totals || {};
+      document.getElementById("kSubs").textContent = fmt(t.subscribers);
+      document.getElementById("kViews").textContent = fmt(t.views);
+      document.getElementById("kVideos").textContent = `${fmt(t.videos)} videos públicos`;
+      document.getElementById("kTier1").textContent = `${Number(t.best_tier1_pct || 0).toFixed(1)}%`;
+      document.getElementById("kTier2").textContent = `${Number(t.best_tier2_pct || 0).toFixed(2)}%`;
+
+      // Canales en Resumen
+      document.getElementById("channelsSummary").innerHTML = (data.channels || []).map((c) => {
+        const t1 = c.monetization.tier1_fan_funding;
+        const t2 = c.monetization.tier2_adsense;
+        const ico = c.key === "politics" ? "🏛️" : "✨";
+        return `
+          <div class="channel-row">
+            <div class="channel-head">
+              <span class="channel-name">${ico} ${c.title}</span>
+              <span class="pill ${c.connected ? "" : "rose"}">${c.connected ? "Conectado" : "Sin sync"}</span>
+            </div>
+            <div class="mini-stats">
+              <div><strong>${fmt(c.subscribers)}</strong><span>Suscriptores</span></div>
+              <div><strong>${fmt(c.views)}</strong><span>Vistas</span></div>
+              <div><strong>${fmt(c.videos_count)}</strong><span>Videos</span></div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-head"><span>Avance Nivel 1 (500 subs)</span><strong style="color:var(--lime)">${t1.overall_pct.toFixed(1)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, t1.overall_pct)}%;background:linear-gradient(90deg,#c6f94d,#34d399)"></i></div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-head"><span>Avance AdSense (1.000 subs)</span><strong style="color:var(--gold)">${t2.overall_pct.toFixed(2)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, t2.overall_pct)}%;background:linear-gradient(90deg,#f2b705,#fb923c)"></i></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Recientes en Resumen
+      const recents = (data.videos || []).slice(0, 4);
+      document.getElementById("homeVidCount").textContent = `${(data.videos || []).length} total`;
+      document.getElementById("homeRecentVideos").innerHTML = recents.map(videoCardHtml).join("");
+
+      // Tab Monetización detallado
+      document.getElementById("monetizationContainer").innerHTML = (data.channels || []).map((c) => {
+        const t1 = c.monetization.tier1_fan_funding;
+        const t2 = c.monetization.tier2_adsense;
+        const ico = c.key === "politics" ? "🏛️" : "✨";
+        return `
+          <div class="channel-row" style="margin-top:12px;">
+            <div class="channel-head">
+              <span class="channel-name">${ico} ${c.title}</span>
+              <span class="pill sky">Prom. ${fmt(c.avg_views_per_video)} vistas/vid</span>
+            </div>
+            <div class="ring-grid">
+              <div class="ring-box">
+                ${ringSvg(t1.overall_pct, "#c6f94d")}
+                <div class="ring-lbl">Nivel 1 · YPP</div>
+                <div class="ring-sub">500 subs + 3M / 3k h</div>
+              </div>
+              <div class="ring-box">
+                ${ringSvg(t2.overall_pct, "#f2b705")}
+                <div class="ring-lbl">Nivel 2 · AdSense</div>
+                <div class="ring-sub">1.000 subs + 10M / 4k h</div>
+              </div>
+            </div>
+
+            <div class="progress-wrap">
+              <div class="progress-head"><span>Suscriptores (${fmt(c.subscribers)} / 1.000)</span><strong>${t2.subs_pct.toFixed(1)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, t2.subs_pct)}%;background:var(--sky)"></i></div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-head"><span>Vistas Shorts 90d (${fmt(c.shorts_views_90d)} / 3M)</span><strong>${t1.shorts_pct.toFixed(2)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, t1.shorts_pct)}%;background:var(--lime)"></i></div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-head"><span>Horas Videos Largos est. (${c.watch_hours_est_365d}h / 4.000h)</span><strong>${t2.hours_pct.toFixed(2)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, t2.hours_pct)}%;background:var(--gold)"></i></div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-head"><span>Videos públicos últimos 90d (${c.uploads_90d} / 3)</span><strong>${t1.uploads_pct.toFixed(0)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, t1.uploads_pct)}%;background:var(--emerald)"></i></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      renderVideos();
+
+      // Próximos temas
+      document.getElementById("upcomingList").innerHTML = (data.upcoming_ideas || []).map((u) => `
+        <div class="schedule-row">
+          <div style="padding-right:8px;">
+            <div style="font-weight:700;">${u.topic}</div>
+            <div class="muted-note">${u.channel} · ${u.format}</div>
+          </div>
+          <span class="pill ${u.channel_key === "politics" ? "sky" : ""}">${u.format}</span>
+        </div>
+      `).join("");
+
+      // Horarios
+      document.getElementById("scheduleList").innerHTML = (data.schedule || []).map((s) => `
+        <div class="schedule-row">
+          <div><strong>${s.hour}</strong> · ${s.channel}</div>
+          <span class="pill gold">${s.aspect_ratio}</span>
+        </div>
+      `).join("");
+
+      if (data.cloud_actions_url) {
+        document.getElementById("cloudActionsBtn").href = data.cloud_actions_url;
+      }
+
+      // Mejoras IA
+      document.getElementById("recsList").innerHTML = (data.recommendations || []).map((r) => {
+        const cls = (r.priority || "").toLowerCase();
+        const pillCls = cls === "alta" ? "rose" : (cls === "media" ? "gold" : (cls === "fuerte" ? "sky" : ""));
+        return `
+          <article class="rec-card ${cls}">
+            <span class="pill ${pillCls}">${r.priority} · ${r.category}</span>
+            <h3>${r.title}</h3>
+            <p>${r.detail}</p>
+          </article>
+        `;
+      }).join("");
+
+      updateCountdown();
+    }
+
+    async function loadData() {
+      const btn = document.getElementById("btnRefresh");
+      btn.textContent = "⏳";
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const json = await res.json();
+        renderAll(json);
+      } catch (err) {
+        document.getElementById("lastSync").textContent = "Sin conexión (mostrando caché)";
+      } finally {
+        btn.textContent = "🔄";
+      }
+    }
+
+    document.getElementById("btnRefresh").addEventListener("click", loadData);
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+    loadData();
+    setInterval(updateCountdown, 30000);
+  </script>
+</body>
+</html>
