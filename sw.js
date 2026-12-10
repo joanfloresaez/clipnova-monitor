@@ -1,4 +1,4 @@
-const CACHE_NAME = "clipnova-monitor-v6";
+const CACHE_NAME = "clipnova-monitor-v6-2";
 const SHELL_ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {
@@ -17,10 +17,14 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
-  // Datos siempre frescos desde red con fallback a caché offline
+  // Jamás cachear llamadas a la API de GitHub ni a raw.githubusercontent.com
+  if (url.hostname === "api.github.com" || url.hostname === "raw.githubusercontent.com") {
+    return;
+  }
+  // data.json local siempre network-first con fallback offline
   if (url.pathname.endsWith("data.json") || url.pathname.endsWith("/api/mobile/dashboard")) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: "no-store" })
         .then((res) => {
           const clone = res.clone();
           caches.open(CACHE_NAME).then((c) => c.put("./data.json", clone));
@@ -31,6 +35,6 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    fetch(event.request).catch(() => caches.match(event.request))
   );
 });

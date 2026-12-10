@@ -194,6 +194,30 @@
     .nav-btn.active { color: var(--lime); background: rgba(198,249,77,.10); }
 
     .muted-note { font-size: 11px; color: var(--muted); line-height: 1.45; }
+    .live-toast {
+      display: none; align-items: center; gap: 9px; margin-bottom: 12px;
+      background: rgba(56,189,248,.13); border: 1px solid rgba(56,189,248,.38);
+      color: #e0f2fe; border-radius: 14px; padding: 10px 13px; font-size: 12.5px; font-weight: 600;
+    }
+    .live-toast.show { display: flex; }
+    .live-toast.ok { background: rgba(52,211,153,.14); border-color: rgba(52,211,153,.4); color: #d1fae5; }
+    .live-toast.err { background: rgba(251,113,133,.14); border-color: rgba(251,113,133,.4); color: #ffe4e6; }
+    .modal-bg {
+      display: none; position: fixed; inset: 0; z-index: 60;
+      background: rgba(2,6,23,.78); backdrop-filter: blur(8px);
+      align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-bg.show { display: flex; }
+    .modal-box {
+      width: 100%; max-width: 440px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; padding: 18px;
+    }
+    .modal-box h3 { margin: 0 0 8px; font-size: 16px; }
+    .modal-box input {
+      width: 100%; padding: 11px 12px; border-radius: 12px; border: 1px solid var(--border);
+      background: #0b1120; color: var(--text); font-size: 13px; margin: 10px 0 12px;
+    }
+    .modal-actions { display: flex; gap: 8px; justify-content: flex-end; }
     .cloud-link {
       display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 13px;
       background: var(--surface-2); color: var(--sky); border: 1px solid rgba(56,189,248,.35);
@@ -213,9 +237,12 @@
       </div>
       <div class="top-actions">
         <button id="btnInstallTop" class="icon-btn accent" style="display:none;">📲 Instalar</button>
-        <button id="btnRefresh" class="icon-btn" title="Actualizar datos">🔄</button>
+        <button id="btnLiveSync" class="icon-btn accent" title="Consultar YouTube en vivo ahora">⚡ En vivo</button>
+        <button id="btnRefresh" class="icon-btn" title="Recargar datos">🔄</button>
       </div>
     </header>
+
+    <div id="liveToast" class="live-toast"></div>
 
     <div id="installBanner" class="install-banner">
       <p><strong>Instala ClipNova en tu celular</strong> para abrirla en pantalla completa como app nativa.</p>
@@ -319,6 +346,21 @@
       <div id="recsList"></div>
     </section>
   </main>
+
+  <div id="tokenModal" class="modal-bg">
+    <div class="modal-box">
+      <h3>⚡ Activar sincronización en vivo</h3>
+      <p class="muted-note" style="margin:0;">
+        Para consultar YouTube al instante desde tu celular (incluso con el PC apagado), pega una sola vez tu <strong>llave de sincronización</strong>. Se guarda solo en este dispositivo.
+      </p>
+      <input id="ghTokenInput" type="password" placeholder="gho_... o github_pat_..." autocomplete="off" />
+      <div class="modal-actions">
+        <button id="btnClearToken" class="icon-btn" style="margin-right:auto;color:var(--rose);display:none;">Borrar llave</button>
+        <button id="btnCloseModal" class="icon-btn">Cancelar</button>
+        <button id="btnSaveToken" class="icon-btn accent">Guardar y sincronizar</button>
+      </div>
+    </div>
+  </div>
 
   <nav class="bottom-nav">
     <div class="bottom-nav-inner">
@@ -571,27 +613,168 @@
       updateCountdown();
     }
 
-    async function loadData() {
+    const RAW_DATA_URL = "https://raw.githubusercontent.com/joanfloresaez/clipnova-monitor/main/data.json";
+    const GH_OWNER = "joanfloresaez";
+    const GH_REPO = "clipnova-studio-fabrica";
+    const GH_WORKFLOW = "clipnova_sync_monitor.yml";
+    const TOKEN_KEY = "clipnova_monitor_sync_key_v1";
+
+    function showToast(msg, kind = "") {
+      const el = document.getElementById("liveToast");
+      if (!msg) { el.className = "live-toast"; el.textContent = ""; return; }
+      el.className = `live-toast show ${kind}`.trim();
+      el.textContent = msg;
+    }
+
+    function timeAgoEs(iso) {
+      if (!iso) return "";
+      const sec = Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / 1000));
+      if (sec < 60) return "recién actualizado";
+      const min = Math.floor(sec / 60);
+      if (min < 60) return `hace ${min} min`;
+      const hrs = Math.floor(min / 60);
+      return `hace ${hrs}h ${min % 60}m`;
+    }
+
+    async function loadData(silent = false) {
       const btn = document.getElementById("btnRefresh");
-      btn.textContent = "⏳";
-      try {
-        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const json = await res.json();
-        renderAll(json);
-      } catch (err) {
+      if (!silent) btn.textContent = "⏳";
+      const urls = [`${RAW_DATA_URL}?t=${Date.now()}`, `./data.json?t=${Date.now()}`];
+      let loaded = false;
+      for (const u of urls) {
+        try {
+          const res = await fetch(u, { cache: "no-store" });
+          if (!res.ok) continue;
+          const json = await res.json();
+          renderAll(json);
+          const ago = timeAgoEs(json.generated_at);
+          if (ago) document.getElementById("lastSync").textContent = `Actualizado ${ago}`;
+          loaded = true;
+          break;
+        } catch (_) {}
+      }
+      if (!loaded) {
         document.getElementById("lastSync").textContent = "Sin conexión (mostrando caché)";
+      }
+      if (!silent) btn.textContent = "🔄";
+      return loaded;
+    }
+
+    async function triggerLiveYouTubeSync() {
+      const token = (localStorage.getItem(TOKEN_KEY) || "").trim();
+      if (!token) {
+        document.getElementById("ghTokenInput").value = "";
+        document.getElementById("btnClearToken").style.display = "none";
+        document.getElementById("tokenModal").classList.add("show");
+        return;
+      }
+      const btn = document.getElementById("btnLiveSync");
+      btn.disabled = true;
+      btn.textContent = "⏳ Vivo...";
+      const prevTs = appData ? appData.generated_at : "";
+      showToast("⚡ Consultando YouTube en vivo desde la nube (~25s)...");
+      try {
+        const resp = await fetch(
+          `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`,
+          {
+            method: "POST",
+            headers: {
+              "Authorization": `Bearer ${token}`,
+              "Accept": "application/vnd.github+json",
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({ ref: "main" }),
+          }
+        );
+        if (resp.status === 401 || resp.status === 403) {
+          showToast("Llave vencida o sin permiso. Toca ⚡ En vivo para actualizarla.", "err");
+          localStorage.removeItem(TOKEN_KEY);
+          return;
+        }
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+
+        // Esperar hasta que GitHub Actions publique el data.json nuevo (máx 75s)
+        let updated = false;
+        for (let i = 0; i < 15; i++) {
+          await new Promise((r) => setTimeout(r, 5000));
+          showToast(`⚡ Sincronizando vistas y suscriptores en vivo... (${(i + 1) * 5}s)`);
+          try {
+            const r2 = await fetch(`${RAW_DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
+            if (r2.ok) {
+              const j2 = await r2.json();
+              if (j2.generated_at && j2.generated_at !== prevTs) {
+                renderAll(j2);
+                document.getElementById("lastSync").textContent = "Actualizado recién (en vivo)";
+                updated = true;
+                break;
+              }
+            }
+          } catch (_) {}
+        }
+        if (updated) {
+          showToast("✅ ¡Datos actualizados en vivo desde YouTube!", "ok");
+          setTimeout(() => showToast(""), 5000);
+        } else {
+          await loadData(true);
+          showToast("✅ Sincronización completada. Si no hubo cambios nuevos, las cifras siguen al día.", "ok");
+          setTimeout(() => showToast(""), 5000);
+        }
+      } catch (err) {
+        showToast("No se pudo iniciar la sincronización en vivo. Revisa tu conexión.", "err");
       } finally {
-        btn.textContent = "🔄";
+        btn.disabled = false;
+        btn.textContent = "⚡ En vivo";
       }
     }
 
-    document.getElementById("btnRefresh").addEventListener("click", loadData);
+    // Soportar link mágico #sync_key=... una sola vez para activar en 1 toque sin copiar/pegar en el celular
+    (function captureHashKey() {
+      const h = window.location.hash || "";
+      if (h.startsWith("#sync_key=")) {
+        const k = decodeURIComponent(h.slice(10)).trim();
+        if (k.length > 10) {
+          localStorage.setItem(TOKEN_KEY, k);
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+          showToast("✅ Sincronización en vivo activada en este celular. Ya puedes tocar ⚡ En vivo cuando quieras.", "ok");
+          setTimeout(() => showToast(""), 6000);
+        }
+      }
+    })();
+
+    document.getElementById("btnRefresh").addEventListener("click", () => loadData(false));
+    document.getElementById("btnLiveSync").addEventListener("click", triggerLiveYouTubeSync);
+    // Mantener pulsado el botón ⚡ En vivo abre ajustes de llave si alguna vez se necesita cambiar
+    document.getElementById("btnLiveSync").addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      document.getElementById("ghTokenInput").value = localStorage.getItem(TOKEN_KEY) || "";
+      document.getElementById("btnClearToken").style.display = localStorage.getItem(TOKEN_KEY) ? "inline-flex" : "none";
+      document.getElementById("tokenModal").classList.add("show");
+    });
+    document.getElementById("btnCloseModal").addEventListener("click", () => {
+      document.getElementById("tokenModal").classList.remove("show");
+    });
+    document.getElementById("btnClearToken").addEventListener("click", () => {
+      localStorage.removeItem(TOKEN_KEY);
+      document.getElementById("tokenModal").classList.remove("show");
+      showToast("Llave eliminada de este dispositivo.", "");
+    });
+    document.getElementById("btnSaveToken").addEventListener("click", () => {
+      const val = document.getElementById("ghTokenInput").value.trim();
+      if (val.length < 10) return;
+      localStorage.setItem(TOKEN_KEY, val);
+      document.getElementById("tokenModal").classList.remove("show");
+      triggerLiveYouTubeSync();
+    });
+
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("./sw.js").catch(() => {});
     }
     loadData();
     setInterval(updateCountdown, 30000);
+    // Auto-refrescar cada vez que vuelves a abrir la app desde segundo plano en el celular
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") loadData(true);
+    });
   </script>
 </body>
 </html>
