@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T14:59:45+00:00",
+  "generated_at": "2026-12-10T15:24:28+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 8,
-    "views": 7441,
-    "videos": 18,
+    "views": 7501,
+    "videos": 19,
     "best_tier1_pct": 10.54,
     "best_tier2_pct": 0.28,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6449,
+      "views": 6487,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6405,
+      "shorts_views_90d": 6443,
       "watch_hours_est_365d": 1.4,
       "total_likes": 86,
       "total_comments": 0,
-      "avg_views_per_video": 644.9,
+      "avg_views_per_video": 648.7,
       "like_rate_pct": 1.33,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 3,
-      "views": 992,
+      "views": 1014,
       "videos_count": 8,
       "shorts_count": 4,
       "long_count": 4,
       "uploads_90d": 8,
-      "shorts_views_90d": 949,
+      "shorts_views_90d": 971,
       "watch_hours_est_365d": 1.5,
-      "total_likes": 23,
+      "total_likes": 24,
       "total_comments": 4,
-      "avg_views_per_video": 124.0,
-      "like_rate_pct": 2.32,
+      "avg_views_per_video": 126.8,
+      "like_rate_pct": 2.37,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.29,
@@ -139,10 +139,10 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 0,
       "views": 0,
-      "videos_count": 0,
-      "shorts_count": 0,
+      "videos_count": 1,
+      "shorts_count": 1,
       "long_count": 0,
-      "uploads_90d": 0,
+      "uploads_90d": 1,
       "shorts_views_90d": 0,
       "watch_hours_est_365d": 0.0,
       "total_likes": 0,
@@ -151,14 +151,14 @@
       "like_rate_pct": 0.0,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 0.0,
+          "overall_pct": 3.33,
           "subs_pct": 0.0,
           "subs_target": 500,
           "shorts_pct": 0.0,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
-          "uploads_pct": 0.0,
+          "uploads_pct": 33.33,
           "uploads_target": 3
         },
         "tier2_adsense": {
@@ -175,17 +175,34 @@
   ],
   "videos": [
     {
+      "video_id": "_DntslZWAaw",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Airplane Windows Have This Tiny Hole",
+      "published_at": "2026-12-10T15:24:26Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 57,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/_DntslZWAaw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/_DntslZWAaw",
+      "audit_score": 100,
+      "vision_score": 87
+    },
+    {
       "video_id": "QV4-Zy-3SgI",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 131,
+      "views": 166,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 39,
       "format": "Short",
-      "like_rate_pct": 3.8,
+      "like_rate_pct": 3.0,
       "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
       "audit_score": 96,
@@ -197,7 +214,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Cuando Australia perdió contra los emúes",
       "published_at": "2026-12-10T02:28:01Z",
-      "views": 705,
+      "views": 708,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 39,
@@ -214,7 +231,7 @@
       "channel_title": "Clipnova politic",
       "title": "Cuenta de la luz en Chile: causas de las alzas y proyecciones tarifarias",
       "published_at": "2026-12-09T19:15:35Z",
-      "views": 144,
+      "views": 143,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 67,
@@ -282,12 +299,12 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 317,
-      "likes": 6,
+      "views": 340,
+      "likes": 7,
       "comments": 1,
       "duration_seconds": 85,
       "format": "Short",
-      "like_rate_pct": 1.9,
+      "like_rate_pct": 2.1,
       "thumbnail": "https://i.ytimg.com/vi/QefvF2SEWB0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QefvF2SEWB0",
       "audit_score": null,
@@ -482,7 +499,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T14:59:45+00:00",
+    "updated_at": "2026-12-10T15:24:28+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -491,25 +508,25 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1063.0,
+      "views_per_day": 1071.6,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T14:59:45+00:00",
+          "ts": "2026-12-10T15:24:28+00:00",
           "subscribers": 8,
-          "views": 7441,
-          "videos": 18,
-          "shorts_views": 6449,
+          "views": 7501,
+          "videos": 19,
+          "shorts_views": 6487,
           "shorts_subs": 5,
-          "politic_views": 992,
+          "politic_views": 1014,
           "politic_subs": 3
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 915.0,
-      "avg_politic_short_views": 237.2,
+      "avg_curiosidades_short_views": 920.4,
+      "avg_politic_short_views": 242.8,
       "avg_politic_long_views": 10.8,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
@@ -547,14 +564,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 915 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 920 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 11 vistas vs 237 en Shorts políticos",
+        "title": "Largos 16:9 promedian 11 vistas vs 243 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -592,14 +609,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 915 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 920 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 11 vistas vs 237 en Shorts políticos",
+      "title": "Largos 16:9 promedian 11 vistas vs 243 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
@@ -778,12 +795,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why airplane windows have a tiny hole and what happens if you plug it",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "How a 10-second melted chocolate accident invented the microwave oven",
       "format": "9:16"
     },
@@ -797,6 +808,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The real 1932 war in Australia where an army lost to emus",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why manhole covers are almost always round and never square",
       "format": "9:16"
     }
   ],
