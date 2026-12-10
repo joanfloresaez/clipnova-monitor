@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T16:33:56+00:00",
+  "generated_at": "2026-12-10T16:47:56+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 8,
-    "views": 7586,
+    "views": 7595,
     "videos": 21,
     "best_tier1_pct": 10.55,
     "best_tier2_pct": 0.29,
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6560,
+      "views": 6569,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6516,
+      "shorts_views_90d": 6525,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 88,
+      "total_likes": 89,
       "total_comments": 0,
-      "avg_views_per_video": 656.0,
-      "like_rate_pct": 1.34,
+      "avg_views_per_video": 656.9,
+      "like_rate_pct": 1.35,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.55,
@@ -179,7 +179,7 @@
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "Chile 2027: ¿En qué se van los US$25 mil millones de deuda?",
-      "published_at": "2026-12-10T16:33:27Z",
+      "published_at": "2026-12-10T16:33:59Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -231,12 +231,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 242,
-      "likes": 7,
+      "views": 248,
+      "likes": 8,
       "comments": 0,
       "duration_seconds": 39,
       "format": "Short",
-      "like_rate_pct": 2.9,
+      "like_rate_pct": 3.2,
       "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
       "audit_score": 96,
@@ -248,7 +248,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Cuando Australia perdió contra los emúes",
       "published_at": "2026-12-10T02:28:01Z",
-      "views": 705,
+      "views": 708,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 39,
@@ -533,7 +533,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T16:33:56+00:00",
+    "updated_at": "2026-12-10T16:47:56+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -542,16 +542,16 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1083.7,
+      "views_per_day": 1085.0,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T16:33:56+00:00",
+          "ts": "2026-12-10T16:47:56+00:00",
           "subscribers": 8,
-          "views": 7586,
+          "views": 7595,
           "videos": 21,
-          "shorts_views": 6560,
+          "shorts_views": 6569,
           "shorts_subs": 5,
           "politic_views": 1017,
           "politic_subs": 3
@@ -559,7 +559,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 930.9,
+      "avg_curiosidades_short_views": 932.1,
       "avg_politic_short_views": 194.8,
       "avg_politic_long_views": 10.8,
       "videos_over_1k": 4,
@@ -598,7 +598,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 931 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 932 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -643,7 +643,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 931 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 932 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
