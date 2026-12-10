@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T13:18:26+00:00",
+  "generated_at": "2026-12-10T13:19:46+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 7,
-    "views": 7309,
+    "views": 7304,
     "videos": 18,
     "best_tier1_pct": 10.45,
     "best_tier2_pct": 0.23,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 4,
-      "views": 6317,
+      "views": 6313,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6273,
+      "shorts_views_90d": 6269,
       "watch_hours_est_365d": 1.4,
       "total_likes": 81,
       "total_comments": 0,
-      "avg_views_per_video": 631.7,
+      "avg_views_per_video": 631.3,
       "like_rate_pct": 1.28,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 3,
-      "views": 992,
+      "views": 991,
       "videos_count": 8,
       "shorts_count": 4,
       "long_count": 4,
       "uploads_90d": 8,
-      "shorts_views_90d": 949,
+      "shorts_views_90d": 948,
       "watch_hours_est_365d": 1.5,
       "total_likes": 23,
       "total_comments": 4,
-      "avg_views_per_video": 124.0,
+      "avg_views_per_video": 123.9,
       "like_rate_pct": 2.32,
       "monetization": {
         "tier1_fan_funding": {
@@ -100,7 +100,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 39,
@@ -117,7 +117,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Cuando Australia perdió contra los emúes",
       "published_at": "2026-12-10T02:28:01Z",
-      "views": 705,
+      "views": 702,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 39,
@@ -134,7 +134,7 @@
       "channel_title": "Clipnova politic",
       "title": "Cuenta de la luz en Chile: causas de las alzas y proyecciones tarifarias",
       "published_at": "2026-12-09T19:15:35Z",
-      "views": 143,
+      "views": 144,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 67,
@@ -151,7 +151,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las ventanas de los aviones tienen un agujero?",
       "published_at": "2026-12-09T18:15:30Z",
-      "views": 1211,
+      "views": 1209,
       "likes": 18,
       "comments": 0,
       "duration_seconds": 33,
@@ -202,7 +202,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 318,
+      "views": 316,
       "likes": 6,
       "comments": 1,
       "duration_seconds": 85,
@@ -402,7 +402,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T13:18:26+00:00",
+    "updated_at": "2026-12-10T13:19:46+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -411,31 +411,31 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1044.1,
+      "views_per_day": 1043.4,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T13:18:26+00:00",
+          "ts": "2026-12-10T13:19:46+00:00",
           "subscribers": 7,
-          "views": 7309,
+          "views": 7304,
           "videos": 18,
-          "shorts_views": 6317,
+          "shorts_views": 6313,
           "shorts_subs": 4,
-          "politic_views": 992,
+          "politic_views": 991,
           "politic_subs": 3
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 896.1,
-      "avg_politic_short_views": 237.2,
+      "avg_curiosidades_short_views": 895.6,
+      "avg_politic_short_views": 237.0,
       "avg_politic_long_views": 10.8,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
       "pending_politica": 13,
       "top_video_title": "¿Por qué las ventanas de los aviones tienen un agujero?",
-      "top_video_views": 1211
+      "top_video_views": 1209
     },
     "applied_upgrades": [
       "Motor Visual Híbrido v6.0 + Gate Gemini Vision (Curiosidades y Política)",
@@ -481,7 +481,7 @@
         "status": "Siguiente",
         "priority": "Fuerte",
         "category": "Fórmula Viral Comprobada",
-        "title": "Ya tienes 4 video(s) sobre 1.000 vistas (líder: 1.211)",
+        "title": "Ya tienes 4 video(s) sobre 1.000 vistas (líder: 1.209)",
         "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¿Por qué las ventanas de los aviones tienen un aguje') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
       },
       {
@@ -526,7 +526,7 @@
       "status": "Siguiente",
       "priority": "Fuerte",
       "category": "Fórmula Viral Comprobada",
-      "title": "Ya tienes 4 video(s) sobre 1.000 vistas (líder: 1.211)",
+      "title": "Ya tienes 4 video(s) sobre 1.000 vistas (líder: 1.209)",
       "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¿Por qué las ventanas de los aviones tienen un aguje') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
     },
     {
