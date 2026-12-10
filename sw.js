@@ -1,4 +1,4 @@
-const CACHE_NAME = "clipnova-monitor-v6-3";
+const CACHE_NAME = "clipnova-monitor-v7-0";
 const SHELL_ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {

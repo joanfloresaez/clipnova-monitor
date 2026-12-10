@@ -316,8 +316,10 @@
     <section id="tab-videos" class="tab-pane">
       <div class="chips" id="videoFilters">
         <button class="chip active" data-filter="all">Todos</button>
-        <button class="chip" data-filter="shorts">✨ ClipNova Shorts</button>
-        <button class="chip" data-filter="politics">🏛️ Clipnova politic</button>
+        <button class="chip" data-filter="shorts">✨ Shorts</button>
+        <button class="chip" data-filter="politics">🏛️ Política</button>
+        <button class="chip" data-filter="imperios">💼 Imperios</button>
+        <button class="chip" data-filter="explained_en">🌍 English</button>
       </div>
       <div id="videosList"></div>
 
@@ -442,8 +444,11 @@
       `;
     }
 
+    const CH_ICONS = { shorts: "✨", politics: "🏛️", imperios: "💼", explained_en: "🌍" };
+    const CH_SHORT_LBL = { shorts: "✨ Curiosidades", politics: "🏛️ Política", imperios: "💼 Imperios", explained_en: "🌍 English" };
+
     function videoCardHtml(v) {
-      const badge = v.channel_key === "politics" ? "🏛️ Política" : "✨ Curiosidades";
+      const badge = CH_SHORT_LBL[v.channel_key] || "✨ ClipNova";
       const auditTxt = v.audit_score ? ` · IA ${v.audit_score}/100` : "";
       const dt = v.published_at ? new Date(v.published_at).toLocaleDateString("es-CL", { day: "2-digit", month: "short" }) : "";
       return `
@@ -506,16 +511,16 @@
       document.getElementById("kTier1").textContent = `${Number(t.best_tier1_pct || 0).toFixed(1)}%`;
       document.getElementById("kTier2").textContent = `${Number(t.best_tier2_pct || 0).toFixed(2)}%`;
 
-      // Canales en Resumen
+      // Canales en Resumen (4 canales)
       document.getElementById("channelsSummary").innerHTML = (data.channels || []).map((c) => {
         const t1 = c.monetization.tier1_fan_funding;
         const t2 = c.monetization.tier2_adsense;
-        const ico = c.key === "politics" ? "🏛️" : "✨";
+        const ico = CH_ICONS[c.key] || "✨";
         return `
           <div class="channel-row">
             <div class="channel-head">
               <span class="channel-name">${ico} ${c.title}</span>
-              <span class="pill ${c.connected ? "" : "rose"}">${c.connected ? "Conectado" : "Sin sync"}</span>
+              <span class="pill ${c.connected ? "" : "gold"}">${c.connected ? "Conectado" : "Pendiente OAuth"}</span>
             </div>
             <div class="mini-stats">
               <div><strong>${fmt(c.subscribers)}</strong><span>Suscriptores</span></div>
@@ -539,11 +544,11 @@
       document.getElementById("homeVidCount").textContent = `${(data.videos || []).length} total`;
       document.getElementById("homeRecentVideos").innerHTML = recents.map(videoCardHtml).join("");
 
-      // Tab Monetización detallado
+      // Tab Monetización detallado (4 canales)
       document.getElementById("monetizationContainer").innerHTML = (data.channels || []).map((c) => {
         const t1 = c.monetization.tier1_fan_funding;
         const t2 = c.monetization.tier2_adsense;
-        const ico = c.key === "politics" ? "🏛️" : "✨";
+        const ico = CH_ICONS[c.key] || "✨";
         return `
           <div class="channel-row" style="margin-top:12px;">
             <div class="channel-head">
