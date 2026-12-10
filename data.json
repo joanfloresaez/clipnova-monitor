@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T13:14:23+00:00",
+  "generated_at": "2026-12-10T13:18:26+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 7,
-    "views": 7298,
-    "videos": 17,
+    "views": 7309,
+    "videos": 18,
     "best_tier1_pct": 10.45,
     "best_tier2_pct": 0.23,
     "daily_quota": 5
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 4,
-      "views": 6308,
-      "videos_count": 9,
-      "shorts_count": 6,
+      "views": 6317,
+      "videos_count": 10,
+      "shorts_count": 7,
       "long_count": 3,
-      "uploads_90d": 9,
-      "shorts_views_90d": 6264,
+      "uploads_90d": 10,
+      "shorts_views_90d": 6273,
       "watch_hours_est_365d": 1.4,
       "total_likes": 81,
       "total_comments": 0,
-      "avg_views_per_video": 700.9,
+      "avg_views_per_video": 631.7,
       "like_rate_pct": 1.28,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 3,
-      "views": 990,
+      "views": 992,
       "videos_count": 8,
       "shorts_count": 4,
       "long_count": 4,
       "uploads_90d": 8,
-      "shorts_views_90d": 947,
+      "shorts_views_90d": 949,
       "watch_hours_est_365d": 1.5,
       "total_likes": 23,
       "total_comments": 4,
-      "avg_views_per_video": 123.8,
+      "avg_views_per_video": 124.0,
       "like_rate_pct": 2.32,
       "monetization": {
         "tier1_fan_funding": {
@@ -95,12 +95,29 @@
   ],
   "videos": [
     {
+      "video_id": "QV4-Zy-3SgI",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Cómo flota un coloso de acero en el mar?",
+      "published_at": "2026-12-10T13:14:46Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 39,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
+      "audit_score": 96,
+      "vision_score": null
+    },
+    {
       "video_id": "BZ5xJCrHJjE",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "Cuando Australia perdió contra los emúes",
       "published_at": "2026-12-10T02:28:01Z",
-      "views": 697,
+      "views": 705,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 39,
@@ -168,7 +185,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "La trampa oculta del CAE en Chile",
       "published_at": "2026-12-09T16:59:30Z",
-      "views": 1135,
+      "views": 1136,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 46,
@@ -185,7 +202,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 316,
+      "views": 318,
       "likes": 6,
       "comments": 1,
       "duration_seconds": 85,
@@ -385,7 +402,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T13:14:23+00:00",
+    "updated_at": "2026-12-10T13:18:26+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -394,25 +411,25 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1042.6,
+      "views_per_day": 1044.1,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T13:14:23+00:00",
+          "ts": "2026-12-10T13:18:26+00:00",
           "subscribers": 7,
-          "views": 7298,
-          "videos": 17,
-          "shorts_views": 6308,
+          "views": 7309,
+          "videos": 18,
+          "shorts_views": 6317,
           "shorts_subs": 4,
-          "politic_views": 990,
+          "politic_views": 992,
           "politic_subs": 3
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 1044.0,
-      "avg_politic_short_views": 236.8,
+      "avg_curiosidades_short_views": 896.1,
+      "avg_politic_short_views": 237.2,
       "avg_politic_long_views": 10.8,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
@@ -450,7 +467,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 1044 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 896 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -495,7 +512,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 1044 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 896 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
