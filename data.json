@@ -1,14 +1,14 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T15:58:41+00:00",
+  "generated_at": "2026-12-10T16:25:02+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 8,
-    "views": 7548,
+    "views": 7583,
     "videos": 20,
     "best_tier1_pct": 10.55,
-    "best_tier2_pct": 0.28,
+    "best_tier2_pct": 0.29,
     "daily_quota": 7
   },
   "channels": [
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6522,
+      "views": 6557,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6478,
+      "shorts_views_90d": 6513,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 87,
+      "total_likes": 88,
       "total_comments": 0,
-      "avg_views_per_video": 652.2,
-      "like_rate_pct": 1.33,
+      "avg_views_per_video": 655.7,
+      "like_rate_pct": 1.34,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.55,
@@ -42,10 +42,10 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 0.28,
+          "overall_pct": 0.29,
           "subs_pct": 0.5,
           "subs_target": 1000,
-          "shorts_pct": 0.06,
+          "shorts_pct": 0.07,
           "shorts_target": 10000000,
           "hours_pct": 0.04,
           "hours_target": 4000
@@ -214,8 +214,8 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 201,
-      "likes": 6,
+      "views": 236,
+      "likes": 7,
       "comments": 0,
       "duration_seconds": 39,
       "format": "Short",
@@ -231,7 +231,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Cuando Australia perdió contra los emúes",
       "published_at": "2026-12-10T02:28:01Z",
-      "views": 709,
+      "views": 708,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 39,
@@ -384,7 +384,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "El accidente de chicle que creó el caucho sintético",
       "published_at": "2026-12-08T23:50:02Z",
-      "views": 1092,
+      "views": 1093,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 45,
@@ -516,7 +516,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T15:58:41+00:00",
+    "updated_at": "2026-12-10T16:25:02+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -525,16 +525,16 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1078.3,
+      "views_per_day": 1083.3,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T15:58:41+00:00",
+          "ts": "2026-12-10T16:25:02+00:00",
           "subscribers": 8,
-          "views": 7548,
+          "views": 7583,
           "videos": 20,
-          "shorts_views": 6522,
+          "shorts_views": 6557,
           "shorts_subs": 5,
           "politic_views": 1017,
           "politic_subs": 3
@@ -542,7 +542,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 925.4,
+      "avg_curiosidades_short_views": 930.4,
       "avg_politic_short_views": 243.5,
       "avg_politic_long_views": 10.8,
       "videos_over_1k": 4,
@@ -581,7 +581,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 925 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 930 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -626,7 +626,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 925 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 930 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
