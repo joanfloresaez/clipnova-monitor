@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T21:41:54+00:00",
+  "generated_at": "2026-12-10T21:43:06+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 9,
-    "views": 7859,
+    "views": 7819,
     "videos": 24,
     "best_tier1_pct": 10.55,
     "best_tier2_pct": 0.29,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6658,
+      "views": 6649,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6614,
+      "shorts_views_90d": 6605,
       "watch_hours_est_365d": 1.4,
       "total_likes": 89,
       "total_comments": 0,
-      "avg_views_per_video": 665.8,
+      "avg_views_per_video": 664.9,
       "like_rate_pct": 1.34,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 4,
-      "views": 1171,
+      "views": 1140,
       "videos_count": 10,
       "shorts_count": 6,
       "long_count": 4,
       "uploads_90d": 10,
-      "shorts_views_90d": 1126,
+      "shorts_views_90d": 1095,
       "watch_hours_est_365d": 1.5,
       "total_likes": 27,
       "total_comments": 4,
-      "avg_views_per_video": 117.1,
-      "like_rate_pct": 2.31,
+      "avg_views_per_video": 114.0,
+      "like_rate_pct": 2.37,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.38,
@@ -231,12 +231,12 @@
       "channel_title": "Clipnova politic",
       "title": "Chile 2027: ¿En qué se van los US$25 mil millones de deuda?",
       "published_at": "2026-12-10T16:33:59Z",
-      "views": 43,
+      "views": 12,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 82,
       "format": "Short",
-      "like_rate_pct": 4.7,
+      "like_rate_pct": 16.7,
       "thumbnail": "https://i.ytimg.com/vi/btiv-MCIRd8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/btiv-MCIRd8",
       "audit_score": 97,
@@ -282,7 +282,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 313,
+      "views": 303,
       "likes": 8,
       "comments": 0,
       "duration_seconds": 39,
@@ -452,7 +452,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "El accidente de chicle que creó el caucho sintético",
       "published_at": "2026-12-08T23:50:02Z",
-      "views": 1093,
+      "views": 1094,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 45,
@@ -584,7 +584,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T21:41:54+00:00",
+    "updated_at": "2026-12-10T21:43:06+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -593,25 +593,25 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1122.7,
+      "views_per_day": 1117.0,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T21:41:54+00:00",
+          "ts": "2026-12-10T21:43:06+00:00",
           "subscribers": 9,
-          "views": 7859,
+          "views": 7819,
           "videos": 24,
-          "shorts_views": 6658,
+          "shorts_views": 6649,
           "shorts_subs": 5,
-          "politic_views": 1171,
+          "politic_views": 1140,
           "politic_subs": 4
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 944.9,
-      "avg_politic_short_views": 187.7,
+      "avg_curiosidades_short_views": 943.6,
+      "avg_politic_short_views": 182.5,
       "avg_politic_long_views": 11.2,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
@@ -649,14 +649,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 945 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 944 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 11 vistas vs 188 en Shorts políticos",
+        "title": "Largos 16:9 promedian 11 vistas vs 182 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -694,14 +694,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 945 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 944 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 11 vistas vs 188 en Shorts políticos",
+      "title": "Largos 16:9 promedian 11 vistas vs 182 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
