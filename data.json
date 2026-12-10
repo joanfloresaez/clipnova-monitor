@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T23:08:10+00:00",
+  "generated_at": "2026-12-10T23:14:54+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 10,
-    "views": 7870,
-    "videos": 24,
+    "views": 7896,
+    "videos": 25,
     "best_tier1_pct": 10.55,
     "best_tier2_pct": 0.29,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6668,
+      "views": 6688,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6624,
+      "shorts_views_90d": 6644,
       "watch_hours_est_365d": 1.4,
       "total_likes": 89,
       "total_comments": 0,
-      "avg_views_per_video": 666.8,
+      "avg_views_per_video": 668.8,
       "like_rate_pct": 1.33,
       "monetization": {
         "tier1_fan_funding": {
@@ -59,15 +59,15 @@
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 5,
       "views": 1172,
-      "videos_count": 10,
+      "videos_count": 11,
       "shorts_count": 6,
-      "long_count": 4,
-      "uploads_90d": 10,
+      "long_count": 5,
+      "uploads_90d": 11,
       "shorts_views_90d": 1127,
       "watch_hours_est_365d": 1.5,
       "total_likes": 27,
       "total_comments": 4,
-      "avg_views_per_video": 117.2,
+      "avg_views_per_video": 106.5,
       "like_rate_pct": 2.3,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 0,
-      "views": 14,
+      "views": 20,
       "videos_count": 2,
       "shorts_count": 2,
       "long_count": 0,
       "uploads_90d": 2,
-      "shorts_views_90d": 14,
+      "shorts_views_90d": 20,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 2,
+      "total_likes": 3,
       "total_comments": 0,
-      "avg_views_per_video": 7.0,
-      "like_rate_pct": 14.29,
+      "avg_views_per_video": 10.0,
+      "like_rate_pct": 15.0,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 6.67,
@@ -175,17 +175,34 @@
   ],
   "videos": [
     {
+      "video_id": "mrYUMqzWYoc",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "¿Por qué el Banco Central mantiene la tasa de interés en 4,5%?",
+      "published_at": "2026-12-10T23:14:24Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 189,
+      "format": "16:9 Largo",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/mrYUMqzWYoc/hqdefault.jpg",
+      "url": "https://youtu.be/mrYUMqzWYoc",
+      "audit_score": 97,
+      "vision_score": null
+    },
+    {
       "video_id": "kVu1XpKwWpE",
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
       "title": "How a Melted Candy Bar Created the Microwave",
       "published_at": "2026-12-10T21:03:12Z",
-      "views": 8,
-      "likes": 0,
+      "views": 14,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 48,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 7.1,
       "thumbnail": "https://i.ytimg.com/vi/kVu1XpKwWpE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/kVu1XpKwWpE",
       "audit_score": 100,
@@ -299,7 +316,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Cuando Australia perdió contra los emúes",
       "published_at": "2026-12-10T02:28:01Z",
-      "views": 737,
+      "views": 752,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 39,
@@ -435,7 +452,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡Robaron Londres con un queso!",
       "published_at": "2026-12-08T23:50:07Z",
-      "views": 1193,
+      "views": 1198,
       "likes": 13,
       "comments": 0,
       "duration_seconds": 38,
@@ -584,7 +601,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T23:08:10+00:00",
+    "updated_at": "2026-12-10T23:14:54+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -593,16 +610,16 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1124.3,
+      "views_per_day": 1128.0,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T23:08:10+00:00",
+          "ts": "2026-12-10T23:14:54+00:00",
           "subscribers": 10,
-          "views": 7870,
-          "videos": 24,
-          "shorts_views": 6668,
+          "views": 7896,
+          "videos": 25,
+          "shorts_views": 6688,
           "shorts_subs": 5,
           "politic_views": 1172,
           "politic_subs": 5
@@ -610,12 +627,12 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 946.3,
+      "avg_curiosidades_short_views": 949.1,
       "avg_politic_short_views": 187.8,
-      "avg_politic_long_views": 11.2,
+      "avg_politic_long_views": 9.0,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
-      "pending_politica": 11,
+      "pending_politica": 10,
       "top_video_title": "¿Por qué las ventanas de los aviones tienen un agujero?",
       "top_video_views": 1210
     },
@@ -649,14 +666,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 946 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 949 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 11 vistas vs 188 en Shorts políticos",
+        "title": "Largos 16:9 promedian 9 vistas vs 188 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -670,7 +687,7 @@
         "status": "Aplicado",
         "priority": "Media",
         "category": "CTR en Celular",
-        "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
+        "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
         "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
       },
       {
@@ -694,14 +711,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 946 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 949 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 11 vistas vs 188 en Shorts políticos",
+      "title": "Largos 16:9 promedian 9 vistas vs 188 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
@@ -715,7 +732,7 @@
       "status": "Aplicado",
       "priority": "Media",
       "category": "CTR en Celular",
-      "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
+      "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
       "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
     },
     {
@@ -832,12 +849,6 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Banco Central de Chile: inflación, tasa de interés y dólar hoy explicados en simple",
-      "format": "9:16"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
       "topic": "Reforma de pensiones en Chile: qué cambia realmente en la liquidación de sueldo",
       "format": "16:9"
     },
@@ -852,6 +863,12 @@
       "channel_key": "politics",
       "topic": "Megapuerto de Chancay en Perú vs puertos chilenos: la guerra logística del Pacífico Sur",
       "format": "16:9"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Petróleo, dólar y bencina en Chile: cómo funciona el MEPCO y el impuesto específico",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
