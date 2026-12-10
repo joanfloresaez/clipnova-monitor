@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.0.0",
-  "generated_at": "2026-12-10T01:51:05+00:00",
+  "generated_at": "2026-12-10T02:27:37+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 7,
-    "views": 6202,
+    "views": 6453,
     "videos": 16,
     "best_tier1_pct": 10.44,
     "best_tier2_pct": 0.23,
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 4,
-      "views": 5318,
+      "views": 5550,
       "videos_count": 8,
       "shorts_count": 5,
       "long_count": 3,
       "uploads_90d": 8,
-      "shorts_views_90d": 5274,
+      "shorts_views_90d": 5506,
       "watch_hours_est_365d": 1.4,
       "total_likes": 77,
       "total_comments": 0,
-      "avg_views_per_video": 664.8,
-      "like_rate_pct": 1.45,
+      "avg_views_per_video": 693.8,
+      "like_rate_pct": 1.39,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.44,
@@ -45,7 +45,7 @@
           "overall_pct": 0.23,
           "subs_pct": 0.4,
           "subs_target": 1000,
-          "shorts_pct": 0.05,
+          "shorts_pct": 0.06,
           "shorts_target": 10000000,
           "hours_pct": 0.04,
           "hours_target": 4000
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 3,
-      "views": 884,
+      "views": 903,
       "videos_count": 8,
       "shorts_count": 4,
       "long_count": 4,
       "uploads_90d": 8,
-      "shorts_views_90d": 843,
+      "shorts_views_90d": 862,
       "watch_hours_est_365d": 1.4,
       "total_likes": 21,
       "total_comments": 4,
-      "avg_views_per_video": 110.5,
-      "like_rate_pct": 2.38,
+      "avg_views_per_video": 112.9,
+      "like_rate_pct": 2.33,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.29,
@@ -100,7 +100,7 @@
       "channel_title": "Clipnova politic",
       "title": "Cuenta de la luz en Chile: causas de las alzas y proyecciones tarifarias",
       "published_at": "2026-12-09T19:15:35Z",
-      "views": 116,
+      "views": 135,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 67,
@@ -117,12 +117,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las ventanas de los aviones tienen un agujero?",
       "published_at": "2026-12-09T18:15:30Z",
-      "views": 977,
+      "views": 1207,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 33,
       "format": "Short",
-      "like_rate_pct": 1.7,
+      "like_rate_pct": 1.4,
       "thumbnail": "https://i.ytimg.com/vi/GhvKT_G02P0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GhvKT_G02P0",
       "audit_score": 100,
@@ -151,7 +151,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "La trampa oculta del CAE en Chile",
       "published_at": "2026-12-09T16:59:30Z",
-      "views": 1108,
+      "views": 1109,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 46,
@@ -202,7 +202,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Sobrevivió a dos bombas atómicas",
       "published_at": "2026-12-09T14:41:50Z",
-      "views": 929,
+      "views": 930,
       "likes": 8,
       "comments": 0,
       "duration_seconds": 44,
@@ -371,8 +371,8 @@
     {
       "priority": "Fuerte",
       "category": "Contenido Ganador",
-      "title": "Replica el ángulo de tu video top (1.168 vistas)",
-      "detail": "'¡Robaron Londres con un queso!' en ClipNova Shorts lidera tus vistas. Crea una parte 2 o un tema hermano con el mismo gancho visual en los primeros 2 segundos."
+      "title": "Replica el ángulo de tu video top (1.207 vistas)",
+      "detail": "'¿Por qué las ventanas de los aviones tienen un agujero?' en ClipNova Shorts lidera tus vistas. Crea una parte 2 o un tema hermano con el mismo gancho visual en los primeros 2 segundos."
     },
     {
       "priority": "Alta",
@@ -389,7 +389,7 @@
     {
       "priority": "Óptimo",
       "category": "Fábrica 24/7 + Vision Gate v6.0",
-      "title": "Cola saludable en la nube: 20 Curiosidades y 13 Política listos",
+      "title": "Cola saludable en la nube: 19 Curiosidades y 13 Política listos",
       "detail": "La fábrica en GitHub Actions publica 5 videos/día con PC apagado y renueva el banco cada lunes a las 08:00 AM. Mantén la constancia durante 30 días continuos (150 videos) para que el algoritmo consolide audiencia fija."
     },
     {
@@ -440,12 +440,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La guerra real de 1932 en Australia donde un ejército perdió contra pájaros emúes",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué los barcos de 100 mil toneladas de acero flotan y no se hunden",
       "format": "9:16"
     },
@@ -465,6 +459,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Por qué las tapas de alcantarilla son redondas y casi nunca cuadradas",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El estafador que vendió la Torre Eiffel como chatarra dos veces en París",
       "format": "9:16"
     },
     {
