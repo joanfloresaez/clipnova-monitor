@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T13:06:19+00:00",
+  "generated_at": "2026-12-10T13:07:23+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 7,
-    "views": 7298,
+    "views": 7300,
     "videos": 17,
     "best_tier1_pct": 10.45,
     "best_tier2_pct": 0.23,
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 3,
-      "views": 990,
+      "views": 992,
       "videos_count": 8,
       "shorts_count": 4,
       "long_count": 4,
       "uploads_90d": 8,
-      "shorts_views_90d": 947,
+      "shorts_views_90d": 949,
       "watch_hours_est_365d": 1.5,
       "total_likes": 23,
       "total_comments": 4,
-      "avg_views_per_video": 123.8,
+      "avg_views_per_video": 124.0,
       "like_rate_pct": 2.32,
       "monetization": {
         "tier1_fan_funding": {
@@ -185,7 +185,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 316,
+      "views": 318,
       "likes": 6,
       "comments": 1,
       "duration_seconds": 85,
@@ -385,7 +385,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T13:06:19+00:00",
+    "updated_at": "2026-12-10T13:07:23+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -394,25 +394,25 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1042.6,
+      "views_per_day": 1042.9,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T13:06:19+00:00",
+          "ts": "2026-12-10T13:07:23+00:00",
           "subscribers": 7,
-          "views": 7298,
+          "views": 7300,
           "videos": 17,
           "shorts_views": 6308,
           "shorts_subs": 4,
-          "politic_views": 990,
+          "politic_views": 992,
           "politic_subs": 3
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 1044.0,
-      "avg_politic_short_views": 236.8,
+      "avg_politic_short_views": 237.2,
       "avg_politic_long_views": 10.8,
       "videos_over_1k": 4,
       "pending_curiosidades": 19,
