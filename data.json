@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T15:24:28+00:00",
+  "generated_at": "2026-12-10T15:31:10+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 8,
-    "views": 7501,
-    "videos": 19,
+    "views": 7507,
+    "videos": 20,
     "best_tier1_pct": 10.54,
     "best_tier2_pct": 0.28,
     "daily_quota": 7
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6487,
+      "views": 6491,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6443,
+      "shorts_views_90d": 6447,
       "watch_hours_est_365d": 1.4,
       "total_likes": 86,
       "total_comments": 0,
-      "avg_views_per_video": 648.7,
-      "like_rate_pct": 1.33,
+      "avg_views_per_video": 649.1,
+      "like_rate_pct": 1.32,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.54,
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 3,
-      "views": 1014,
+      "views": 1016,
       "videos_count": 8,
       "shorts_count": 4,
       "long_count": 4,
       "uploads_90d": 8,
-      "shorts_views_90d": 971,
+      "shorts_views_90d": 973,
       "watch_hours_est_365d": 1.5,
       "total_likes": 24,
       "total_comments": 4,
-      "avg_views_per_video": 126.8,
-      "like_rate_pct": 2.37,
+      "avg_views_per_video": 127.0,
+      "like_rate_pct": 2.36,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.29,
@@ -99,10 +99,10 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 0,
       "views": 0,
-      "videos_count": 0,
-      "shorts_count": 0,
+      "videos_count": 1,
+      "shorts_count": 1,
       "long_count": 0,
-      "uploads_90d": 0,
+      "uploads_90d": 1,
       "shorts_views_90d": 0,
       "watch_hours_est_365d": 0.0,
       "total_likes": 0,
@@ -111,14 +111,14 @@
       "like_rate_pct": 0.0,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 0.0,
+          "overall_pct": 3.33,
           "subs_pct": 0.0,
           "subs_target": 500,
           "shorts_pct": 0.0,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
-          "uploads_pct": 0.0,
+          "uploads_pct": 33.33,
           "uploads_target": 3
         },
         "tier2_adsense": {
@@ -175,6 +175,23 @@
   ],
   "videos": [
     {
+      "video_id": "PC6bPWDt-uw",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "3 frases que usan para hacerte dudar",
+      "published_at": "2026-12-10T15:30:59Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 59,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/PC6bPWDt-uw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/PC6bPWDt-uw",
+      "audit_score": 100,
+      "vision_score": 87
+    },
+    {
       "video_id": "_DntslZWAaw",
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
@@ -197,12 +214,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 166,
+      "views": 170,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 39,
       "format": "Short",
-      "like_rate_pct": 3.0,
+      "like_rate_pct": 2.9,
       "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
       "audit_score": 96,
@@ -214,7 +231,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Cuando Australia perdió contra los emúes",
       "published_at": "2026-12-10T02:28:01Z",
-      "views": 708,
+      "views": 709,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 39,
@@ -231,7 +248,7 @@
       "channel_title": "Clipnova politic",
       "title": "Cuenta de la luz en Chile: causas de las alzas y proyecciones tarifarias",
       "published_at": "2026-12-09T19:15:35Z",
-      "views": 143,
+      "views": 144,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 67,
@@ -299,7 +316,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 340,
+      "views": 341,
       "likes": 7,
       "comments": 1,
       "duration_seconds": 85,
@@ -367,7 +384,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "El accidente de chicle que creó el caucho sintético",
       "published_at": "2026-12-08T23:50:02Z",
-      "views": 1093,
+      "views": 1092,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 45,
@@ -499,7 +516,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T15:24:28+00:00",
+    "updated_at": "2026-12-10T15:31:10+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -508,25 +525,25 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1071.6,
+      "views_per_day": 1072.4,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T15:24:28+00:00",
+          "ts": "2026-12-10T15:31:10+00:00",
           "subscribers": 8,
-          "views": 7501,
-          "videos": 19,
-          "shorts_views": 6487,
+          "views": 7507,
+          "videos": 20,
+          "shorts_views": 6491,
           "shorts_subs": 5,
-          "politic_views": 1014,
+          "politic_views": 1016,
           "politic_subs": 3
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 920.4,
-      "avg_politic_short_views": 242.8,
+      "avg_curiosidades_short_views": 921.0,
+      "avg_politic_short_views": 243.2,
       "avg_politic_long_views": 10.8,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
@@ -564,7 +581,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 920 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 921 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -609,7 +626,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 920 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 921 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
@@ -771,12 +788,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "3 frases silenciosas que usa un manipulador para hacerte dudar de ti",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "El engaño de Theranos: cómo una gota de sangre estafó US$9.000 millones a Silicon Valley",
       "format": "16:9"
     },
@@ -791,6 +802,12 @@
       "channel_key": "imperios",
       "topic": "FTX al desnudo: cómo un joven de 30 años desapareció US$8.000 millones en cripto",
       "format": "16:9"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "Refuerzo intermitente: por qué tu cerebro se obsesiona con quien te ignora",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
