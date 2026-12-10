@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
-  "version": "6.0.0",
-  "generated_at": "2026-12-10T12:19:39+00:00",
+  "version": "6.2.0",
+  "generated_at": "2026-12-10T12:27:33+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 7,
-    "views": 7300,
+    "views": 7301,
     "videos": 17,
     "best_tier1_pct": 10.45,
     "best_tier2_pct": 0.23,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 4,
-      "views": 6308,
+      "views": 6309,
       "videos_count": 9,
       "shorts_count": 6,
       "long_count": 3,
       "uploads_90d": 9,
-      "shorts_views_90d": 6264,
+      "shorts_views_90d": 6265,
       "watch_hours_est_365d": 1.4,
       "total_likes": 81,
       "total_comments": 0,
-      "avg_views_per_video": 700.9,
+      "avg_views_per_video": 701.0,
       "like_rate_pct": 1.28,
       "monetization": {
         "tier1_fan_funding": {
@@ -117,7 +117,7 @@
       "channel_title": "Clipnova politic",
       "title": "Cuenta de la luz en Chile: causas de las alzas y proyecciones tarifarias",
       "published_at": "2026-12-09T19:15:35Z",
-      "views": 143,
+      "views": 144,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 67,
@@ -168,7 +168,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "La trampa oculta del CAE en Chile",
       "published_at": "2026-12-09T16:59:30Z",
-      "views": 1135,
+      "views": 1136,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 46,
@@ -185,7 +185,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 318,
+      "views": 317,
       "likes": 6,
       "comments": 1,
       "duration_seconds": 85,
@@ -384,36 +384,154 @@
       "vision_score": null
     }
   ],
+  "growth_plan": {
+    "updated_at": "2026-12-10T12:27:33+00:00",
+    "phase": {
+      "id": "fase_1_traccion",
+      "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
+      "budget_now": "$0 USD/mes (100% gratis en nube)",
+      "next_milestone": "Primer hito: 100 suscriptores y 50.000 vistas/mes"
+    },
+    "velocity": {
+      "days_tracked": 1,
+      "views_per_day": 1043.0,
+      "subs_per_week": 0.0,
+      "history_tail": [
+        {
+          "date": "2026-12-10",
+          "ts": "2026-12-10T12:27:33+00:00",
+          "subscribers": 7,
+          "views": 7301,
+          "videos": 17,
+          "shorts_views": 6309,
+          "shorts_subs": 4,
+          "politic_views": 992,
+          "politic_subs": 3
+        }
+      ]
+    },
+    "diagnostics": {
+      "avg_curiosidades_short_views": 1044.2,
+      "avg_politic_short_views": 237.2,
+      "avg_politic_long_views": 10.8,
+      "videos_over_1k": 4,
+      "pending_curiosidades": 19,
+      "pending_politica": 13,
+      "top_video_title": "¿Por qué las ventanas de los aviones tienen un agujero?",
+      "top_video_views": 1211
+    },
+    "applied_upgrades": [
+      "Motor Visual Híbrido v6.0 + Gate Gemini Vision (Curiosidades y Política)",
+      "Cierre CTA hablado en Short Curiosidades ('¿Conocías este dato?...')",
+      "Pregunta de debate + CTA en Clipnova Politic",
+      "Títulos cortos de alto CTR (<=55 caracteres) para celular",
+      "Duración calibrada: 38s Shorts Curiosidades y 180s Dossier 16:9",
+      "Fábrica 24/7 en la nube + renovación semanal basada en Top 5 ganadores"
+    ],
+    "resource_roadmap": [
+      {
+        "stage": "0 – 300 subs (Actual)",
+        "cost": "$0 USD/mes",
+        "stack": "GitHub Actions + Gemini Free + Openverse/SVG + Edge-TTS"
+      },
+      {
+        "stage": "300 – 1.000 subs",
+        "cost": "$5 – $10 USD/mes",
+        "stack": "Añadir FAL_KEY (Flux Schnell) para visuales cinematográficos únicos"
+      },
+      {
+        "stage": "1.000+ subs (Monetizado)",
+        "cost": "$15 – $25 USD/mes",
+        "stack": "FAL Flux + ElevenLabs voz insignia + Gemini API sin límite"
+      }
+    ],
+    "recommendations": [
+      {
+        "status": "En prueba",
+        "priority": "Alta",
+        "category": "Conversión a Suscriptores",
+        "title": "Shorts promedian 1044 vistas pero 0 comentarios: CTA ya activado",
+        "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
+      },
+      {
+        "status": "Aplicado",
+        "priority": "Alta",
+        "category": "Rescate Dossiers 16:9",
+        "title": "Largos 16:9 promedian 11 vistas vs 237 en Shorts políticos",
+        "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
+      },
+      {
+        "status": "Siguiente",
+        "priority": "Fuerte",
+        "category": "Fórmula Viral Comprobada",
+        "title": "Ya tienes 4 video(s) sobre 1.000 vistas (líder: 1.211)",
+        "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¿Por qué las ventanas de los aviones tienen un aguje') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
+      },
+      {
+        "status": "Aplicado",
+        "priority": "Media",
+        "category": "CTR en Celular",
+        "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
+        "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
+      },
+      {
+        "status": "Aplicado",
+        "priority": "Fuerte",
+        "category": "Engagement Política",
+        "title": "Clipnova Politic ya genera debate (4 comentarios orgánicos)",
+        "detail": "Activamos una pregunta directa de opinión al final de cada video político ('¿Y tú qué opinas? Déjalo en los comentarios...') para multiplicar comentarios y retención."
+      },
+      {
+        "status": "Recursos $0",
+        "priority": "Óptimo",
+        "category": "Plan de Costos y Recursos",
+        "title": "Presupuesto recomendado hoy: $0 USD/mes (no gastes todavía)",
+        "detail": "Con GitHub Actions + Gemini Vision v6.0 + Openverse/SVG + Edge-TTS ya superas 1.000 vistas/Short a costo $0. Recién al pasar 300-500 suscriptores te avisaré para evaluar: FAL Flux ($5-$10/mes) para visuales 100% cinematográficos o ElevenLabs ($5/mes)."
+      }
+    ]
+  },
   "recommendations": [
     {
-      "priority": "Fuerte",
-      "category": "Contenido Ganador",
-      "title": "Replica el ángulo de tu video top (1.211 vistas)",
-      "detail": "'¿Por qué las ventanas de los aviones tienen un agujero?' en ClipNova Shorts lidera tus vistas. Crea una parte 2 o un tema hermano con el mismo gancho visual en los primeros 2 segundos."
-    },
-    {
+      "status": "En prueba",
       "priority": "Alta",
-      "category": "Suscriptores YPP",
-      "title": "Activa un CTA de suscripción en el segundo 85% del video",
-      "detail": "Llevas 7 suscriptores combinados. Añadir una pregunta abierta al final del guion ('¿Conocías este dato? Comenta abajo y suscríbete') suele duplicar la conversión de vistas a suscriptores."
+      "category": "Conversión a Suscriptores",
+      "title": "Shorts promedian 1044 vistas pero 0 comentarios: CTA ya activado",
+      "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
+      "status": "Aplicado",
+      "priority": "Alta",
+      "category": "Rescate Dossiers 16:9",
+      "title": "Largos 16:9 promedian 11 vistas vs 237 en Shorts políticos",
+      "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
+    },
+    {
+      "status": "Siguiente",
+      "priority": "Fuerte",
+      "category": "Fórmula Viral Comprobada",
+      "title": "Ya tienes 4 video(s) sobre 1.000 vistas (líder: 1.211)",
+      "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¿Por qué las ventanas de los aviones tienen un aguje') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
+    },
+    {
+      "status": "Aplicado",
       "priority": "Media",
-      "category": "Retención y Likes",
-      "title": "Sube la tasa de likes en ClipNova Shorts, Clipnova politic",
-      "detail": "Cuando la tasa de likes está bajo 3%, prueba ganchos de intriga con cifra concreta en el primer segundo y fija un comentario provocador en YouTube apenas se publique el video."
+      "category": "CTR en Celular",
+      "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
+      "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
     },
     {
+      "status": "Aplicado",
+      "priority": "Fuerte",
+      "category": "Engagement Política",
+      "title": "Clipnova Politic ya genera debate (4 comentarios orgánicos)",
+      "detail": "Activamos una pregunta directa de opinión al final de cada video político ('¿Y tú qué opinas? Déjalo en los comentarios...') para multiplicar comentarios y retención."
+    },
+    {
+      "status": "Recursos $0",
       "priority": "Óptimo",
-      "category": "Fábrica 24/7 + Vision Gate v6.0",
-      "title": "Cola saludable en la nube: 19 Curiosidades y 13 Política listos",
-      "detail": "La fábrica en GitHub Actions publica 5 videos/día con PC apagado y renueva el banco cada lunes a las 08:00 AM. Mantén la constancia durante 30 días continuos (150 videos) para que el algoritmo consolide audiencia fija."
-    },
-    {
-      "priority": "Media",
-      "category": "CTR y Búsqueda",
-      "title": "Usa títulos bajo 58 caracteres con contraste o pregunta",
-      "detail": "En celular los títulos largos se cortan. Prioriza fórmulas como 'Por qué...', 'El error que...' o cifras en pesos/dólares para disparar el CTR en el feed de inicio y Shorts."
+      "category": "Plan de Costos y Recursos",
+      "title": "Presupuesto recomendado hoy: $0 USD/mes (no gastes todavía)",
+      "detail": "Con GitHub Actions + Gemini Vision v6.0 + Openverse/SVG + Edge-TTS ya superas 1.000 vistas/Short a costo $0. Recién al pasar 300-500 suscriptores te avisaré para evaluar: FAL Flux ($5-$10/mes) para visuales 100% cinematográficos o ElevenLabs ($5/mes)."
     }
   ],
   "schedule": [
@@ -443,7 +561,7 @@
       "hour": "19:00",
       "channel": "Clipnova politic",
       "aspect_ratio": "16:9",
-      "label": "Dossier Político Estelar (16:9 Horizontal Alto RPM)"
+      "label": "Dossier Político Estelar (16:9 Horizontal Alto RPM · 3 min ágiles)"
     },
     {
       "slot": "curiosidades_3",

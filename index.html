@@ -337,13 +337,24 @@
 
     <!-- TAB 4: MEJORAS IA -->
     <section id="tab-recs" class="tab-pane">
-      <div class="card">
-        <div class="card-title"><span>Plan de Mejoras Recomendadas (IA)</span><span class="pill sky">En vivo</span></div>
-        <p class="muted-note" style="margin-top:0;">
-          Diagnóstico automático calculado sobre tus vistas, likes, formatos y avance hacia monetización en ambos canales.
-        </p>
+      <div class="card" id="missionCard">
+        <div class="card-title"><span>🎯 Misión Monetización (Plan Vivo)</span><span class="pill" id="missionPhasePill">Activo</span></div>
+        <div style="font-size:15px;font-weight:800;margin-bottom:4px;" id="missionPhaseTitle">Cargando fase...</div>
+        <div class="muted-note" id="missionNextMilestone">Se recalcula automáticamente en cada sincronización según tus vistas y suscriptores.</div>
+        <div class="mini-stats" style="margin-top:10px;" id="missionDiagGrid"></div>
       </div>
+
       <div id="recsList"></div>
+
+      <div class="card" style="margin-top:12px;">
+        <div class="card-title"><span>✅ Mejoras Aplicadas Automáticamente</span></div>
+        <div id="appliedUpgradesList" class="muted-note"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>💳 Plan de Costos y Recursos (Por Hitos)</span></div>
+        <div id="resourceRoadmapList"></div>
+      </div>
     </section>
   </main>
 
@@ -597,18 +608,57 @@
         document.getElementById("cloudActionsBtn").href = data.cloud_actions_url;
       }
 
-      // Mejoras IA
+      // Plan Evolutivo Misión Monetización + Mejoras IA
+      const gp = data.growth_plan || {};
+      const ph = gp.phase || {};
+      const dg = gp.diagnostics || {};
+      if (ph.label) {
+        document.getElementById("missionPhaseTitle").textContent = ph.label;
+        document.getElementById("missionPhasePill").textContent = ph.budget_now || "$0/mes";
+        document.getElementById("missionNextMilestone").textContent = `Próximo hito: ${ph.next_milestone || "500 suscriptores (YPP)"} · Actualización automática en cada sync.`;
+      }
+      document.getElementById("missionDiagGrid").innerHTML = `
+        <div><strong>${fmt(Math.round(dg.avg_curiosidades_short_views || 0))}</strong><span>Prom. Shorts Cur.</span></div>
+        <div><strong>${fmt(Math.round(dg.avg_politic_short_views || 0))} / ${fmt(Math.round(dg.avg_politic_long_views || 0))}</strong><span>Pol. 9:16 / 16:9</span></div>
+        <div><strong style="color:var(--lime)">${fmt(dg.videos_over_1k || 0)}</strong><span>Videos &gt;1.000</span></div>
+      `;
+
+      const statusIcon = (st) => {
+        const s = (st || "").toLowerCase();
+        if (s.includes("logrado")) return "🏆 ";
+        if (s.includes("aplicado")) return "✅ ";
+        if (s.includes("prueba")) return "🔄 ";
+        if (s.includes("recurso")) return "💳 ";
+        return "🎯 ";
+      };
       document.getElementById("recsList").innerHTML = (data.recommendations || []).map((r) => {
         const cls = (r.priority || "").toLowerCase();
         const pillCls = cls === "alta" ? "rose" : (cls === "media" ? "gold" : (cls === "fuerte" ? "sky" : ""));
+        const stTxt = r.status ? `${statusIcon(r.status)}${r.status} · ` : "";
         return `
           <article class="rec-card ${cls}">
-            <span class="pill ${pillCls}">${r.priority} · ${r.category}</span>
+            <span class="pill ${pillCls}">${stTxt}${r.category}</span>
             <h3>${r.title}</h3>
             <p>${r.detail}</p>
           </article>
         `;
       }).join("");
+
+      const applied = gp.applied_upgrades || [];
+      document.getElementById("appliedUpgradesList").innerHTML = applied.length
+        ? applied.map((item) => `<div style="padding:5px 0;border-bottom:1px solid var(--border);color:#e2e8f0;">✅ ${item}</div>`).join("")
+        : "Sin registros aún.";
+
+      const roadmap = gp.resource_roadmap || [];
+      document.getElementById("resourceRoadmapList").innerHTML = roadmap.map((rm) => `
+        <div class="schedule-row">
+          <div style="padding-right:8px;">
+            <div style="font-weight:700;">${rm.stage}</div>
+            <div class="muted-note">${rm.stack}</div>
+          </div>
+          <span class="pill gold">${rm.cost}</span>
+        </div>
+      `).join("");
 
       updateCountdown();
     }
