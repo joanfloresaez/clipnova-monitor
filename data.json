@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-10T20:01:21+00:00",
+  "generated_at": "2026-12-10T21:02:58+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 9,
-    "views": 7791,
-    "videos": 23,
+    "views": 7804,
+    "videos": 24,
     "best_tier1_pct": 10.55,
     "best_tier2_pct": 0.29,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6665,
+      "views": 6661,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6621,
+      "shorts_views_90d": 6617,
       "watch_hours_est_365d": 1.4,
       "total_likes": 89,
       "total_comments": 0,
-      "avg_views_per_video": 666.5,
+      "avg_views_per_video": 666.1,
       "like_rate_pct": 1.34,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 4,
-      "views": 1116,
+      "views": 1131,
       "videos_count": 10,
       "shorts_count": 6,
       "long_count": 4,
       "uploads_90d": 10,
-      "shorts_views_90d": 1071,
+      "shorts_views_90d": 1086,
       "watch_hours_est_365d": 1.5,
       "total_likes": 27,
       "total_comments": 4,
-      "avg_views_per_video": 111.6,
-      "like_rate_pct": 2.42,
+      "avg_views_per_video": 113.1,
+      "like_rate_pct": 2.39,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.38,
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 0,
-      "views": 4,
+      "views": 6,
       "videos_count": 2,
       "shorts_count": 2,
       "long_count": 0,
       "uploads_90d": 2,
-      "shorts_views_90d": 4,
+      "shorts_views_90d": 6,
       "watch_hours_est_365d": 0.0,
       "total_likes": 0,
       "total_comments": 0,
-      "avg_views_per_video": 2.0,
+      "avg_views_per_video": 3.0,
       "like_rate_pct": 0.0,
       "monetization": {
         "tier1_fan_funding": {
@@ -139,26 +139,26 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 0,
       "views": 6,
-      "videos_count": 1,
-      "shorts_count": 1,
+      "videos_count": 2,
+      "shorts_count": 2,
       "long_count": 0,
-      "uploads_90d": 1,
+      "uploads_90d": 2,
       "shorts_views_90d": 6,
       "watch_hours_est_365d": 0.0,
       "total_likes": 2,
       "total_comments": 0,
-      "avg_views_per_video": 6.0,
+      "avg_views_per_video": 3.0,
       "like_rate_pct": 33.33,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 3.33,
+          "overall_pct": 6.67,
           "subs_pct": 0.0,
           "subs_target": 500,
           "shorts_pct": 0.0,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
-          "uploads_pct": 33.33,
+          "uploads_pct": 66.67,
           "uploads_target": 3
         },
         "tier2_adsense": {
@@ -175,12 +175,29 @@
   ],
   "videos": [
     {
+      "video_id": "kVu1XpKwWpE",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "How a Melted Candy Bar Created the Microwave",
+      "published_at": "2026-12-10T21:02:32Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 48,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/kVu1XpKwWpE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/kVu1XpKwWpE",
+      "audit_score": 100,
+      "vision_score": 88
+    },
+    {
       "video_id": "RmkB-X_J66o",
       "channel_key": "imperios",
       "channel_title": "ClipNova Imperios",
       "title": "El efecto Benjamín Franklin: el truco psicológico para caerle bi",
       "published_at": "2026-12-10T18:17:34Z",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 47,
@@ -197,12 +214,12 @@
       "channel_title": "Clipnova politic",
       "title": "Chile y la guerra por el litio: ¿EE. UU. o China?",
       "published_at": "2026-12-10T17:03:43Z",
-      "views": 64,
+      "views": 79,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 91,
       "format": "Short",
-      "like_rate_pct": 1.6,
+      "like_rate_pct": 1.3,
       "thumbnail": "https://i.ytimg.com/vi/AhFo3Z5olYs/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/AhFo3Z5olYs",
       "audit_score": 97,
@@ -350,7 +367,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "La trampa oculta del CAE en Chile",
       "published_at": "2026-12-09T16:59:30Z",
-      "views": 1137,
+      "views": 1135,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 46,
@@ -401,7 +418,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "Sobrevivió a dos bombas atómicas",
       "published_at": "2026-12-09T14:41:50Z",
-      "views": 935,
+      "views": 933,
       "likes": 8,
       "comments": 0,
       "duration_seconds": 44,
@@ -567,7 +584,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-10T20:01:21+00:00",
+    "updated_at": "2026-12-10T21:02:58+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -576,25 +593,25 @@
     },
     "velocity": {
       "days_tracked": 1,
-      "views_per_day": 1113.0,
+      "views_per_day": 1114.9,
       "subs_per_week": 0.0,
       "history_tail": [
         {
           "date": "2026-12-10",
-          "ts": "2026-12-10T20:01:21+00:00",
+          "ts": "2026-12-10T21:02:58+00:00",
           "subscribers": 9,
-          "views": 7791,
-          "videos": 23,
-          "shorts_views": 6665,
+          "views": 7804,
+          "videos": 24,
+          "shorts_views": 6661,
           "shorts_subs": 5,
-          "politic_views": 1116,
+          "politic_views": 1131,
           "politic_subs": 4
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 945.9,
-      "avg_politic_short_views": 178.5,
+      "avg_curiosidades_short_views": 945.3,
+      "avg_politic_short_views": 181.0,
       "avg_politic_long_views": 11.2,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
@@ -632,14 +649,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 946 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 945 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 11 vistas vs 178 en Shorts políticos",
+        "title": "Largos 16:9 promedian 11 vistas vs 181 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -653,7 +670,7 @@
         "status": "Aplicado",
         "priority": "Media",
         "category": "CTR en Celular",
-        "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
+        "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
         "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
       },
       {
@@ -677,14 +694,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 946 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 945 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 11 vistas vs 178 en Shorts políticos",
+      "title": "Largos 16:9 promedian 11 vistas vs 181 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
@@ -698,7 +715,7 @@
       "status": "Aplicado",
       "priority": "Media",
       "category": "CTR en Celular",
-      "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
+      "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
       "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
     },
     {
@@ -863,12 +880,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "How a 10-second melted chocolate accident invented the microwave oven",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "Why 100,000-ton steel cruise ships float instead of sinking",
       "format": "9:16"
     },
@@ -882,6 +893,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "Why manhole covers are almost always round and never square",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "What happens to your brain after 72 hours without sleep",
       "format": "9:16"
     }
   ],
