@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T00:11:02+00:00",
+  "generated_at": "2026-12-11T00:17:12+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 10,
-    "views": 7919,
-    "videos": 25,
+    "views": 7905,
+    "videos": 26,
     "best_tier1_pct": 10.55,
     "best_tier2_pct": 0.29,
     "daily_quota": 7
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 5,
-      "views": 1201,
+      "views": 1187,
       "videos_count": 11,
       "shorts_count": 6,
       "long_count": 5,
       "uploads_90d": 11,
-      "shorts_views_90d": 1155,
+      "shorts_views_90d": 1141,
       "watch_hours_est_365d": 1.6,
       "total_likes": 27,
       "total_comments": 4,
-      "avg_views_per_video": 109.2,
-      "like_rate_pct": 2.25,
+      "avg_views_per_video": 107.9,
+      "like_rate_pct": 2.27,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.47,
@@ -99,26 +99,26 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 0,
       "views": 16,
-      "videos_count": 2,
-      "shorts_count": 2,
+      "videos_count": 3,
+      "shorts_count": 3,
       "long_count": 0,
-      "uploads_90d": 2,
+      "uploads_90d": 3,
       "shorts_views_90d": 16,
       "watch_hours_est_365d": 0.0,
       "total_likes": 0,
       "total_comments": 0,
-      "avg_views_per_video": 8.0,
+      "avg_views_per_video": 5.3,
       "like_rate_pct": 0.0,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 6.67,
+          "overall_pct": 10.0,
           "subs_pct": 0.0,
           "subs_target": 500,
           "shorts_pct": 0.0,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
-          "uploads_pct": 66.67,
+          "uploads_pct": 100.0,
           "uploads_target": 3
         },
         "tier2_adsense": {
@@ -174,6 +174,23 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "Rq1l6a5qRpE",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "Robó 9.000 Millones Con Una Gota De Sangre",
+      "published_at": "2026-12-11T00:17:11Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 62,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/Rq1l6a5qRpE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Rq1l6a5qRpE",
+      "audit_score": 100,
+      "vision_score": 85
+    },
     {
       "video_id": "mrYUMqzWYoc",
       "channel_key": "politics",
@@ -231,7 +248,7 @@
       "channel_title": "Clipnova politic",
       "title": "Chile y la guerra por el litio: ¿EE. UU. o China?",
       "published_at": "2026-12-10T17:03:43Z",
-      "views": 92,
+      "views": 88,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 91,
@@ -248,12 +265,12 @@
       "channel_title": "Clipnova politic",
       "title": "Chile 2027: ¿En qué se van los US$25 mil millones de deuda?",
       "published_at": "2026-12-10T16:33:59Z",
-      "views": 54,
+      "views": 44,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 82,
       "format": "Short",
-      "like_rate_pct": 3.7,
+      "like_rate_pct": 4.5,
       "thumbnail": "https://i.ytimg.com/vi/btiv-MCIRd8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/btiv-MCIRd8",
       "audit_score": 97,
@@ -601,7 +618,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T00:11:02+00:00",
+    "updated_at": "2026-12-11T00:17:12+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -610,7 +627,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 546.0,
+      "views_per_day": 532.0,
       "subs_per_week": 14.0,
       "history_tail": [
         {
@@ -626,20 +643,20 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T00:11:02+00:00",
+          "ts": "2026-12-11T00:17:12+00:00",
           "subscribers": 10,
-          "views": 7919,
-          "videos": 25,
+          "views": 7905,
+          "videos": 26,
           "shorts_views": 6688,
           "shorts_subs": 5,
-          "politic_views": 1201,
+          "politic_views": 1187,
           "politic_subs": 5
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 949.1,
-      "avg_politic_short_views": 192.5,
+      "avg_politic_short_views": 190.2,
       "avg_politic_long_views": 9.2,
       "videos_over_1k": 4,
       "pending_curiosidades": 18,
@@ -684,7 +701,7 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 9 vistas vs 192 en Shorts políticos",
+        "title": "Largos 16:9 promedian 9 vistas vs 190 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -698,7 +715,7 @@
         "status": "Aplicado",
         "priority": "Media",
         "category": "CTR en Celular",
-        "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
+        "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
         "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
       },
       {
@@ -729,7 +746,7 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 9 vistas vs 192 en Shorts políticos",
+      "title": "Largos 16:9 promedian 9 vistas vs 190 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
@@ -743,7 +760,7 @@
       "status": "Aplicado",
       "priority": "Media",
       "category": "CTR en Celular",
-      "title": "4 de tus últimos 10 videos tenían títulos >58 caracteres",
+      "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
       "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
     },
     {
@@ -884,12 +901,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "El engaño de Theranos: cómo una gota de sangre estafó US$9.000 millones a Silicon Valley",
-      "format": "16:9"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "FTX al desnudo: cómo un joven de 30 años desapareció US$8.000 millones en cripto",
       "format": "16:9"
     },
@@ -904,6 +915,12 @@
       "channel_key": "imperios",
       "topic": "Por qué quebró Blockbuster tras rechazar comprar Netflix por US$50 millones",
       "format": "16:9"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "La táctica del pie en la puerta que usan vendedores y estafadores contigo cada día",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
