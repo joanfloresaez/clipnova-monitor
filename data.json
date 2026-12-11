@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T18:32:20+00:00",
+  "generated_at": "2026-12-11T19:25:13+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 14,
-    "views": 9948,
+    "views": 9998,
     "videos": 31,
     "best_tier1_pct": 10.85,
     "best_tier2_pct": 0.44,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 8,
-      "views": 8379,
+      "views": 8424,
       "videos_count": 12,
       "shorts_count": 9,
       "long_count": 3,
       "uploads_90d": 12,
-      "shorts_views_90d": 8335,
+      "shorts_views_90d": 8380,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 122,
+      "total_likes": 123,
       "total_comments": 0,
-      "avg_views_per_video": 698.2,
+      "avg_views_per_video": 702.0,
       "like_rate_pct": 1.46,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1411,
+      "views": 1416,
       "videos_count": 12,
       "shorts_count": 7,
       "long_count": 5,
       "uploads_90d": 12,
-      "shorts_views_90d": 1362,
+      "shorts_views_90d": 1367,
       "watch_hours_est_365d": 1.6,
       "total_likes": 28,
       "total_comments": 4,
-      "avg_views_per_video": 117.6,
+      "avg_views_per_video": 118.0,
       "like_rate_pct": 1.98,
       "monetization": {
         "tier1_fan_funding": {
@@ -197,12 +197,12 @@
       "channel_title": "Clipnova politic",
       "title": "¿Cambió tu sueldo líquido? La verdad tras la reforma",
       "published_at": "2026-12-11T16:57:04Z",
-      "views": 5,
+      "views": 7,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 76,
       "format": "Short",
-      "like_rate_pct": 20.0,
+      "like_rate_pct": 14.3,
       "thumbnail": "https://i.ytimg.com/vi/ZmlR3k-5Bqw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ZmlR3k-5Bqw",
       "audit_score": 97,
@@ -231,12 +231,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo un chocolate derretido creó el microondas?",
       "published_at": "2026-12-11T13:09:14Z",
-      "views": 330,
-      "likes": 4,
+      "views": 371,
+      "likes": 5,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
-      "like_rate_pct": 1.2,
+      "like_rate_pct": 1.3,
       "thumbnail": "https://i.ytimg.com/vi/6K19BsgWPzo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/6K19BsgWPzo",
       "audit_score": 100,
@@ -401,7 +401,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 441,
+      "views": 445,
       "likes": 8,
       "comments": 0,
       "duration_seconds": 39,
@@ -503,7 +503,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 412,
+      "views": 415,
       "likes": 7,
       "comments": 1,
       "duration_seconds": 85,
@@ -703,7 +703,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T18:32:20+00:00",
+    "updated_at": "2026-12-11T19:25:13+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -712,7 +712,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2575.0,
+      "views_per_day": 2625.0,
       "subs_per_week": 42.0,
       "history_tail": [
         {
@@ -728,20 +728,20 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T18:32:20+00:00",
+          "ts": "2026-12-11T19:25:13+00:00",
           "subscribers": 14,
-          "views": 9948,
+          "views": 9998,
           "videos": 31,
-          "shorts_views": 8379,
+          "shorts_views": 8424,
           "shorts_subs": 8,
-          "politic_views": 1411,
+          "politic_views": 1416,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 926.1,
-      "avg_politic_short_views": 194.6,
+      "avg_curiosidades_short_views": 931.1,
+      "avg_politic_short_views": 195.3,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 5,
       "pending_curiosidades": 16,
@@ -779,7 +779,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 926 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 931 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -824,7 +824,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 926 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 931 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
