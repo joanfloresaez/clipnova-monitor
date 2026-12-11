@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T13:09:14+00:00",
+  "generated_at": "2026-12-11T14:05:45+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 13,
-    "views": 9524,
+    "views": 9539,
     "videos": 28,
     "best_tier1_pct": 10.75,
     "best_tier2_pct": 0.39,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 7,
-      "views": 8034,
+      "views": 8046,
       "videos_count": 12,
       "shorts_count": 9,
       "long_count": 3,
       "uploads_90d": 12,
-      "shorts_views_90d": 7990,
+      "shorts_views_90d": 8002,
       "watch_hours_est_365d": 1.4,
       "total_likes": 118,
       "total_comments": 0,
-      "avg_views_per_video": 669.5,
+      "avg_views_per_video": 670.5,
       "like_rate_pct": 1.47,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1384,
+      "views": 1387,
       "videos_count": 11,
       "shorts_count": 6,
       "long_count": 5,
       "uploads_90d": 11,
-      "shorts_views_90d": 1335,
+      "shorts_views_90d": 1338,
       "watch_hours_est_365d": 1.6,
       "total_likes": 27,
       "total_comments": 4,
-      "avg_views_per_video": 125.8,
+      "avg_views_per_video": 126.1,
       "like_rate_pct": 1.95,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,8 +179,8 @@
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo un chocolate derretido creó el microondas?",
-      "published_at": "2026-12-11T13:08:48Z",
-      "views": 0,
+      "published_at": "2026-12-11T13:09:14Z",
+      "views": 12,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 38,
@@ -299,12 +299,12 @@
       "channel_title": "Clipnova politic",
       "title": "Chile 2027: ¿En qué se van los US$25 mil millones de deuda?",
       "published_at": "2026-12-10T16:33:59Z",
-      "views": 112,
+      "views": 115,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 82,
       "format": "Short",
-      "like_rate_pct": 1.8,
+      "like_rate_pct": 1.7,
       "thumbnail": "https://i.ytimg.com/vi/btiv-MCIRd8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/btiv-MCIRd8",
       "audit_score": 97,
@@ -652,7 +652,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T13:09:14+00:00",
+    "updated_at": "2026-12-11T14:05:45+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -661,7 +661,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2151.0,
+      "views_per_day": 2166.0,
       "subs_per_week": 35.0,
       "history_tail": [
         {
@@ -677,20 +677,20 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T13:09:14+00:00",
+          "ts": "2026-12-11T14:05:45+00:00",
           "subscribers": 13,
-          "views": 9524,
+          "views": 9539,
           "videos": 28,
-          "shorts_views": 8034,
+          "shorts_views": 8046,
           "shorts_subs": 7,
-          "politic_views": 1384,
+          "politic_views": 1387,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 887.8,
-      "avg_politic_short_views": 222.5,
+      "avg_curiosidades_short_views": 889.1,
+      "avg_politic_short_views": 223.0,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 5,
       "pending_curiosidades": 16,
@@ -728,14 +728,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 888 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 889 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 10 vistas vs 222 en Shorts políticos",
+        "title": "Largos 16:9 promedian 10 vistas vs 223 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -773,14 +773,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 888 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 889 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 10 vistas vs 222 en Shorts políticos",
+      "title": "Largos 16:9 promedian 10 vistas vs 223 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
