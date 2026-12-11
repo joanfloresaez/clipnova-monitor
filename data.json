@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T00:17:12+00:00",
+  "generated_at": "2026-12-11T00:39:24+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 10,
-    "views": 7905,
+    "views": 7910,
     "videos": 26,
     "best_tier1_pct": 10.55,
     "best_tier2_pct": 0.29,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 5,
-      "views": 6688,
+      "views": 6692,
       "videos_count": 10,
       "shorts_count": 7,
       "long_count": 3,
       "uploads_90d": 10,
-      "shorts_views_90d": 6644,
+      "shorts_views_90d": 6648,
       "watch_hours_est_365d": 1.4,
       "total_likes": 89,
       "total_comments": 0,
-      "avg_views_per_video": 668.8,
+      "avg_views_per_video": 669.2,
       "like_rate_pct": 1.33,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 0,
-      "views": 16,
+      "views": 17,
       "videos_count": 3,
       "shorts_count": 3,
       "long_count": 0,
       "uploads_90d": 3,
-      "shorts_views_90d": 16,
+      "shorts_views_90d": 17,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 0,
+      "total_likes": 1,
       "total_comments": 0,
-      "avg_views_per_video": 5.3,
-      "like_rate_pct": 0.0,
+      "avg_views_per_video": 5.7,
+      "like_rate_pct": 5.88,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.0,
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Robó 9.000 Millones Con Una Gota De Sangre",
       "published_at": "2026-12-11T00:17:11Z",
-      "views": 0,
-      "likes": 0,
+      "views": 1,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 62,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 100.0,
       "thumbnail": "https://i.ytimg.com/vi/Rq1l6a5qRpE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Rq1l6a5qRpE",
       "audit_score": 100,
@@ -486,7 +486,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "El accidente de chicle que creó el caucho sintético",
       "published_at": "2026-12-08T23:50:02Z",
-      "views": 1094,
+      "views": 1098,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 45,
@@ -618,7 +618,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T00:17:12+00:00",
+    "updated_at": "2026-12-11T00:39:24+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -627,7 +627,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 532.0,
+      "views_per_day": 537.0,
       "subs_per_week": 14.0,
       "history_tail": [
         {
@@ -643,11 +643,11 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T00:17:12+00:00",
+          "ts": "2026-12-11T00:39:24+00:00",
           "subscribers": 10,
-          "views": 7905,
+          "views": 7910,
           "videos": 26,
-          "shorts_views": 6688,
+          "shorts_views": 6692,
           "shorts_subs": 5,
           "politic_views": 1187,
           "politic_subs": 5
@@ -655,7 +655,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 949.1,
+      "avg_curiosidades_short_views": 949.7,
       "avg_politic_short_views": 190.2,
       "avg_politic_long_views": 9.2,
       "videos_over_1k": 4,
@@ -694,7 +694,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 949 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 950 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -739,7 +739,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 949 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 950 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
