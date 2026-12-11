@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T14:41:25+00:00",
+  "generated_at": "2026-12-11T15:21:33+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 13,
-    "views": 9685,
-    "videos": 28,
+    "views": 9751,
+    "videos": 29,
     "best_tier1_pct": 10.75,
     "best_tier2_pct": 0.39,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 7,
-      "views": 8184,
+      "views": 8251,
       "videos_count": 12,
       "shorts_count": 9,
       "long_count": 3,
       "uploads_90d": 12,
-      "shorts_views_90d": 8140,
+      "shorts_views_90d": 8207,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 120,
+      "total_likes": 121,
       "total_comments": 0,
-      "avg_views_per_video": 682.0,
+      "avg_views_per_video": 687.6,
       "like_rate_pct": 1.47,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1395,
+      "views": 1394,
       "videos_count": 11,
       "shorts_count": 6,
       "long_count": 5,
       "uploads_90d": 11,
-      "shorts_views_90d": 1346,
+      "shorts_views_90d": 1345,
       "watch_hours_est_365d": 1.6,
       "total_likes": 27,
       "total_comments": 4,
-      "avg_views_per_video": 126.8,
+      "avg_views_per_video": 126.7,
       "like_rate_pct": 1.94,
       "monetization": {
         "tier1_fan_funding": {
@@ -139,26 +139,26 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 0,
       "views": 36,
-      "videos_count": 2,
-      "shorts_count": 2,
+      "videos_count": 3,
+      "shorts_count": 3,
       "long_count": 0,
-      "uploads_90d": 2,
+      "uploads_90d": 3,
       "shorts_views_90d": 36,
       "watch_hours_est_365d": 0.0,
       "total_likes": 3,
       "total_comments": 0,
-      "avg_views_per_video": 18.0,
+      "avg_views_per_video": 12.0,
       "like_rate_pct": 8.33,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 6.67,
+          "overall_pct": 10.0,
           "subs_pct": 0.0,
           "subs_target": 500,
           "shorts_pct": 0.0,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
-          "uploads_pct": 66.67,
+          "uploads_pct": 100.0,
           "uploads_target": 3
         },
         "tier2_adsense": {
@@ -175,13 +175,30 @@
   ],
   "videos": [
     {
+      "video_id": "l7TjJF4uUnw",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Don't 100,000-Ton Ships Sink?",
+      "published_at": "2026-12-11T15:21:30Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 50,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/l7TjJF4uUnw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/l7TjJF4uUnw",
+      "audit_score": 100,
+      "vision_score": 88
+    },
+    {
       "video_id": "6K19BsgWPzo",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo un chocolate derretido creó el microondas?",
       "published_at": "2026-12-11T13:09:14Z",
-      "views": 144,
-      "likes": 2,
+      "views": 213,
+      "likes": 3,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
@@ -197,7 +214,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si pasas 72 horas sin dormir?",
       "published_at": "2026-12-11T02:08:05Z",
-      "views": 1073,
+      "views": 1071,
       "likes": 29,
       "comments": 0,
       "duration_seconds": 42,
@@ -282,7 +299,7 @@
       "channel_title": "Clipnova politic",
       "title": "Chile y la guerra por el litio: ¿EE. UU. o China?",
       "published_at": "2026-12-10T17:03:43Z",
-      "views": 188,
+      "views": 184,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 91,
@@ -299,7 +316,7 @@
       "channel_title": "Clipnova politic",
       "title": "Chile 2027: ¿En qué se van los US$25 mil millones de deuda?",
       "published_at": "2026-12-10T16:33:59Z",
-      "views": 115,
+      "views": 119,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 82,
@@ -350,7 +367,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 441,
+      "views": 440,
       "likes": 8,
       "comments": 0,
       "duration_seconds": 39,
@@ -435,7 +452,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "La trampa oculta del CAE en Chile",
       "published_at": "2026-12-09T16:59:30Z",
-      "views": 1137,
+      "views": 1138,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 46,
@@ -452,7 +469,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 412,
+      "views": 411,
       "likes": 7,
       "comments": 1,
       "duration_seconds": 85,
@@ -652,7 +669,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T14:41:25+00:00",
+    "updated_at": "2026-12-11T15:21:33+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -661,7 +678,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2312.0,
+      "views_per_day": 2378.0,
       "subs_per_week": 35.0,
       "history_tail": [
         {
@@ -677,20 +694,20 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T14:41:25+00:00",
+          "ts": "2026-12-11T15:21:33+00:00",
           "subscribers": 13,
-          "views": 9685,
-          "videos": 28,
-          "shorts_views": 8184,
+          "views": 9751,
+          "videos": 29,
+          "shorts_views": 8251,
           "shorts_subs": 7,
-          "politic_views": 1395,
+          "politic_views": 1394,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 904.4,
-      "avg_politic_short_views": 224.3,
+      "avg_curiosidades_short_views": 911.9,
+      "avg_politic_short_views": 224.2,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 5,
       "pending_curiosidades": 16,
@@ -728,7 +745,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 904 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 912 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -773,7 +790,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 904 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 912 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
@@ -959,12 +976,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why 100,000-ton steel cruise ships float instead of sinking",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The real 1932 war in Australia where an army lost to emus",
       "format": "9:16"
     },
@@ -978,6 +989,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "What happens to your brain after 72 hours without sleep",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "The con man who sold the Eiffel Tower for scrap metal twice",
       "format": "9:16"
     }
   ],
