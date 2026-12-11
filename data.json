@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T11:55:02+00:00",
+  "generated_at": "2026-12-11T13:09:14+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 13,
-    "views": 9508,
-    "videos": 27,
+    "views": 9524,
+    "videos": 28,
     "best_tier1_pct": 10.75,
     "best_tier2_pct": 0.39,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 7,
-      "views": 8022,
-      "videos_count": 11,
-      "shorts_count": 8,
+      "views": 8034,
+      "videos_count": 12,
+      "shorts_count": 9,
       "long_count": 3,
-      "uploads_90d": 11,
-      "shorts_views_90d": 7978,
+      "uploads_90d": 12,
+      "shorts_views_90d": 7990,
       "watch_hours_est_365d": 1.4,
       "total_likes": 118,
       "total_comments": 0,
-      "avg_views_per_video": 729.3,
+      "avg_views_per_video": 669.5,
       "like_rate_pct": 1.47,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 0,
-      "views": 66,
+      "views": 70,
       "videos_count": 3,
       "shorts_count": 3,
       "long_count": 0,
       "uploads_90d": 3,
-      "shorts_views_90d": 66,
+      "shorts_views_90d": 70,
       "watch_hours_est_365d": 0.0,
       "total_likes": 3,
       "total_comments": 0,
-      "avg_views_per_video": 22.0,
-      "like_rate_pct": 4.55,
+      "avg_views_per_video": 23.3,
+      "like_rate_pct": 4.29,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.0,
@@ -175,12 +175,29 @@
   ],
   "videos": [
     {
+      "video_id": "6K19BsgWPzo",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Cómo un chocolate derretido creó el microondas?",
+      "published_at": "2026-12-11T13:08:48Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 38,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/6K19BsgWPzo/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/6K19BsgWPzo",
+      "audit_score": 100,
+      "vision_score": 88
+    },
+    {
       "video_id": "lQ8aFaab2kc",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si pasas 72 horas sin dormir?",
       "published_at": "2026-12-11T02:08:05Z",
-      "views": 1068,
+      "views": 1071,
       "likes": 29,
       "comments": 0,
       "duration_seconds": 42,
@@ -248,12 +265,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "El efecto Benjamín Franklin: el truco psicológico para caerle bi",
       "published_at": "2026-12-10T18:17:34Z",
-      "views": 59,
+      "views": 63,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 47,
       "format": "Short",
-      "like_rate_pct": 3.4,
+      "like_rate_pct": 3.2,
       "thumbnail": "https://i.ytimg.com/vi/RmkB-X_J66o/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RmkB-X_J66o",
       "audit_score": 100,
@@ -333,12 +350,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo flota un coloso de acero en el mar?",
       "published_at": "2026-12-10T13:14:46Z",
-      "views": 428,
+      "views": 437,
       "likes": 8,
       "comments": 0,
       "duration_seconds": 39,
       "format": "Short",
-      "like_rate_pct": 1.9,
+      "like_rate_pct": 1.8,
       "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
       "audit_score": 96,
@@ -635,7 +652,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T11:55:02+00:00",
+    "updated_at": "2026-12-11T13:09:14+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -644,7 +661,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2135.0,
+      "views_per_day": 2151.0,
       "subs_per_week": 35.0,
       "history_tail": [
         {
@@ -660,11 +677,11 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T11:55:02+00:00",
+          "ts": "2026-12-11T13:09:14+00:00",
           "subscribers": 13,
-          "views": 9508,
-          "videos": 27,
-          "shorts_views": 8022,
+          "views": 9524,
+          "videos": 28,
+          "shorts_views": 8034,
           "shorts_subs": 7,
           "politic_views": 1384,
           "politic_subs": 6
@@ -672,11 +689,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 997.2,
+      "avg_curiosidades_short_views": 887.8,
       "avg_politic_short_views": 222.5,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 5,
-      "pending_curiosidades": 17,
+      "pending_curiosidades": 16,
       "pending_politica": 10,
       "top_video_title": "¿Por qué las ventanas de los aviones tienen un agujero?",
       "top_video_views": 1210
@@ -711,7 +728,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 997 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 888 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -756,7 +773,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 997 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 888 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
@@ -864,12 +881,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Cómo un error de 10 segundos y un chocolate derretido crearon el microondas",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué las tapas de alcantarilla son redondas y casi nunca cuadradas",
       "format": "9:16"
     },
@@ -889,6 +900,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Qué pasaría con la Tierra si 8 mil millones de humanos saltaran al mismo tiempo",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El truco psicológico secreto de los supermercados al poner frutas en la entrada",
       "format": "9:16"
     },
     {
