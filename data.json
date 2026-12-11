@@ -1,7 +1,7 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T08:19:41+00:00",
+  "generated_at": "2026-12-11T09:42:06+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 13,
@@ -25,10 +25,10 @@
       "uploads_90d": 11,
       "shorts_views_90d": 7977,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 118,
+      "total_likes": 117,
       "total_comments": 0,
       "avg_views_per_video": 729.2,
-      "like_rate_pct": 1.47,
+      "like_rate_pct": 1.46,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.75,
@@ -181,11 +181,11 @@
       "title": "¿Qué pasa si pasas 72 horas sin dormir?",
       "published_at": "2026-12-11T02:08:05Z",
       "views": 1068,
-      "likes": 29,
+      "likes": 28,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
-      "like_rate_pct": 2.7,
+      "like_rate_pct": 2.6,
       "thumbnail": "https://i.ytimg.com/vi/lQ8aFaab2kc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/lQ8aFaab2kc",
       "audit_score": 100,
@@ -635,7 +635,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T08:19:41+00:00",
+    "updated_at": "2026-12-11T09:42:06+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -660,7 +660,7 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T08:19:40+00:00",
+          "ts": "2026-12-11T09:42:06+00:00",
           "subscribers": 13,
           "views": 9488,
           "videos": 27,
