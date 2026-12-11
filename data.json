@@ -1,14 +1,14 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-11T17:55:34+00:00",
+  "generated_at": "2026-12-11T18:12:59+00:00",
   "timezone": "America/Santiago",
   "totals": {
-    "subscribers": 14,
-    "views": 9896,
-    "videos": 30,
-    "best_tier1_pct": 10.85,
-    "best_tier2_pct": 0.44,
+    "subscribers": 13,
+    "views": 9899,
+    "videos": 31,
+    "best_tier1_pct": 10.76,
+    "best_tier2_pct": 0.39,
     "daily_quota": 7
   },
   "channels": [
@@ -17,22 +17,22 @@
       "connected": true,
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
-      "subscribers": 8,
-      "views": 8358,
+      "subscribers": 7,
+      "views": 8365,
       "videos_count": 12,
       "shorts_count": 9,
       "long_count": 3,
       "uploads_90d": 12,
-      "shorts_views_90d": 8314,
+      "shorts_views_90d": 8321,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 123,
+      "total_likes": 122,
       "total_comments": 0,
-      "avg_views_per_video": 696.5,
-      "like_rate_pct": 1.47,
+      "avg_views_per_video": 697.1,
+      "like_rate_pct": 1.46,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 10.85,
-          "subs_pct": 1.6,
+          "overall_pct": 10.76,
+          "subs_pct": 1.4,
           "subs_target": 500,
           "shorts_pct": 0.28,
           "shorts_target": 3000000,
@@ -42,8 +42,8 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 0.44,
-          "subs_pct": 0.8,
+          "overall_pct": 0.39,
+          "subs_pct": 0.7,
           "subs_target": 1000,
           "shorts_pct": 0.08,
           "shorts_target": 10000000,
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1407,
+      "views": 1402,
       "videos_count": 12,
       "shorts_count": 7,
       "long_count": 5,
       "uploads_90d": 12,
-      "shorts_views_90d": 1358,
+      "shorts_views_90d": 1353,
       "watch_hours_est_365d": 1.6,
       "total_likes": 27,
       "total_comments": 4,
-      "avg_views_per_video": 117.2,
-      "like_rate_pct": 1.92,
+      "avg_views_per_video": 116.8,
+      "like_rate_pct": 1.93,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.56,
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 0,
       "views": 70,
-      "videos_count": 3,
-      "shorts_count": 3,
+      "videos_count": 4,
+      "shorts_count": 4,
       "long_count": 0,
-      "uploads_90d": 3,
+      "uploads_90d": 4,
       "shorts_views_90d": 70,
       "watch_hours_est_365d": 0.0,
       "total_likes": 3,
       "total_comments": 0,
-      "avg_views_per_video": 23.3,
+      "avg_views_per_video": 17.5,
       "like_rate_pct": 4.29,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 0,
-      "views": 61,
+      "views": 62,
       "videos_count": 3,
       "shorts_count": 3,
       "long_count": 0,
       "uploads_90d": 3,
-      "shorts_views_90d": 61,
+      "shorts_views_90d": 62,
       "watch_hours_est_365d": 0.0,
       "total_likes": 4,
       "total_comments": 0,
-      "avg_views_per_video": 20.3,
-      "like_rate_pct": 6.56,
+      "avg_views_per_video": 20.7,
+      "like_rate_pct": 6.45,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.0,
@@ -175,12 +175,29 @@
   ],
   "videos": [
     {
+      "video_id": "NE4N5nAdBNk",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "Por qué te obsesionas con quien te ignora",
+      "published_at": "2026-12-11T18:12:32Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 51,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/NE4N5nAdBNk/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/NE4N5nAdBNk",
+      "audit_score": 100,
+      "vision_score": 87
+    },
+    {
       "video_id": "ZmlR3k-5Bqw",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "¿Cambió tu sueldo líquido? La verdad tras la reforma",
       "published_at": "2026-12-11T16:57:04Z",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 76,
@@ -197,12 +214,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Don't 100,000-Ton Ships Sink?",
       "published_at": "2026-12-11T15:21:30Z",
-      "views": 23,
+      "views": 24,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 50,
       "format": "Short",
-      "like_rate_pct": 4.3,
+      "like_rate_pct": 4.2,
       "thumbnail": "https://i.ytimg.com/vi/l7TjJF4uUnw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/l7TjJF4uUnw",
       "audit_score": 100,
@@ -214,12 +231,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo un chocolate derretido creó el microondas?",
       "published_at": "2026-12-11T13:09:14Z",
-      "views": 311,
-      "likes": 5,
+      "views": 316,
+      "likes": 4,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
-      "like_rate_pct": 1.6,
+      "like_rate_pct": 1.3,
       "thumbnail": "https://i.ytimg.com/vi/6K19BsgWPzo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/6K19BsgWPzo",
       "audit_score": 100,
@@ -231,7 +248,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si pasas 72 horas sin dormir?",
       "published_at": "2026-12-11T02:08:05Z",
-      "views": 1075,
+      "views": 1076,
       "likes": 29,
       "comments": 0,
       "duration_seconds": 42,
@@ -316,7 +333,7 @@
       "channel_title": "Clipnova politic",
       "title": "Chile y la guerra por el litio: ¿EE. UU. o China?",
       "published_at": "2026-12-10T17:03:43Z",
-      "views": 192,
+      "views": 196,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 91,
@@ -333,7 +350,7 @@
       "channel_title": "Clipnova politic",
       "title": "Chile 2027: ¿En qué se van los US$25 mil millones de deuda?",
       "published_at": "2026-12-10T16:33:59Z",
-      "views": 120,
+      "views": 115,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 82,
@@ -486,7 +503,7 @@
       "channel_title": "Clipnova politic",
       "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
       "published_at": "2026-12-09T16:02:18Z",
-      "views": 414,
+      "views": 411,
       "likes": 7,
       "comments": 1,
       "duration_seconds": 85,
@@ -537,7 +554,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡Robaron Londres con un queso!",
       "published_at": "2026-12-08T23:50:07Z",
-      "views": 1205,
+      "views": 1206,
       "likes": 13,
       "comments": 0,
       "duration_seconds": 38,
@@ -686,7 +703,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-11T17:55:34+00:00",
+    "updated_at": "2026-12-11T18:12:59+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -695,8 +712,8 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2523.0,
-      "subs_per_week": 42.0,
+      "views_per_day": 2526.0,
+      "subs_per_week": 35.0,
       "history_tail": [
         {
           "date": "2026-12-10",
@@ -711,20 +728,20 @@
         },
         {
           "date": "2026-12-11",
-          "ts": "2026-12-11T17:55:34+00:00",
-          "subscribers": 14,
-          "views": 9896,
-          "videos": 30,
-          "shorts_views": 8358,
-          "shorts_subs": 8,
-          "politic_views": 1407,
+          "ts": "2026-12-11T18:12:59+00:00",
+          "subscribers": 13,
+          "views": 9899,
+          "videos": 31,
+          "shorts_views": 8365,
+          "shorts_subs": 7,
+          "politic_views": 1402,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 923.8,
-      "avg_politic_short_views": 194.0,
+      "avg_curiosidades_short_views": 924.6,
+      "avg_politic_short_views": 193.3,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 5,
       "pending_curiosidades": 16,
@@ -762,14 +779,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 924 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 925 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 10 vistas vs 194 en Shorts políticos",
+        "title": "Largos 16:9 promedian 10 vistas vs 193 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -783,7 +800,7 @@
         "status": "Aplicado",
         "priority": "Media",
         "category": "CTR en Celular",
-        "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
+        "title": "2 de tus últimos 10 videos tenían títulos >58 caracteres",
         "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
       },
       {
@@ -807,14 +824,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 924 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 925 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 10 vistas vs 194 en Shorts políticos",
+      "title": "Largos 16:9 promedian 10 vistas vs 193 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
@@ -828,7 +845,7 @@
       "status": "Aplicado",
       "priority": "Media",
       "category": "CTR en Celular",
-      "title": "3 de tus últimos 10 videos tenían títulos >58 caracteres",
+      "title": "2 de tus últimos 10 videos tenían títulos >58 caracteres",
       "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
     },
     {
@@ -975,12 +992,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Refuerzo intermitente: por qué tu cerebro se obsesiona con quien te ignora",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "Por qué quebró Blockbuster tras rechazar comprar Netflix por US$50 millones",
       "format": "16:9"
     },
@@ -989,6 +1000,12 @@
       "channel_key": "imperios",
       "topic": "La táctica del pie en la puerta que usan vendedores y estafadores contigo cada día",
       "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "Enron: el fraude contable más grande de la historia que hundió a Wall Street",
+      "format": "16:9"
     },
     {
       "channel": "ClipNova Explained",
