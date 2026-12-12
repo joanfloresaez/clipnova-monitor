@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-12T20:49:45+00:00",
+  "generated_at": "2026-12-12T20:50:56+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 17,
-    "views": 13242,
-    "videos": 38,
+    "views": 13239,
+    "videos": 39,
     "best_tier1_pct": 10.87,
     "best_tier2_pct": 0.45,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 8,
-      "views": 9916,
+      "views": 9917,
       "videos_count": 14,
       "shorts_count": 11,
       "long_count": 3,
       "uploads_90d": 14,
-      "shorts_views_90d": 9872,
+      "shorts_views_90d": 9873,
       "watch_hours_est_365d": 1.4,
       "total_likes": 144,
       "total_comments": 0,
-      "avg_views_per_video": 708.3,
+      "avg_views_per_video": 708.4,
       "like_rate_pct": 1.45,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1666,
+      "views": 1662,
       "videos_count": 14,
       "shorts_count": 8,
       "long_count": 6,
       "uploads_90d": 14,
-      "shorts_views_90d": 1618,
+      "shorts_views_90d": 1613,
       "watch_hours_est_365d": 1.6,
       "total_likes": 32,
       "total_comments": 5,
-      "avg_views_per_video": 119.0,
-      "like_rate_pct": 1.92,
+      "avg_views_per_video": 118.7,
+      "like_rate_pct": 1.93,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.56,
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 1,
       "views": 531,
-      "videos_count": 5,
-      "shorts_count": 5,
+      "videos_count": 6,
+      "shorts_count": 6,
       "long_count": 0,
-      "uploads_90d": 5,
+      "uploads_90d": 6,
       "shorts_views_90d": 531,
       "watch_hours_est_365d": 0.0,
       "total_likes": 6,
       "total_comments": 0,
-      "avg_views_per_video": 106.2,
+      "avg_views_per_video": 88.5,
       "like_rate_pct": 1.13,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,23 @@
   ],
   "videos": [
     {
+      "video_id": "xwi75YgBATI",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "What Happens To Your Brain After 72 Hours?",
+      "published_at": "2026-12-12T20:50:51Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 48,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/xwi75YgBATI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/xwi75YgBATI",
+      "audit_score": 100,
+      "vision_score": 87
+    },
+    {
       "video_id": "6S0RCy267V0",
       "channel_key": "imperios",
       "channel_title": "ClipNova Imperios",
@@ -197,7 +214,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Megapuerto de Chancay deja atrás a los puertos de Chile?",
       "published_at": "2026-12-12T16:31:23Z",
-      "views": 104,
+      "views": 105,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 86,
@@ -265,7 +282,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Cuánto cuesta la burocracia en Chile? El impacto de la permisología",
       "published_at": "2026-12-11T23:00:23Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 195,
@@ -367,7 +384,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si pasas 72 horas sin dormir?",
       "published_at": "2026-12-11T02:08:05Z",
-      "views": 1073,
+      "views": 1074,
       "likes": 29,
       "comments": 0,
       "duration_seconds": 42,
@@ -469,12 +486,12 @@
       "channel_title": "Clipnova politic",
       "title": "Chile 2027: ¿En qué se van los US$25 mil millones de deuda?",
       "published_at": "2026-12-10T16:33:59Z",
-      "views": 165,
+      "views": 159,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 82,
       "format": "Short",
-      "like_rate_pct": 1.2,
+      "like_rate_pct": 1.3,
       "thumbnail": "https://i.ytimg.com/vi/btiv-MCIRd8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/btiv-MCIRd8",
       "audit_score": 97,
@@ -822,7 +839,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-12T20:49:45+00:00",
+    "updated_at": "2026-12-12T20:50:56+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -831,7 +848,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2934.5,
+      "views_per_day": 2933.0,
       "subs_per_week": 31.5,
       "history_tail": [
         {
@@ -847,21 +864,21 @@
         },
         {
           "date": "2026-12-12",
-          "ts": "2026-12-12T20:49:45+00:00",
+          "ts": "2026-12-12T20:50:56+00:00",
           "subscribers": 17,
-          "views": 13242,
-          "videos": 38,
-          "shorts_views": 9916,
+          "views": 13239,
+          "videos": 39,
+          "shorts_views": 9917,
           "shorts_subs": 8,
-          "politic_views": 1666,
+          "politic_views": 1662,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 897.5,
-      "avg_politic_short_views": 202.2,
-      "avg_politic_long_views": 8.0,
+      "avg_politic_short_views": 201.6,
+      "avg_politic_long_views": 8.2,
       "videos_over_1k": 5,
       "pending_curiosidades": 14,
       "pending_politica": 7,
@@ -1129,12 +1146,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "What happens to your brain after 72 hours without sleep",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The con man who sold the Eiffel Tower for scrap metal twice",
       "format": "9:16"
     },
@@ -1148,6 +1159,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The hidden supermarket trick behind putting fresh fruit at the entrance",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "How a Japanese engineer invented the QR code by watching a board game",
       "format": "9:16"
     }
   ],
