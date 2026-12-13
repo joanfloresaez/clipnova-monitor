@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-13T15:34:32+00:00",
+  "generated_at": "2026-12-13T16:26:55+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 15146,
-    "videos": 43,
+    "views": 15171,
+    "videos": 44,
     "best_tier1_pct": 11.07,
     "best_tier2_pct": 0.56,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 10,
-      "views": 11277,
+      "views": 11292,
       "videos_count": 16,
       "shorts_count": 13,
       "long_count": 3,
       "uploads_90d": 16,
-      "shorts_views_90d": 11233,
+      "shorts_views_90d": 11248,
       "watch_hours_est_365d": 1.4,
       "total_likes": 176,
       "total_comments": 0,
-      "avg_views_per_video": 704.8,
+      "avg_views_per_video": 705.8,
       "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
@@ -59,15 +59,15 @@
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
       "views": 1757,
-      "videos_count": 15,
-      "shorts_count": 9,
+      "videos_count": 16,
+      "shorts_count": 10,
       "long_count": 6,
-      "uploads_90d": 15,
-      "shorts_views_90d": 1707,
+      "uploads_90d": 16,
+      "shorts_views_90d": 1706,
       "watch_hours_est_365d": 1.7,
       "total_likes": 32,
       "total_comments": 6,
-      "avg_views_per_video": 117.1,
+      "avg_views_per_video": 109.8,
       "like_rate_pct": 1.82,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 1,
-      "views": 664,
+      "views": 674,
       "videos_count": 7,
       "shorts_count": 7,
       "long_count": 0,
       "uploads_90d": 7,
-      "shorts_views_90d": 664,
+      "shorts_views_90d": 674,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 94.9,
-      "like_rate_pct": 1.36,
+      "avg_views_per_video": 96.3,
+      "like_rate_pct": 1.34,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.1,
@@ -175,12 +175,29 @@
   ],
   "videos": [
     {
+      "video_id": "JrA8ixT5IxU",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
+      "published_at": "2026-12-13T16:26:27Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 76,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/JrA8ixT5IxU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/JrA8ixT5IxU",
+      "audit_score": 97,
+      "vision_score": null
+    },
+    {
       "video_id": "oujS6oF3zgE",
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
       "title": "He Sold the Eiffel Tower Twice!",
       "published_at": "2026-12-13T14:56:35Z",
-      "views": 8,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
@@ -197,12 +214,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si 8 mil millones saltan juntos?",
       "published_at": "2026-12-13T12:49:54Z",
-      "views": 696,
-      "likes": 17,
+      "views": 704,
+      "likes": 16,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
-      "like_rate_pct": 2.4,
+      "like_rate_pct": 2.3,
       "thumbnail": "https://i.ytimg.com/vi/GYoI0dOanXY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GYoI0dOanXY",
       "audit_score": 100,
@@ -214,12 +231,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los aviones vuelan en curva en el mapa?",
       "published_at": "2026-12-13T02:09:21Z",
-      "views": 554,
-      "likes": 14,
+      "views": 561,
+      "likes": 15,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
-      "like_rate_pct": 2.5,
+      "like_rate_pct": 2.7,
       "thumbnail": "https://i.ytimg.com/vi/53YcaoJH6Is/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/53YcaoJH6Is",
       "audit_score": 100,
@@ -248,12 +265,12 @@
       "channel_title": "NovaExplained",
       "title": "What Happens To Your Brain After 72 Hours?",
       "published_at": "2026-12-12T20:50:51Z",
-      "views": 21,
+      "views": 24,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 48,
       "format": "Short",
-      "like_rate_pct": 9.5,
+      "like_rate_pct": 8.3,
       "thumbnail": "https://i.ytimg.com/vi/xwi75YgBATI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/xwi75YgBATI",
       "audit_score": 100,
@@ -299,7 +316,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Manhole Covers Are Round (Not Square)",
       "published_at": "2026-12-12T14:55:21Z",
-      "views": 354,
+      "views": 360,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
@@ -367,7 +384,7 @@
       "channel_title": "NovaExplained",
       "title": "When Australia Lost A War To Birds",
       "published_at": "2026-12-11T20:58:52Z",
-      "views": 104,
+      "views": 103,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 54,
@@ -401,12 +418,12 @@
       "channel_title": "Clipnova politic",
       "title": "¿Cambió tu sueldo líquido? La verdad tras la reforma",
       "published_at": "2026-12-11T16:57:04Z",
-      "views": 52,
+      "views": 51,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 76,
       "format": "Short",
-      "like_rate_pct": 1.9,
+      "like_rate_pct": 2.0,
       "thumbnail": "https://i.ytimg.com/vi/ZmlR3k-5Bqw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ZmlR3k-5Bqw",
       "audit_score": 97,
@@ -418,7 +435,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Don't 100,000-Ton Ships Sink?",
       "published_at": "2026-12-11T15:21:30Z",
-      "views": 137,
+      "views": 140,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 50,
@@ -486,7 +503,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué el Banco Central mantiene la tasa de interés en 4,5%?",
       "published_at": "2026-12-10T23:14:53Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 189,
@@ -907,7 +924,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-13T15:34:32+00:00",
+    "updated_at": "2026-12-13T16:26:55+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -916,7 +933,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2591.0,
+      "views_per_day": 2599.3,
       "subs_per_week": 25.7,
       "history_tail": [
         {
@@ -932,11 +949,11 @@
         },
         {
           "date": "2026-12-13",
-          "ts": "2026-12-13T15:34:32+00:00",
+          "ts": "2026-12-13T16:26:55+00:00",
           "subscribers": 19,
-          "views": 15146,
-          "videos": 43,
-          "shorts_views": 11277,
+          "views": 15171,
+          "videos": 44,
+          "shorts_views": 11292,
           "shorts_subs": 10,
           "politic_views": 1757,
           "politic_subs": 6
@@ -944,12 +961,12 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 864.1,
-      "avg_politic_short_views": 189.7,
-      "avg_politic_long_views": 8.3,
+      "avg_curiosidades_short_views": 865.2,
+      "avg_politic_short_views": 170.6,
+      "avg_politic_long_views": 8.5,
       "videos_over_1k": 6,
       "pending_curiosidades": 12,
-      "pending_politica": 6,
+      "pending_politica": 5,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1230
     },
@@ -983,14 +1000,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 864 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 865 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 8 vistas vs 190 en Shorts políticos",
+        "title": "Largos 16:9 promedian 8 vistas vs 171 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -999,6 +1016,13 @@
         "category": "Fórmula Viral Comprobada",
         "title": "Ya tienes 6 video(s) sobre 1.000 vistas (líder: 1.230)",
         "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¡Robaron Londres con un queso!') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
+      },
+      {
+        "status": "Aplicado",
+        "priority": "Media",
+        "category": "CTR en Celular",
+        "title": "1 de tus últimos 10 videos tenían títulos >58 caracteres",
+        "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
       },
       {
         "status": "Aplicado",
@@ -1021,14 +1045,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 864 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 865 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 8 vistas vs 190 en Shorts políticos",
+      "title": "Largos 16:9 promedian 8 vistas vs 171 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
@@ -1037,6 +1061,13 @@
       "category": "Fórmula Viral Comprobada",
       "title": "Ya tienes 6 video(s) sobre 1.000 vistas (líder: 1.230)",
       "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¡Robaron Londres con un queso!') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
+    },
+    {
+      "status": "Aplicado",
+      "priority": "Media",
+      "category": "CTR en Celular",
+      "title": "1 de tus últimos 10 videos tenían títulos >58 caracteres",
+      "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
     },
     {
       "status": "Aplicado",
@@ -1152,12 +1183,6 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Isapres y Fonasa en Chile: listas de espera, recortes en salud y Ley Ricarte Soto",
-      "format": "16:9"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
       "topic": "Sueldos públicos vs sector privado en Chile: cifras oficiales DIPRES e INE",
       "format": "9:16"
     },
@@ -1172,6 +1197,12 @@
       "channel_key": "politics",
       "topic": "Indicaciones en el Congreso de Chile: cómo se negocia la ley de presupuestos a última hora",
       "format": "9:16"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Relación económica Chile-Argentina-Brasil: corredor bioceánico y comercio regional 2026-2027",
+      "format": "16:9"
     },
     {
       "channel": "ClipNova Imperios",
