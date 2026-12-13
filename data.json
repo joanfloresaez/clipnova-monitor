@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-13T13:34:40+00:00",
+  "generated_at": "2026-12-13T13:52:10+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 18,
-    "views": 14413,
+    "views": 14442,
     "videos": 42,
     "best_tier1_pct": 10.97,
     "best_tier2_pct": 0.51,
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 9,
-      "views": 10579,
+      "views": 10608,
       "videos_count": 16,
       "shorts_count": 13,
       "long_count": 3,
       "uploads_90d": 16,
-      "shorts_views_90d": 10535,
+      "shorts_views_90d": 10564,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 160,
+      "total_likes": 161,
       "total_comments": 0,
-      "avg_views_per_video": 661.2,
-      "like_rate_pct": 1.51,
+      "avg_views_per_video": 663.0,
+      "like_rate_pct": 1.52,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.97,
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si 8 mil millones saltan juntos?",
       "published_at": "2026-12-13T12:49:54Z",
-      "views": 22,
+      "views": 27,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
-      "like_rate_pct": 9.1,
+      "like_rate_pct": 7.4,
       "thumbnail": "https://i.ytimg.com/vi/GYoI0dOanXY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GYoI0dOanXY",
       "audit_score": 100,
@@ -197,8 +197,8 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los aviones vuelan en curva en el mapa?",
       "published_at": "2026-12-13T02:09:21Z",
-      "views": 530,
-      "likes": 13,
+      "views": 554,
+      "likes": 14,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
@@ -890,7 +890,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-13T13:34:40+00:00",
+    "updated_at": "2026-12-13T13:52:10+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -899,7 +899,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2346.7,
+      "views_per_day": 2356.3,
       "subs_per_week": 23.3,
       "history_tail": [
         {
@@ -915,11 +915,11 @@
         },
         {
           "date": "2026-12-13",
-          "ts": "2026-12-13T13:34:40+00:00",
+          "ts": "2026-12-13T13:52:10+00:00",
           "subscribers": 18,
-          "views": 14413,
+          "views": 14442,
           "videos": 42,
-          "shorts_views": 10579,
+          "shorts_views": 10608,
           "shorts_subs": 9,
           "politic_views": 1748,
           "politic_subs": 6
@@ -927,7 +927,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 810.4,
+      "avg_curiosidades_short_views": 812.6,
       "avg_politic_short_views": 188.7,
       "avg_politic_long_views": 8.3,
       "videos_over_1k": 6,
@@ -966,7 +966,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 810 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 813 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -1011,7 +1011,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 810 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 813 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
