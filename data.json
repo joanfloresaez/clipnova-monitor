@@ -1,7 +1,7 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-13T22:55:51+00:00",
+  "generated_at": "2026-12-13T23:24:53+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
@@ -282,7 +282,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los aviones vuelan en curva en el mapa?",
       "published_at": "2026-12-13T02:09:21Z",
-      "views": 639,
+      "views": 637,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 42,
@@ -758,7 +758,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "La trampa oculta del CAE en Chile",
       "published_at": "2026-12-09T16:59:30Z",
-      "views": 1142,
+      "views": 1143,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 46,
@@ -826,7 +826,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡Robaron Londres con un queso!",
       "published_at": "2026-12-08T23:50:07Z",
-      "views": 1231,
+      "views": 1232,
       "likes": 13,
       "comments": 0,
       "duration_seconds": 38,
@@ -975,7 +975,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-13T22:55:51+00:00",
+    "updated_at": "2026-12-13T23:24:53+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -1000,7 +1000,7 @@
         },
         {
           "date": "2026-12-13",
-          "ts": "2026-12-13T22:55:51+00:00",
+          "ts": "2026-12-13T23:24:52+00:00",
           "subscribers": 19,
           "views": 15626,
           "videos": 47,
@@ -1019,7 +1019,7 @@
       "pending_curiosidades": 12,
       "pending_politica": 4,
       "top_video_title": "¡Robaron Londres con un queso!",
-      "top_video_views": 1231
+      "top_video_views": 1232
     },
     "applied_upgrades": [
       "Motor Visual Híbrido v6.0 + Gate Gemini Vision (Curiosidades y Política)",
@@ -1065,7 +1065,7 @@
         "status": "Siguiente",
         "priority": "Fuerte",
         "category": "Fórmula Viral Comprobada",
-        "title": "Ya tienes 6 video(s) sobre 1.000 vistas (líder: 1.231)",
+        "title": "Ya tienes 6 video(s) sobre 1.000 vistas (líder: 1.232)",
         "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¡Robaron Londres con un queso!') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
       },
       {
@@ -1110,7 +1110,7 @@
       "status": "Siguiente",
       "priority": "Fuerte",
       "category": "Fórmula Viral Comprobada",
-      "title": "Ya tienes 6 video(s) sobre 1.000 vistas (líder: 1.231)",
+      "title": "Ya tienes 6 video(s) sobre 1.000 vistas (líder: 1.232)",
       "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¡Robaron Londres con un queso!') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
     },
     {
