@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-13T19:16:32+00:00",
+  "generated_at": "2026-12-13T19:40:31+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 15488,
+    "views": 15546,
     "videos": 45,
     "best_tier1_pct": 11.07,
     "best_tier2_pct": 0.56,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 10,
-      "views": 11563,
+      "views": 11575,
       "videos_count": 16,
       "shorts_count": 13,
       "long_count": 3,
       "uploads_90d": 16,
-      "shorts_views_90d": 11519,
+      "shorts_views_90d": 11531,
       "watch_hours_est_365d": 1.4,
       "total_likes": 176,
       "total_comments": 0,
-      "avg_views_per_video": 722.7,
+      "avg_views_per_video": 723.4,
       "like_rate_pct": 1.52,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1780,
+      "views": 1825,
       "videos_count": 16,
       "shorts_count": 10,
       "long_count": 6,
       "uploads_90d": 16,
-      "shorts_views_90d": 1728,
+      "shorts_views_90d": 1773,
       "watch_hours_est_365d": 1.7,
-      "total_likes": 34,
+      "total_likes": 35,
       "total_comments": 6,
-      "avg_views_per_video": 111.2,
-      "like_rate_pct": 1.91,
+      "avg_views_per_video": 114.1,
+      "like_rate_pct": 1.92,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.57,
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 2,
-      "views": 1452,
+      "views": 1453,
       "videos_count": 6,
       "shorts_count": 6,
       "long_count": 0,
       "uploads_90d": 6,
-      "shorts_views_90d": 1452,
+      "shorts_views_90d": 1453,
       "watch_hours_est_365d": 0.0,
       "total_likes": 25,
       "total_comments": 0,
-      "avg_views_per_video": 242.0,
+      "avg_views_per_video": 242.2,
       "like_rate_pct": 1.72,
       "monetization": {
         "tier1_fan_funding": {
@@ -197,12 +197,12 @@
       "channel_title": "Clipnova politic",
       "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
       "published_at": "2026-12-13T16:26:54Z",
-      "views": 4,
-      "likes": 2,
+      "views": 49,
+      "likes": 3,
       "comments": 0,
       "duration_seconds": 76,
       "format": "Short",
-      "like_rate_pct": 50.0,
+      "like_rate_pct": 6.1,
       "thumbnail": "https://i.ytimg.com/vi/JrA8ixT5IxU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JrA8ixT5IxU",
       "audit_score": 97,
@@ -231,7 +231,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si 8 mil millones saltan juntos?",
       "published_at": "2026-12-13T12:49:54Z",
-      "views": 940,
+      "views": 945,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 38,
@@ -248,7 +248,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los aviones vuelan en curva en el mapa?",
       "published_at": "2026-12-13T02:09:21Z",
-      "views": 595,
+      "views": 602,
       "likes": 15,
       "comments": 0,
       "duration_seconds": 42,
@@ -299,7 +299,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "¿Te manipulan fácil? Así funciona el pie en la puerta",
       "published_at": "2026-12-12T17:46:01Z",
-      "views": 146,
+      "views": 147,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 41,
@@ -941,7 +941,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-13T19:16:32+00:00",
+    "updated_at": "2026-12-13T19:40:31+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -950,7 +950,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2705.0,
+      "views_per_day": 2724.3,
       "subs_per_week": 25.7,
       "history_tail": [
         {
@@ -966,20 +966,20 @@
         },
         {
           "date": "2026-12-13",
-          "ts": "2026-12-13T19:16:32+00:00",
+          "ts": "2026-12-13T19:40:31+00:00",
           "subscribers": 19,
-          "views": 15488,
+          "views": 15546,
           "videos": 45,
-          "shorts_views": 11563,
+          "shorts_views": 11575,
           "shorts_subs": 10,
-          "politic_views": 1780,
+          "politic_views": 1825,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 886.1,
-      "avg_politic_short_views": 172.8,
+      "avg_curiosidades_short_views": 887.0,
+      "avg_politic_short_views": 177.3,
       "avg_politic_long_views": 8.7,
       "videos_over_1k": 6,
       "pending_curiosidades": 12,
@@ -1017,14 +1017,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 886 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 887 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 9 vistas vs 173 en Shorts políticos",
+        "title": "Largos 16:9 promedian 9 vistas vs 177 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -1062,14 +1062,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 886 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 887 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 9 vistas vs 173 en Shorts políticos",
+      "title": "Largos 16:9 promedian 9 vistas vs 177 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
