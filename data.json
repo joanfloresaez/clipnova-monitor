@@ -1,13 +1,13 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-13T20:44:33+00:00",
+  "generated_at": "2026-12-13T21:25:56+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 15556,
+    "views": 15604,
     "videos": 46,
-    "best_tier1_pct": 11.07,
+    "best_tier1_pct": 11.08,
     "best_tier2_pct": 0.56,
     "daily_quota": 7
   },
@@ -18,23 +18,23 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 10,
-      "views": 11571,
+      "views": 11608,
       "videos_count": 16,
       "shorts_count": 13,
       "long_count": 3,
       "uploads_90d": 16,
-      "shorts_views_90d": 11527,
+      "shorts_views_90d": 11564,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 176,
+      "total_likes": 177,
       "total_comments": 0,
-      "avg_views_per_video": 723.2,
+      "avg_views_per_video": 725.5,
       "like_rate_pct": 1.52,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 11.07,
+          "overall_pct": 11.08,
           "subs_pct": 2.0,
           "subs_target": 500,
-          "shorts_pct": 0.38,
+          "shorts_pct": 0.39,
           "shorts_target": 3000000,
           "hours_pct": 0.05,
           "hours_target": 3000,
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 2,
-      "views": 1460,
+      "views": 1470,
       "videos_count": 6,
       "shorts_count": 6,
       "long_count": 0,
       "uploads_90d": 6,
-      "shorts_views_90d": 1460,
+      "shorts_views_90d": 1470,
       "watch_hours_est_365d": 0.0,
       "total_likes": 26,
       "total_comments": 0,
-      "avg_views_per_video": 243.3,
-      "like_rate_pct": 1.78,
+      "avg_views_per_video": 245.0,
+      "like_rate_pct": 1.77,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.2,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 1,
-      "views": 693,
+      "views": 694,
       "videos_count": 8,
       "shorts_count": 8,
       "long_count": 0,
       "uploads_90d": 8,
-      "shorts_views_90d": 693,
+      "shorts_views_90d": 694,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 86.6,
+      "avg_views_per_video": 86.8,
       "like_rate_pct": 1.3,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,8 +179,8 @@
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
       "title": "Why Airplanes Fly in Curves on Flat Maps!",
-      "published_at": "2026-12-13T20:44:05Z",
-      "views": 0,
+      "published_at": "2026-12-13T20:44:39Z",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 48,
@@ -248,7 +248,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si 8 mil millones saltan juntos?",
       "published_at": "2026-12-13T12:49:54Z",
-      "views": 948,
+      "views": 945,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 38,
@@ -265,8 +265,8 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los aviones vuelan en curva en el mapa?",
       "published_at": "2026-12-13T02:09:21Z",
-      "views": 595,
-      "likes": 15,
+      "views": 635,
+      "likes": 16,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
@@ -435,7 +435,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué te obsesionas con quien te ignora",
       "published_at": "2026-12-11T18:13:02Z",
-      "views": 1039,
+      "views": 1049,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 51,
@@ -958,7 +958,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-13T20:44:33+00:00",
+    "updated_at": "2026-12-13T21:25:56+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -967,7 +967,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2727.7,
+      "views_per_day": 2743.7,
       "subs_per_week": 25.7,
       "history_tail": [
         {
@@ -983,11 +983,11 @@
         },
         {
           "date": "2026-12-13",
-          "ts": "2026-12-13T20:44:33+00:00",
+          "ts": "2026-12-13T21:25:56+00:00",
           "subscribers": 19,
-          "views": 15556,
+          "views": 15604,
           "videos": 46,
-          "shorts_views": 11571,
+          "shorts_views": 11608,
           "shorts_subs": 10,
           "politic_views": 1832,
           "politic_subs": 6
@@ -995,7 +995,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 886.7,
+      "avg_curiosidades_short_views": 889.5,
       "avg_politic_short_views": 178.0,
       "avg_politic_long_views": 8.7,
       "videos_over_1k": 6,
@@ -1034,7 +1034,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 887 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 890 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -1079,7 +1079,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 887 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 890 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
