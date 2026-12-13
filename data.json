@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-13T19:14:56+00:00",
+  "generated_at": "2026-12-13T19:16:32+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 15504,
+    "views": 15488,
     "videos": 45,
     "best_tier1_pct": 11.07,
     "best_tier2_pct": 0.56,
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1798,
+      "views": 1780,
       "videos_count": 16,
       "shorts_count": 10,
       "long_count": 6,
       "uploads_90d": 16,
-      "shorts_views_90d": 1746,
+      "shorts_views_90d": 1728,
       "watch_hours_est_365d": 1.7,
-      "total_likes": 35,
+      "total_likes": 34,
       "total_comments": 6,
-      "avg_views_per_video": 112.4,
-      "like_rate_pct": 1.95,
+      "avg_views_per_video": 111.2,
+      "like_rate_pct": 1.91,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.57,
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 2,
-      "views": 1450,
+      "views": 1452,
       "videos_count": 6,
       "shorts_count": 6,
       "long_count": 0,
       "uploads_90d": 6,
-      "shorts_views_90d": 1450,
+      "shorts_views_90d": 1452,
       "watch_hours_est_365d": 0.0,
       "total_likes": 25,
       "total_comments": 0,
-      "avg_views_per_video": 241.7,
+      "avg_views_per_video": 242.0,
       "like_rate_pct": 1.72,
       "monetization": {
         "tier1_fan_funding": {
@@ -197,12 +197,12 @@
       "channel_title": "Clipnova politic",
       "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
       "published_at": "2026-12-13T16:26:54Z",
-      "views": 24,
-      "likes": 3,
+      "views": 4,
+      "likes": 2,
       "comments": 0,
       "duration_seconds": 76,
       "format": "Short",
-      "like_rate_pct": 12.5,
+      "like_rate_pct": 50.0,
       "thumbnail": "https://i.ytimg.com/vi/JrA8ixT5IxU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JrA8ixT5IxU",
       "audit_score": 97,
@@ -299,7 +299,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "¿Te manipulan fácil? Así funciona el pie en la puerta",
       "published_at": "2026-12-12T17:46:01Z",
-      "views": 147,
+      "views": 146,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 41,
@@ -316,7 +316,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Megapuerto de Chancay deja atrás a los puertos de Chile?",
       "published_at": "2026-12-12T16:31:23Z",
-      "views": 194,
+      "views": 196,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 86,
@@ -418,7 +418,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué te obsesionas con quien te ignora",
       "published_at": "2026-12-11T18:13:02Z",
-      "views": 1036,
+      "views": 1039,
       "likes": 17,
       "comments": 0,
       "duration_seconds": 51,
@@ -941,7 +941,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-13T19:14:56+00:00",
+    "updated_at": "2026-12-13T19:16:32+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -950,7 +950,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2710.3,
+      "views_per_day": 2705.0,
       "subs_per_week": 25.7,
       "history_tail": [
         {
@@ -966,20 +966,20 @@
         },
         {
           "date": "2026-12-13",
-          "ts": "2026-12-13T19:14:56+00:00",
+          "ts": "2026-12-13T19:16:32+00:00",
           "subscribers": 19,
-          "views": 15504,
+          "views": 15488,
           "videos": 45,
           "shorts_views": 11563,
           "shorts_subs": 10,
-          "politic_views": 1798,
+          "politic_views": 1780,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 886.1,
-      "avg_politic_short_views": 174.6,
+      "avg_politic_short_views": 172.8,
       "avg_politic_long_views": 8.7,
       "videos_over_1k": 6,
       "pending_curiosidades": 12,
@@ -1024,7 +1024,7 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 9 vistas vs 175 en Shorts políticos",
+        "title": "Largos 16:9 promedian 9 vistas vs 173 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -1069,7 +1069,7 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 9 vistas vs 175 en Shorts políticos",
+      "title": "Largos 16:9 promedian 9 vistas vs 173 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
