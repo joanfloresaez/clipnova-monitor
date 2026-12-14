@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-14T16:11:02+00:00",
+  "generated_at": "2026-12-14T17:05:46+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 17239,
-    "videos": 50,
+    "views": 17263,
+    "videos": 51,
     "best_tier1_pct": 11.09,
     "best_tier2_pct": 0.56,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 10,
-      "views": 13022,
+      "views": 13053,
       "videos_count": 18,
       "shorts_count": 15,
       "long_count": 3,
       "uploads_90d": 18,
-      "shorts_views_90d": 12978,
+      "shorts_views_90d": 13009,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 194,
+      "total_likes": 195,
       "total_comments": 0,
-      "avg_views_per_video": 723.4,
+      "avg_views_per_video": 725.2,
       "like_rate_pct": 1.49,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1962,
-      "videos_count": 17,
-      "shorts_count": 10,
+      "views": 1957,
+      "videos_count": 18,
+      "shorts_count": 11,
       "long_count": 7,
-      "uploads_90d": 17,
-      "shorts_views_90d": 1909,
+      "uploads_90d": 18,
+      "shorts_views_90d": 1904,
       "watch_hours_est_365d": 1.8,
       "total_likes": 37,
       "total_comments": 6,
-      "avg_views_per_video": 115.4,
+      "avg_views_per_video": 108.7,
       "like_rate_pct": 1.89,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 1,
-      "views": 737,
+      "views": 735,
       "videos_count": 9,
       "shorts_count": 9,
       "long_count": 0,
       "uploads_90d": 9,
-      "shorts_views_90d": 737,
+      "shorts_views_90d": 735,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 81.9,
+      "avg_views_per_video": 81.7,
       "like_rate_pct": 1.22,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,23 @@
   ],
   "videos": [
     {
+      "video_id": "JTrbXUUDFqE",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "¿Por qué tu sueldo rinde cada vez menos en el?",
+      "published_at": "2026-12-14T17:05:44Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 78,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/JTrbXUUDFqE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/JTrbXUUDFqE",
+      "audit_score": 97,
+      "vision_score": null
+    },
+    {
       "video_id": "PLAVtriXo2I",
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
@@ -197,12 +214,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡El error histórico que empobreció a Chile!",
       "published_at": "2026-12-14T13:30:10Z",
-      "views": 326,
-      "likes": 2,
+      "views": 358,
+      "likes": 3,
       "comments": 0,
       "duration_seconds": 28,
       "format": "Short",
-      "like_rate_pct": 0.6,
+      "like_rate_pct": 0.8,
       "thumbnail": "https://i.ytimg.com/vi/_hh7onhMO74/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_hh7onhMO74",
       "audit_score": 100,
@@ -282,12 +299,12 @@
       "channel_title": "Clipnova politic",
       "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
       "published_at": "2026-12-13T16:26:54Z",
-      "views": 161,
+      "views": 156,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 76,
       "format": "Short",
-      "like_rate_pct": 3.1,
+      "like_rate_pct": 3.2,
       "thumbnail": "https://i.ytimg.com/vi/JrA8ixT5IxU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JrA8ixT5IxU",
       "audit_score": null,
@@ -316,7 +333,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si 8 mil millones saltan juntos?",
       "published_at": "2026-12-13T12:49:54Z",
-      "views": 949,
+      "views": 947,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 38,
@@ -333,7 +350,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los aviones vuelan en curva en el mapa?",
       "published_at": "2026-12-13T02:09:21Z",
-      "views": 671,
+      "views": 672,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 42,
@@ -418,7 +435,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Manhole Covers Are Round (Not Square)",
       "published_at": "2026-12-12T14:55:21Z",
-      "views": 372,
+      "views": 370,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
@@ -1006,27 +1023,10 @@
       "url": "https://youtu.be/zu03D0HccNk",
       "audit_score": null,
       "vision_score": null
-    },
-    {
-      "video_id": "6OxCQ17e5oI",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "Misu y los Exploradores de Curiosidades · Cap. 1: La Pequeña Caja Musical",
-      "published_at": "2026-12-02T11:37:29Z",
-      "views": 36,
-      "likes": 5,
-      "comments": 0,
-      "duration_seconds": 249,
-      "format": "16:9 Largo",
-      "like_rate_pct": 13.9,
-      "thumbnail": "https://i.ytimg.com/vi/6OxCQ17e5oI/hqdefault.jpg",
-      "url": "https://youtu.be/6OxCQ17e5oI",
-      "audit_score": null,
-      "vision_score": null
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-14T16:11:02+00:00",
+    "updated_at": "2026-12-14T17:05:46+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -1035,7 +1035,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2466.5,
+      "views_per_day": 2472.5,
       "subs_per_week": 19.2,
       "history_tail": [
         {
@@ -1051,24 +1051,24 @@
         },
         {
           "date": "2026-12-14",
-          "ts": "2026-12-14T16:11:02+00:00",
+          "ts": "2026-12-14T17:05:46+00:00",
           "subscribers": 19,
-          "views": 17239,
-          "videos": 50,
-          "shorts_views": 13022,
+          "views": 17263,
+          "videos": 51,
+          "shorts_views": 13053,
           "shorts_subs": 10,
-          "politic_views": 1962,
+          "politic_views": 1957,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 865.2,
-      "avg_politic_short_views": 190.9,
+      "avg_curiosidades_short_views": 867.3,
+      "avg_politic_short_views": 173.1,
       "avg_politic_long_views": 7.6,
       "videos_over_1k": 7,
       "pending_curiosidades": 20,
-      "pending_politica": 14,
+      "pending_politica": 13,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1236
     },
@@ -1102,14 +1102,14 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 865 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 867 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 8 vistas vs 191 en Shorts políticos",
+        "title": "Largos 16:9 promedian 8 vistas vs 173 en Shorts políticos",
         "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
       },
       {
@@ -1147,14 +1147,14 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 865 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 867 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 8 vistas vs 191 en Shorts políticos",
+      "title": "Largos 16:9 promedian 8 vistas vs 173 en Shorts políticos",
       "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
     },
     {
@@ -1285,12 +1285,6 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "¿Por qué tu sueldo rinde cada vez menos?",
-      "format": "16:9"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
       "topic": "El impuesto secreto que pagas sin darte cuenta",
       "format": "9:16"
     },
@@ -1305,6 +1299,12 @@
       "channel_key": "politics",
       "topic": "La nueva ley que afectará tu bolsillo este mes",
       "format": "9:16"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Por qué los precios no dejan de subir en Chile",
+      "format": "16:9"
     },
     {
       "channel": "ClipNova Imperios",
