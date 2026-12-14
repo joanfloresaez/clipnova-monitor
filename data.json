@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
-  "version": "6.2.0",
-  "generated_at": "2026-12-14T19:27:55+00:00",
+  "version": "7.4.0",
+  "generated_at": "2026-12-14T19:48:06+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 21,
-    "views": 17388,
+    "views": 17416,
     "videos": 52,
     "best_tier1_pct": 11.28,
     "best_tier2_pct": 0.67,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 12,
-      "views": 13130,
+      "views": 13148,
       "videos_count": 18,
       "shorts_count": 15,
       "long_count": 3,
       "uploads_90d": 18,
-      "shorts_views_90d": 13086,
-      "watch_hours_est_365d": 1.4,
+      "shorts_views_90d": 13102,
+      "watch_hours_est_365d": 1.5,
       "total_likes": 194,
       "total_comments": 0,
-      "avg_views_per_video": 729.4,
+      "avg_views_per_video": 730.4,
       "like_rate_pct": 1.48,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1963,
+      "views": 1972,
       "videos_count": 18,
       "shorts_count": 11,
       "long_count": 7,
       "uploads_90d": 18,
-      "shorts_views_90d": 1909,
+      "shorts_views_90d": 1918,
       "watch_hours_est_365d": 1.8,
       "total_likes": 37,
       "total_comments": 6,
-      "avg_views_per_video": 109.1,
+      "avg_views_per_video": 109.6,
       "like_rate_pct": 1.88,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 2,
-      "views": 1532,
+      "views": 1533,
       "videos_count": 7,
       "shorts_count": 7,
       "long_count": 0,
       "uploads_90d": 7,
-      "shorts_views_90d": 1532,
+      "shorts_views_90d": 1533,
       "watch_hours_est_365d": 0.0,
       "total_likes": 27,
       "total_comments": 0,
-      "avg_views_per_video": 218.9,
+      "avg_views_per_video": 219.0,
       "like_rate_pct": 1.76,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "3 frases silenciosas para destruirte psicológicamente",
       "published_at": "2026-12-14T18:06:52Z",
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 46,
@@ -189,7 +189,9 @@
       "thumbnail": "https://i.ytimg.com/vi/unfqSmEPdt4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/unfqSmEPdt4",
       "audit_score": 100,
-      "vision_score": 87
+      "vision_score": 87,
+      "visual_engine": "",
+      "voice": "hf_alonso_noir"
     },
     {
       "video_id": "JTrbXUUDFqE",
@@ -197,7 +199,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué tu sueldo rinde cada vez menos en el?",
       "published_at": "2026-12-14T17:05:44Z",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 78,
@@ -206,7 +208,9 @@
       "thumbnail": "https://i.ytimg.com/vi/JTrbXUUDFqE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JTrbXUUDFqE",
       "audit_score": 97,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": "hf_atlas_doc"
     },
     {
       "video_id": "PLAVtriXo2I",
@@ -214,16 +218,18 @@
       "channel_title": "NovaExplained",
       "title": "Why Airplane Windows Have This Tiny Hole",
       "published_at": "2026-12-14T15:41:46Z",
-      "views": 36,
+      "views": 34,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 47,
       "format": "Short",
-      "like_rate_pct": 2.8,
+      "like_rate_pct": 2.9,
       "thumbnail": "https://i.ytimg.com/vi/PLAVtriXo2I/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/PLAVtriXo2I",
       "audit_score": 100,
-      "vision_score": 87
+      "vision_score": 87,
+      "visual_engine": "",
+      "voice": "hf_en_andrew"
     },
     {
       "video_id": "_hh7onhMO74",
@@ -231,16 +237,18 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡El error histórico que empobreció a Chile!",
       "published_at": "2026-12-14T13:30:10Z",
-      "views": 438,
+      "views": 450,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 28,
       "format": "Short",
-      "like_rate_pct": 0.5,
+      "like_rate_pct": 0.4,
       "thumbnail": "https://i.ytimg.com/vi/_hh7onhMO74/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_hh7onhMO74",
       "audit_score": 100,
-      "vision_score": 87
+      "vision_score": 87,
+      "visual_engine": "",
+      "voice": "hf_nova_explainer"
     },
     {
       "video_id": "Bx_dxOvvXog",
@@ -257,7 +265,9 @@
       "thumbnail": "https://i.ytimg.com/vi/Bx_dxOvvXog/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Bx_dxOvvXog",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "OmyVxrdk4uI",
@@ -274,7 +284,9 @@
       "thumbnail": "https://i.ytimg.com/vi/OmyVxrdk4uI/hqdefault.jpg",
       "url": "https://youtu.be/OmyVxrdk4uI",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "K-fhqL9uSOs",
@@ -282,7 +294,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Airplanes Fly in Curves on Flat Maps!",
       "published_at": "2026-12-13T20:44:39Z",
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 48,
@@ -291,7 +303,9 @@
       "thumbnail": "https://i.ytimg.com/vi/K-fhqL9uSOs/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/K-fhqL9uSOs",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "MWJsO70ijgg",
@@ -299,16 +313,18 @@
       "channel_title": "ClipNova Imperios",
       "title": "Jefes Tóxicos: 3 Señales de la Tríada Oscura",
       "published_at": "2026-12-13T17:45:52Z",
-      "views": 47,
+      "views": 45,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 50,
       "format": "Short",
-      "like_rate_pct": 4.3,
+      "like_rate_pct": 4.4,
       "thumbnail": "https://i.ytimg.com/vi/MWJsO70ijgg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/MWJsO70ijgg",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "JrA8ixT5IxU",
@@ -316,16 +332,18 @@
       "channel_title": "Clipnova politic",
       "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
       "published_at": "2026-12-13T16:26:54Z",
-      "views": 161,
+      "views": 166,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 76,
       "format": "Short",
-      "like_rate_pct": 3.1,
+      "like_rate_pct": 3.0,
       "thumbnail": "https://i.ytimg.com/vi/JrA8ixT5IxU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JrA8ixT5IxU",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "oujS6oF3zgE",
@@ -342,7 +360,9 @@
       "thumbnail": "https://i.ytimg.com/vi/oujS6oF3zgE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/oujS6oF3zgE",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "GYoI0dOanXY",
@@ -350,7 +370,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si 8 mil millones saltan juntos?",
       "published_at": "2026-12-13T12:49:54Z",
-      "views": 947,
+      "views": 950,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 38,
@@ -359,7 +379,9 @@
       "thumbnail": "https://i.ytimg.com/vi/GYoI0dOanXY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GYoI0dOanXY",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "53YcaoJH6Is",
@@ -376,7 +398,9 @@
       "thumbnail": "https://i.ytimg.com/vi/53YcaoJH6Is/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/53YcaoJH6Is",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "EUSMs5_2VyI",
@@ -393,7 +417,9 @@
       "thumbnail": "https://i.ytimg.com/vi/EUSMs5_2VyI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/EUSMs5_2VyI",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "xwi75YgBATI",
@@ -410,7 +436,9 @@
       "thumbnail": "https://i.ytimg.com/vi/xwi75YgBATI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/xwi75YgBATI",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "6S0RCy267V0",
@@ -427,7 +455,9 @@
       "thumbnail": "https://i.ytimg.com/vi/6S0RCy267V0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/6S0RCy267V0",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "LS3hlo1Q22A",
@@ -444,7 +474,9 @@
       "thumbnail": "https://i.ytimg.com/vi/LS3hlo1Q22A/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/LS3hlo1Q22A",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "7VjOeB2y_Ak",
@@ -461,7 +493,9 @@
       "thumbnail": "https://i.ytimg.com/vi/7VjOeB2y_Ak/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/7VjOeB2y_Ak",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "xT_p1-GEcUE",
@@ -478,7 +512,9 @@
       "thumbnail": "https://i.ytimg.com/vi/xT_p1-GEcUE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/xT_p1-GEcUE",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "8m1bSWRM7pg",
@@ -495,7 +531,9 @@
       "thumbnail": "https://i.ytimg.com/vi/8m1bSWRM7pg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/8m1bSWRM7pg",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "euf7EsSTntk",
@@ -512,7 +550,9 @@
       "thumbnail": "https://i.ytimg.com/vi/euf7EsSTntk/hqdefault.jpg",
       "url": "https://youtu.be/euf7EsSTntk",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "MIIViWOSqAc",
@@ -529,7 +569,9 @@
       "thumbnail": "https://i.ytimg.com/vi/MIIViWOSqAc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/MIIViWOSqAc",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "NE4N5nAdBNk",
@@ -546,7 +588,9 @@
       "thumbnail": "https://i.ytimg.com/vi/NE4N5nAdBNk/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/NE4N5nAdBNk",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "ZmlR3k-5Bqw",
@@ -563,7 +607,9 @@
       "thumbnail": "https://i.ytimg.com/vi/ZmlR3k-5Bqw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ZmlR3k-5Bqw",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "l7TjJF4uUnw",
@@ -580,7 +626,9 @@
       "thumbnail": "https://i.ytimg.com/vi/l7TjJF4uUnw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/l7TjJF4uUnw",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "6K19BsgWPzo",
@@ -597,7 +645,9 @@
       "thumbnail": "https://i.ytimg.com/vi/6K19BsgWPzo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/6K19BsgWPzo",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "lQ8aFaab2kc",
@@ -614,7 +664,9 @@
       "thumbnail": "https://i.ytimg.com/vi/lQ8aFaab2kc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/lQ8aFaab2kc",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "Rq1l6a5qRpE",
@@ -631,7 +683,9 @@
       "thumbnail": "https://i.ytimg.com/vi/Rq1l6a5qRpE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Rq1l6a5qRpE",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "mrYUMqzWYoc",
@@ -648,7 +702,9 @@
       "thumbnail": "https://i.ytimg.com/vi/mrYUMqzWYoc/hqdefault.jpg",
       "url": "https://youtu.be/mrYUMqzWYoc",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "kVu1XpKwWpE",
@@ -665,7 +721,9 @@
       "thumbnail": "https://i.ytimg.com/vi/kVu1XpKwWpE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/kVu1XpKwWpE",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "RmkB-X_J66o",
@@ -682,7 +740,9 @@
       "thumbnail": "https://i.ytimg.com/vi/RmkB-X_J66o/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RmkB-X_J66o",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "AhFo3Z5olYs",
@@ -699,7 +759,9 @@
       "thumbnail": "https://i.ytimg.com/vi/AhFo3Z5olYs/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/AhFo3Z5olYs",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "btiv-MCIRd8",
@@ -716,7 +778,9 @@
       "thumbnail": "https://i.ytimg.com/vi/btiv-MCIRd8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/btiv-MCIRd8",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "PC6bPWDt-uw",
@@ -733,7 +797,9 @@
       "thumbnail": "https://i.ytimg.com/vi/PC6bPWDt-uw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/PC6bPWDt-uw",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "_DntslZWAaw",
@@ -750,7 +816,9 @@
       "thumbnail": "https://i.ytimg.com/vi/_DntslZWAaw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_DntslZWAaw",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "QV4-Zy-3SgI",
@@ -767,7 +835,9 @@
       "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "BZ5xJCrHJjE",
@@ -784,7 +854,9 @@
       "thumbnail": "https://i.ytimg.com/vi/BZ5xJCrHJjE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/BZ5xJCrHJjE",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "AusVH78-8Nw",
@@ -801,7 +873,9 @@
       "thumbnail": "https://i.ytimg.com/vi/AusVH78-8Nw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/AusVH78-8Nw",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "GhvKT_G02P0",
@@ -818,7 +892,9 @@
       "thumbnail": "https://i.ytimg.com/vi/GhvKT_G02P0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GhvKT_G02P0",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "8Je7YMHH16A",
@@ -835,7 +911,9 @@
       "thumbnail": "https://i.ytimg.com/vi/8Je7YMHH16A/hqdefault.jpg",
       "url": "https://youtu.be/8Je7YMHH16A",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "c7VdC2VgMm4",
@@ -852,7 +930,9 @@
       "thumbnail": "https://i.ytimg.com/vi/c7VdC2VgMm4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/c7VdC2VgMm4",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "QefvF2SEWB0",
@@ -869,7 +949,9 @@
       "thumbnail": "https://i.ytimg.com/vi/QefvF2SEWB0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QefvF2SEWB0",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "HHqNQVLy8CU",
@@ -886,7 +968,9 @@
       "thumbnail": "https://i.ytimg.com/vi/HHqNQVLy8CU/hqdefault.jpg",
       "url": "https://youtu.be/HHqNQVLy8CU",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "DSGg7m8yfH8",
@@ -903,7 +987,9 @@
       "thumbnail": "https://i.ytimg.com/vi/DSGg7m8yfH8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/DSGg7m8yfH8",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "RDgyX3hxNKU",
@@ -911,7 +997,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡Robaron Londres con un queso!",
       "published_at": "2026-12-08T23:50:07Z",
-      "views": 1236,
+      "views": 1237,
       "likes": 13,
       "comments": 0,
       "duration_seconds": 38,
@@ -920,7 +1006,9 @@
       "thumbnail": "https://i.ytimg.com/vi/RDgyX3hxNKU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RDgyX3hxNKU",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "UMXagutX8as",
@@ -937,7 +1025,9 @@
       "thumbnail": "https://i.ytimg.com/vi/UMXagutX8as/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/UMXagutX8as",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "xmcqDggSld0",
@@ -954,7 +1044,9 @@
       "thumbnail": "https://i.ytimg.com/vi/xmcqDggSld0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/xmcqDggSld0",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "F-45epRLuQ0",
@@ -971,7 +1063,9 @@
       "thumbnail": "https://i.ytimg.com/vi/F-45epRLuQ0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/F-45epRLuQ0",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "N-evwQ_pAU0",
@@ -988,7 +1082,9 @@
       "thumbnail": "https://i.ytimg.com/vi/N-evwQ_pAU0/hqdefault.jpg",
       "url": "https://youtu.be/N-evwQ_pAU0",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "tAACe_ublB0",
@@ -1005,7 +1101,9 @@
       "thumbnail": "https://i.ytimg.com/vi/tAACe_ublB0/hqdefault.jpg",
       "url": "https://youtu.be/tAACe_ublB0",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "bluDnHEF8T4",
@@ -1013,29 +1111,31 @@
       "channel_title": "ClipNova Shorts",
       "title": "Melodía y las Patitas · Cap. 2: Melodía y las Patitas: El baile de las mariposas",
       "published_at": "2026-12-03T03:00:08Z",
-      "views": 6,
+      "views": 7,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 290,
       "format": "16:9 Largo",
-      "like_rate_pct": 16.7,
+      "like_rate_pct": 14.3,
       "thumbnail": "https://i.ytimg.com/vi/bluDnHEF8T4/hqdefault.jpg",
       "url": "https://youtu.be/bluDnHEF8T4",
       "audit_score": null,
-      "vision_score": null
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-14T19:27:55+00:00",
+    "updated_at": "2026-12-14T19:48:06+00:00",
     "phase": {
       "id": "fase_1_traccion",
-      "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
-      "budget_now": "$0 USD/mes (100% gratis en nube)",
+      "label": "Fase 1 · Tracción Multi-Motor v7.4 ($0 USD/mes)",
+      "budget_now": "$0 USD/mes (100% gratis en nube 4 canales)",
       "next_milestone": "Primer hito: 100 suscriptores y 50.000 vistas/mes"
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2503.8,
+      "views_per_day": 2510.8,
       "subs_per_week": 22.8,
       "history_tail": [
         {
@@ -1051,139 +1151,145 @@
         },
         {
           "date": "2026-12-14",
-          "ts": "2026-12-14T19:27:55+00:00",
+          "ts": "2026-12-14T19:48:06+00:00",
           "subscribers": 21,
-          "views": 17388,
+          "views": 17416,
           "videos": 52,
-          "shorts_views": 13130,
+          "shorts_views": 13148,
           "shorts_subs": 12,
-          "politic_views": 1963,
-          "politic_subs": 6
+          "politic_views": 1972,
+          "politic_subs": 6,
+          "imperios_views": 1533,
+          "imperios_subs": 2,
+          "explained_en_views": 763,
+          "explained_en_subs": 1
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 872.4,
-      "avg_politic_short_views": 173.5,
+      "avg_curiosidades_short_views": 873.5,
+      "avg_politic_short_views": 174.4,
       "avg_politic_long_views": 7.7,
       "videos_over_1k": 7,
       "pending_curiosidades": 20,
       "pending_politica": 13,
+      "pending_imperios": 13,
+      "pending_english": 20,
       "top_video_title": "¡Robaron Londres con un queso!",
-      "top_video_views": 1236
+      "top_video_views": 1237
     },
     "applied_upgrades": [
-      "Motor Visual Híbrido v6.0 + Gate Gemini Vision (Curiosidades y Política)",
-      "Cierre CTA hablado en Short Curiosidades ('¿Conocías este dato?...')",
-      "Pregunta de debate + CTA en Clipnova Politic",
-      "Títulos cortos de alto CTR (<=55 caracteres) para celular",
-      "Duración calibrada: 38s Shorts Curiosidades y 180s Dossier 16:9",
-      "Fábrica 24/7 en la nube + renovación semanal basada en Top 5 ganadores"
+      "Motor Politic Cinema Brief v7.3 (Editorial Doc, News Flash y Geopolitics Map · 9:16 y 16:9 · -14 LUFS)",
+      "Motor Macro Chiaroscuro Doc 3D PBR (Curiosidades, Imperios y NovaExplained EN · -14 LUFS)",
+      "Motor Toon-Ink 3D Explainer Diurno (Física real, tipografía Bangers y foley orgánico)",
+      "Rotación anti-repetición de biblioteca de 16 voces Higgsfield (cero voz repetida seguida)",
+      "Embudo automático Short 12:30 → último Dossier 16:9 + capítulos SEO 00:00 en YouTube",
+      "Fábrica autónoma 4 canales (7 videos/día) + renovación semanal IA de los 4 bancos según ganadores"
     ],
     "resource_roadmap": [
       {
         "stage": "0 – 300 subs (Actual)",
         "cost": "$0 USD/mes",
-        "stack": "GitHub Actions + Gemini Free + Openverse/SVG + Edge-TTS"
+        "stack": "GitHub Actions + 4 Motores Nativos (-14 LUFS) + 16 Voces Edge-TTS + Wikimedia"
       },
       {
         "stage": "300 – 1.000 subs",
         "cost": "$5 – $10 USD/mes",
-        "stack": "Añadir FAL_KEY (Flux Schnell) para visuales cinematográficos únicos"
+        "stack": "Añadir FAL_KEY (Flux Schnell) para assets PBR 3D y retratos editoriales únicos"
       },
       {
         "stage": "1.000+ subs (Monetizado)",
         "cost": "$15 – $25 USD/mes",
-        "stack": "FAL Flux + ElevenLabs voz insignia + Gemini API sin límite"
+        "stack": "FAL Flux + ElevenLabs voz insignia + escalado Dossiers 16:9 High RPM"
       }
     ],
     "recommendations": [
       {
+        "status": "Aplicado",
+        "priority": "Alta",
+        "category": "Politic Cinema Brief v7.4",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (174 vs 8 vistas)",
+        "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
+      },
+      {
+        "status": "En prueba",
+        "priority": "Fuerte",
+        "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
+        "title": "4 canales activos en nube · NovaExplained EN (763 v) e Imperios (1533 v) despegando",
+        "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
+      },
+      {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 872 vistas pero 0 comentarios: CTA ya activado",
-        "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
+        "title": "Shorts promedian 874 vistas: CTA hablado + rotación de 16 voces activos",
+        "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
         "status": "Aplicado",
-        "priority": "Alta",
-        "category": "Rescate Dossiers 16:9",
-        "title": "Largos 16:9 promedian 8 vistas vs 174 en Shorts políticos",
-        "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
+        "priority": "Fuerte",
+        "category": "Renovación Semanal 4 Canales",
+        "title": "7 video(s) sobre 1.000 vistas (líder: 1.237) guiando los 4 bancos",
+        "detail": "Líder actual: '¡Robaron Londres con un queso!'. Desde v7.4, cada lunes a las 08:00 AM Gemini lee el Top ganador de los 4 canales (Shorts, Politic, Imperios y NovaExplained EN) y renueva los 4 bancos con secuelas de alto CTR."
       },
       {
         "status": "Siguiente",
-        "priority": "Fuerte",
-        "category": "Fórmula Viral Comprobada",
-        "title": "Ya tienes 7 video(s) sobre 1.000 vistas (líder: 1.236)",
-        "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¡Robaron Londres con un queso!') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
-      },
-      {
-        "status": "Aplicado",
-        "priority": "Media",
-        "category": "CTR en Celular",
-        "title": "2 de tus últimos 10 videos tenían títulos >58 caracteres",
-        "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
-      },
-      {
-        "status": "Aplicado",
-        "priority": "Fuerte",
-        "category": "Engagement Política",
-        "title": "Clipnova Politic ya genera debate (6 comentarios orgánicos)",
-        "detail": "Activamos una pregunta directa de opinión al final de cada video político ('¿Y tú qué opinas? Déjalo en los comentarios...') para multiplicar comentarios y retención."
+        "priority": "Alta",
+        "category": "Acelerador 4.000 Horas YPP",
+        "title": "Vincula 'Video relacionado' en Shorts de Clipnova Politic hacia tus Dossiers 16:9",
+        "detail": "La API de YouTube no permite asignar el botón nativo 'Video relacionado' automáticamente. Ya incluimos la flecha dorada en el outro y el link en la descripción; al vincular el botón en YouTube Studio en tus Shorts con >500 vistas convertirás tráfico vertical en horas de reproducción 16:9."
       },
       {
         "status": "Recursos $0",
         "priority": "Óptimo",
         "category": "Plan de Costos y Recursos",
-        "title": "Presupuesto recomendado hoy: $0 USD/mes (no gastes todavía)",
-        "detail": "Con GitHub Actions + Gemini Vision v6.0 + Openverse/SVG + Edge-TTS ya superas 1.000 vistas/Short a costo $0. Recién al pasar 300-500 suscriptores te avisaré para evaluar: FAL Flux ($5-$10/mes) para visuales 100% cinematográficos o ElevenLabs ($5/mes)."
+        "title": "Presupuesto actual: $0 USD/mes (4 canales y 4 motores corriendo gratis)",
+        "detail": "GitHub Actions + Edge-TTS (16 voces) + Wikimedia/Openverse + 4 motores nativos (-14 LUFS) cubren la Fase 1 sin costo. Al superar 300-500 suscriptores evaluaremos FAL Flux ($5-$10/mes) para PBR 100% custom."
       }
     ]
   },
   "recommendations": [
     {
+      "status": "Aplicado",
+      "priority": "Alta",
+      "category": "Politic Cinema Brief v7.4",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (174 vs 8 vistas)",
+      "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
+    },
+    {
+      "status": "En prueba",
+      "priority": "Fuerte",
+      "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
+      "title": "4 canales activos en nube · NovaExplained EN (763 v) e Imperios (1533 v) despegando",
+      "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
+    },
+    {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 872 vistas pero 0 comentarios: CTA ya activado",
-      "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
+      "title": "Shorts promedian 874 vistas: CTA hablado + rotación de 16 voces activos",
+      "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
       "status": "Aplicado",
-      "priority": "Alta",
-      "category": "Rescate Dossiers 16:9",
-      "title": "Largos 16:9 promedian 8 vistas vs 174 en Shorts políticos",
-      "detail": "Causa detectada: títulos largos/académicos (>65 caracteres) y videos de 5-7 min en canal nuevo. Ya aplicamos títulos de alto CTR <=55 caracteres, cierre de debate y duración ágil de 180s (3 min) para subir retención y clics."
+      "priority": "Fuerte",
+      "category": "Renovación Semanal 4 Canales",
+      "title": "7 video(s) sobre 1.000 vistas (líder: 1.237) guiando los 4 bancos",
+      "detail": "Líder actual: '¡Robaron Londres con un queso!'. Desde v7.4, cada lunes a las 08:00 AM Gemini lee el Top ganador de los 4 canales (Shorts, Politic, Imperios y NovaExplained EN) y renueva los 4 bancos con secuelas de alto CTR."
     },
     {
       "status": "Siguiente",
-      "priority": "Fuerte",
-      "category": "Fórmula Viral Comprobada",
-      "title": "Ya tienes 7 video(s) sobre 1.000 vistas (líder: 1.236)",
-      "detail": "Tus Shorts de 33-46s sobre curiosidades cotidianas/históricas ('¡Robaron Londres con un queso!') rompen las 1.000 vistas. Cada lunes a las 08:00 AM la fábrica ahora lee tu Top 5 real y genera automáticamente secuelas y temas hermanos."
-    },
-    {
-      "status": "Aplicado",
-      "priority": "Media",
-      "category": "CTR en Celular",
-      "title": "2 de tus últimos 10 videos tenían títulos >58 caracteres",
-      "detail": "Los títulos largos se cortan en la pantalla del teléfono y bajan el CTR. ClipNova v6.2 ya fuerza títulos directos <=55 caracteres con pregunta, cifra o contraste."
-    },
-    {
-      "status": "Aplicado",
-      "priority": "Fuerte",
-      "category": "Engagement Política",
-      "title": "Clipnova Politic ya genera debate (6 comentarios orgánicos)",
-      "detail": "Activamos una pregunta directa de opinión al final de cada video político ('¿Y tú qué opinas? Déjalo en los comentarios...') para multiplicar comentarios y retención."
+      "priority": "Alta",
+      "category": "Acelerador 4.000 Horas YPP",
+      "title": "Vincula 'Video relacionado' en Shorts de Clipnova Politic hacia tus Dossiers 16:9",
+      "detail": "La API de YouTube no permite asignar el botón nativo 'Video relacionado' automáticamente. Ya incluimos la flecha dorada en el outro y el link en la descripción; al vincular el botón en YouTube Studio en tus Shorts con >500 vistas convertirás tráfico vertical en horas de reproducción 16:9."
     },
     {
       "status": "Recursos $0",
       "priority": "Óptimo",
       "category": "Plan de Costos y Recursos",
-      "title": "Presupuesto recomendado hoy: $0 USD/mes (no gastes todavía)",
-      "detail": "Con GitHub Actions + Gemini Vision v6.0 + Openverse/SVG + Edge-TTS ya superas 1.000 vistas/Short a costo $0. Recién al pasar 300-500 suscriptores te avisaré para evaluar: FAL Flux ($5-$10/mes) para visuales 100% cinematográficos o ElevenLabs ($5/mes)."
+      "title": "Presupuesto actual: $0 USD/mes (4 canales y 4 motores corriendo gratis)",
+      "detail": "GitHub Actions + Edge-TTS (16 voces) + Wikimedia/Openverse + 4 motores nativos (-14 LUFS) cubren la Fase 1 sin costo. Al superar 300-500 suscriptores evaluaremos FAL Flux ($5-$10/mes) para PBR 100% custom."
     }
   ],
   "schedule": [
