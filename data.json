@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-14T14:22:13+00:00",
+  "generated_at": "2026-12-14T15:41:55+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 16905,
-    "videos": 49,
+    "views": 17188,
+    "videos": 50,
     "best_tier1_pct": 11.09,
     "best_tier2_pct": 0.56,
     "daily_quota": 7
@@ -18,23 +18,23 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 10,
-      "views": 12708,
+      "views": 12992,
       "videos_count": 18,
       "shorts_count": 15,
       "long_count": 3,
       "uploads_90d": 18,
-      "shorts_views_90d": 12664,
+      "shorts_views_90d": 12948,
       "watch_hours_est_365d": 1.4,
-      "total_likes": 192,
+      "total_likes": 194,
       "total_comments": 0,
-      "avg_views_per_video": 706.0,
-      "like_rate_pct": 1.51,
+      "avg_views_per_video": 721.8,
+      "like_rate_pct": 1.49,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.09,
           "subs_pct": 2.0,
           "subs_target": 500,
-          "shorts_pct": 0.42,
+          "shorts_pct": 0.43,
           "shorts_target": 3000000,
           "hours_pct": 0.05,
           "hours_target": 3000,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 1,
-      "views": 725,
-      "videos_count": 8,
-      "shorts_count": 8,
+      "views": 724,
+      "videos_count": 9,
+      "shorts_count": 9,
       "long_count": 0,
-      "uploads_90d": 8,
-      "shorts_views_90d": 725,
+      "uploads_90d": 9,
+      "shorts_views_90d": 724,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 90.6,
+      "avg_views_per_video": 80.4,
       "like_rate_pct": 1.24,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,17 +175,34 @@
   ],
   "videos": [
     {
+      "video_id": "PLAVtriXo2I",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Airplane Windows Have This Tiny Hole",
+      "published_at": "2026-12-14T15:41:46Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 47,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/PLAVtriXo2I/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/PLAVtriXo2I",
+      "audit_score": 100,
+      "vision_score": 87
+    },
+    {
       "video_id": "_hh7onhMO74",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¡El error histórico que empobreció a Chile!",
       "published_at": "2026-12-14T13:30:10Z",
-      "views": 12,
-      "likes": 0,
+      "views": 297,
+      "likes": 2,
       "comments": 0,
       "duration_seconds": 28,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 0.7,
       "thumbnail": "https://i.ytimg.com/vi/_hh7onhMO74/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_hh7onhMO74",
       "audit_score": 100,
@@ -299,7 +316,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué pasa si 8 mil millones saltan juntos?",
       "published_at": "2026-12-13T12:49:54Z",
-      "views": 949,
+      "views": 947,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 38,
@@ -316,7 +333,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los aviones vuelan en curva en el mapa?",
       "published_at": "2026-12-13T02:09:21Z",
-      "views": 671,
+      "views": 672,
       "likes": 16,
       "comments": 0,
       "duration_seconds": 42,
@@ -401,7 +418,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Manhole Covers Are Round (Not Square)",
       "published_at": "2026-12-12T14:55:21Z",
-      "views": 371,
+      "views": 370,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
@@ -1009,7 +1026,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-14T14:22:13+00:00",
+    "updated_at": "2026-12-14T15:41:55+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -1018,7 +1035,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2383.0,
+      "views_per_day": 2453.8,
       "subs_per_week": 19.2,
       "history_tail": [
         {
@@ -1034,11 +1051,11 @@
         },
         {
           "date": "2026-12-14",
-          "ts": "2026-12-14T14:22:13+00:00",
+          "ts": "2026-12-14T15:41:55+00:00",
           "subscribers": 19,
-          "views": 16905,
-          "videos": 49,
-          "shorts_views": 12708,
+          "views": 17188,
+          "videos": 50,
+          "shorts_views": 12992,
           "shorts_subs": 10,
           "politic_views": 1954,
           "politic_subs": 6
@@ -1046,7 +1063,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 844.3,
+      "avg_curiosidades_short_views": 863.2,
       "avg_politic_short_views": 190.1,
       "avg_politic_long_views": 7.6,
       "videos_over_1k": 7,
@@ -1085,7 +1102,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 844 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 863 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -1130,7 +1147,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 844 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 863 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
@@ -1316,12 +1333,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why airplane windows have a tiny hole and what happens if you plug it",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "How a 10-second melted chocolate accident invented the microwave oven",
       "format": "9:16"
     },
@@ -1335,6 +1346,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The real 1932 war in Australia where an army lost to emus",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why manhole covers are almost always round and never square",
       "format": "9:16"
     }
   ],
