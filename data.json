@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-14T12:44:21+00:00",
+  "generated_at": "2026-12-14T13:30:11+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 16877,
-    "videos": 48,
+    "views": 16878,
+    "videos": 49,
     "best_tier1_pct": 11.09,
     "best_tier2_pct": 0.56,
     "daily_quota": 7
@@ -19,15 +19,15 @@
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 10,
       "views": 12693,
-      "videos_count": 17,
-      "shorts_count": 14,
+      "videos_count": 18,
+      "shorts_count": 15,
       "long_count": 3,
-      "uploads_90d": 17,
+      "uploads_90d": 18,
       "shorts_views_90d": 12649,
       "watch_hours_est_365d": 1.4,
       "total_likes": 192,
       "total_comments": 0,
-      "avg_views_per_video": 746.6,
+      "avg_views_per_video": 705.2,
       "like_rate_pct": 1.51,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1943,
+      "views": 1944,
       "videos_count": 17,
       "shorts_count": 10,
       "long_count": 7,
       "uploads_90d": 17,
-      "shorts_views_90d": 1890,
+      "shorts_views_90d": 1891,
       "watch_hours_est_365d": 1.8,
       "total_likes": 37,
       "total_comments": 6,
-      "avg_views_per_video": 114.3,
+      "avg_views_per_video": 114.4,
       "like_rate_pct": 1.9,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,23 @@
   ],
   "videos": [
     {
+      "video_id": "_hh7onhMO74",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¡El error histórico que empobreció a Chile!",
+      "published_at": "2026-12-14T13:29:46Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 28,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/_hh7onhMO74/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/_hh7onhMO74",
+      "audit_score": 100,
+      "vision_score": 87
+    },
+    {
       "video_id": "Bx_dxOvvXog",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
@@ -248,7 +265,7 @@
       "channel_title": "Clipnova politic",
       "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
       "published_at": "2026-12-13T16:26:54Z",
-      "views": 147,
+      "views": 148,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 76,
@@ -992,7 +1009,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-14T12:44:21+00:00",
+    "updated_at": "2026-12-14T13:30:11+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -1001,7 +1018,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2376.0,
+      "views_per_day": 2376.2,
       "subs_per_week": 19.2,
       "history_tail": [
         {
@@ -1017,23 +1034,23 @@
         },
         {
           "date": "2026-12-14",
-          "ts": "2026-12-14T12:44:21+00:00",
+          "ts": "2026-12-14T13:30:11+00:00",
           "subscribers": 19,
-          "views": 16877,
-          "videos": 48,
+          "views": 16878,
+          "videos": 49,
           "shorts_views": 12693,
           "shorts_subs": 10,
-          "politic_views": 1943,
+          "politic_views": 1944,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 903.5,
-      "avg_politic_short_views": 189.0,
+      "avg_curiosidades_short_views": 843.3,
+      "avg_politic_short_views": 189.1,
       "avg_politic_long_views": 7.6,
       "videos_over_1k": 7,
-      "pending_curiosidades": 21,
+      "pending_curiosidades": 20,
       "pending_politica": 14,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1236
@@ -1068,7 +1085,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 904 vistas pero 0 comentarios: CTA ya activado",
+        "title": "Shorts promedian 843 vistas pero 0 comentarios: CTA ya activado",
         "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
       },
       {
@@ -1113,7 +1130,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 904 vistas pero 0 comentarios: CTA ya activado",
+      "title": "Shorts promedian 843 vistas pero 0 comentarios: CTA ya activado",
       "detail": "Acabamos de inyectar automáticamente el cierre hablado '¿Conocías este dato? Comenta abajo y suscríbete...' en todos los Shorts nuevos. En los próximos 10 videos mediremos si los comentarios y suscriptores despegan."
     },
     {
@@ -1221,12 +1238,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El error histórico que empobreció a Chile",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué tu cerebro te miente todos los días",
       "format": "9:16"
     },
@@ -1246,6 +1257,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Lo que ocultaban los mapas antiguos de Chile",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El experimento prohibido que cambió la psicología",
       "format": "9:16"
     },
     {
