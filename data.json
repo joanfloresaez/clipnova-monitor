@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-14T12:11:22+00:00",
+  "generated_at": "2026-12-14T12:21:45+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 16880,
+    "views": 16879,
     "videos": 48,
     "best_tier1_pct": 11.09,
     "best_tier2_pct": 0.56,
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 1944,
+      "views": 1943,
       "videos_count": 17,
       "shorts_count": 10,
       "long_count": 7,
       "uploads_90d": 17,
-      "shorts_views_90d": 1891,
+      "shorts_views_90d": 1890,
       "watch_hours_est_365d": 1.8,
       "total_likes": 37,
       "total_comments": 6,
-      "avg_views_per_video": 114.4,
+      "avg_views_per_video": 114.3,
       "like_rate_pct": 1.9,
       "monetization": {
         "tier1_fan_funding": {
@@ -188,8 +188,8 @@
       "like_rate_pct": 1.4,
       "thumbnail": "https://i.ytimg.com/vi/Bx_dxOvvXog/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Bx_dxOvvXog",
-      "audit_score": 100,
-      "vision_score": 89
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "OmyVxrdk4uI",
@@ -205,7 +205,7 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/OmyVxrdk4uI/hqdefault.jpg",
       "url": "https://youtu.be/OmyVxrdk4uI",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -222,8 +222,8 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/K-fhqL9uSOs/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/K-fhqL9uSOs",
-      "audit_score": 100,
-      "vision_score": 89
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "MWJsO70ijgg",
@@ -239,8 +239,8 @@
       "like_rate_pct": 5.3,
       "thumbnail": "https://i.ytimg.com/vi/MWJsO70ijgg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/MWJsO70ijgg",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "JrA8ixT5IxU",
@@ -248,7 +248,7 @@
       "channel_title": "Clipnova politic",
       "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
       "published_at": "2026-12-13T16:26:54Z",
-      "views": 148,
+      "views": 147,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 76,
@@ -256,7 +256,7 @@
       "like_rate_pct": 3.4,
       "thumbnail": "https://i.ytimg.com/vi/JrA8ixT5IxU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JrA8ixT5IxU",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -273,8 +273,8 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/oujS6oF3zgE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/oujS6oF3zgE",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "GYoI0dOanXY",
@@ -290,8 +290,8 @@
       "like_rate_pct": 1.7,
       "thumbnail": "https://i.ytimg.com/vi/GYoI0dOanXY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GYoI0dOanXY",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "53YcaoJH6Is",
@@ -307,8 +307,8 @@
       "like_rate_pct": 2.4,
       "thumbnail": "https://i.ytimg.com/vi/53YcaoJH6Is/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/53YcaoJH6Is",
-      "audit_score": 100,
-      "vision_score": 86
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "EUSMs5_2VyI",
@@ -324,7 +324,7 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/EUSMs5_2VyI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/EUSMs5_2VyI",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -341,8 +341,8 @@
       "like_rate_pct": 7.4,
       "thumbnail": "https://i.ytimg.com/vi/xwi75YgBATI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/xwi75YgBATI",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "6S0RCy267V0",
@@ -358,8 +358,8 @@
       "like_rate_pct": 0.6,
       "thumbnail": "https://i.ytimg.com/vi/6S0RCy267V0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/6S0RCy267V0",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "LS3hlo1Q22A",
@@ -375,7 +375,7 @@
       "like_rate_pct": 1.4,
       "thumbnail": "https://i.ytimg.com/vi/LS3hlo1Q22A/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/LS3hlo1Q22A",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -392,8 +392,8 @@
       "like_rate_pct": 0.5,
       "thumbnail": "https://i.ytimg.com/vi/7VjOeB2y_Ak/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/7VjOeB2y_Ak",
-      "audit_score": 100,
-      "vision_score": 93
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "xT_p1-GEcUE",
@@ -409,8 +409,8 @@
       "like_rate_pct": 1.9,
       "thumbnail": "https://i.ytimg.com/vi/xT_p1-GEcUE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/xT_p1-GEcUE",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "8m1bSWRM7pg",
@@ -426,8 +426,8 @@
       "like_rate_pct": 1.1,
       "thumbnail": "https://i.ytimg.com/vi/8m1bSWRM7pg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/8m1bSWRM7pg",
-      "audit_score": 100,
-      "vision_score": 90
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "euf7EsSTntk",
@@ -443,7 +443,7 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/euf7EsSTntk/hqdefault.jpg",
       "url": "https://youtu.be/euf7EsSTntk",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -460,8 +460,8 @@
       "like_rate_pct": 1.0,
       "thumbnail": "https://i.ytimg.com/vi/MIIViWOSqAc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/MIIViWOSqAc",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "NE4N5nAdBNk",
@@ -477,8 +477,8 @@
       "like_rate_pct": 1.6,
       "thumbnail": "https://i.ytimg.com/vi/NE4N5nAdBNk/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/NE4N5nAdBNk",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "ZmlR3k-5Bqw",
@@ -494,7 +494,7 @@
       "like_rate_pct": 1.9,
       "thumbnail": "https://i.ytimg.com/vi/ZmlR3k-5Bqw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ZmlR3k-5Bqw",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -511,8 +511,8 @@
       "like_rate_pct": 0.7,
       "thumbnail": "https://i.ytimg.com/vi/l7TjJF4uUnw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/l7TjJF4uUnw",
-      "audit_score": 100,
-      "vision_score": 88
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "6K19BsgWPzo",
@@ -528,8 +528,8 @@
       "like_rate_pct": 1.5,
       "thumbnail": "https://i.ytimg.com/vi/6K19BsgWPzo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/6K19BsgWPzo",
-      "audit_score": 100,
-      "vision_score": 88
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "lQ8aFaab2kc",
@@ -545,8 +545,8 @@
       "like_rate_pct": 2.7,
       "thumbnail": "https://i.ytimg.com/vi/lQ8aFaab2kc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/lQ8aFaab2kc",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "Rq1l6a5qRpE",
@@ -562,8 +562,8 @@
       "like_rate_pct": 50.0,
       "thumbnail": "https://i.ytimg.com/vi/Rq1l6a5qRpE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Rq1l6a5qRpE",
-      "audit_score": 100,
-      "vision_score": 85
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "mrYUMqzWYoc",
@@ -579,7 +579,7 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/mrYUMqzWYoc/hqdefault.jpg",
       "url": "https://youtu.be/mrYUMqzWYoc",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -596,8 +596,8 @@
       "like_rate_pct": 2.9,
       "thumbnail": "https://i.ytimg.com/vi/kVu1XpKwWpE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/kVu1XpKwWpE",
-      "audit_score": 100,
-      "vision_score": 88
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "RmkB-X_J66o",
@@ -613,8 +613,8 @@
       "like_rate_pct": 2.3,
       "thumbnail": "https://i.ytimg.com/vi/RmkB-X_J66o/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RmkB-X_J66o",
-      "audit_score": 100,
-      "vision_score": 86
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "AhFo3Z5olYs",
@@ -630,7 +630,7 @@
       "like_rate_pct": 0.8,
       "thumbnail": "https://i.ytimg.com/vi/AhFo3Z5olYs/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/AhFo3Z5olYs",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -647,7 +647,7 @@
       "like_rate_pct": 1.2,
       "thumbnail": "https://i.ytimg.com/vi/btiv-MCIRd8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/btiv-MCIRd8",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -664,8 +664,8 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/PC6bPWDt-uw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/PC6bPWDt-uw",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "_DntslZWAaw",
@@ -681,8 +681,8 @@
       "like_rate_pct": 33.3,
       "thumbnail": "https://i.ytimg.com/vi/_DntslZWAaw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_DntslZWAaw",
-      "audit_score": 100,
-      "vision_score": 87
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "QV4-Zy-3SgI",
@@ -698,7 +698,7 @@
       "like_rate_pct": 1.8,
       "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
-      "audit_score": 96,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -715,7 +715,7 @@
       "like_rate_pct": 0.2,
       "thumbnail": "https://i.ytimg.com/vi/BZ5xJCrHJjE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/BZ5xJCrHJjE",
-      "audit_score": 100,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -732,8 +732,8 @@
       "like_rate_pct": 0.7,
       "thumbnail": "https://i.ytimg.com/vi/AusVH78-8Nw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/AusVH78-8Nw",
-      "audit_score": 97,
-      "vision_score": 83
+      "audit_score": null,
+      "vision_score": null
     },
     {
       "video_id": "GhvKT_G02P0",
@@ -749,7 +749,7 @@
       "like_rate_pct": 1.5,
       "thumbnail": "https://i.ytimg.com/vi/GhvKT_G02P0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GhvKT_G02P0",
-      "audit_score": 100,
+      "audit_score": null,
       "vision_score": null
     },
     {
@@ -992,7 +992,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-14T12:11:22+00:00",
+    "updated_at": "2026-12-14T12:21:45+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -1001,7 +1001,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2376.8,
+      "views_per_day": 2376.5,
       "subs_per_week": 19.2,
       "history_tail": [
         {
@@ -1017,24 +1017,24 @@
         },
         {
           "date": "2026-12-14",
-          "ts": "2026-12-14T12:11:22+00:00",
+          "ts": "2026-12-14T12:21:45+00:00",
           "subscribers": 19,
-          "views": 16880,
+          "views": 16879,
           "videos": 48,
           "shorts_views": 12695,
           "shorts_subs": 10,
-          "politic_views": 1944,
+          "politic_views": 1943,
           "politic_subs": 6
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 903.6,
-      "avg_politic_short_views": 189.1,
+      "avg_politic_short_views": 189.0,
       "avg_politic_long_views": 7.6,
       "videos_over_1k": 7,
-      "pending_curiosidades": 11,
-      "pending_politica": 4,
+      "pending_curiosidades": 21,
+      "pending_politica": 14,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1236
     },
@@ -1221,55 +1221,73 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La moneda de oro de 100 kilos que robaron de un museo en 4 minutos con una carretilla",
+      "topic": "El error humano que casi borra la Tierra",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué escuchar música triste en realidad hace feliz a tu cerebro",
+      "topic": "Lo que ocultaban las momias del antiguo Egipto",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué la moneda de 1 dólar de acero y el papel moneda duran diferente en tus manos",
+      "topic": "El misterio de la isla prohibida en Chile",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El misterioso sonido del espacio y por qué nadie podría escucharte gritar allá arriba",
+      "topic": "Por qué tu cerebro te miente todos los días",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué los astronautas crecen hasta 5 centímetros cuando viajan al espacio",
+      "topic": "El oro invisible que nadie puede comprar",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Seguridad y crimen organizado en el Cono Sur: cifras y medidas en fronteras y puertos",
+      "topic": "¿Por qué tu sueldo rinde cada vez menos en Chile?",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Indicaciones en el Congreso de Chile: cómo se negocia la ley de presupuestos a última hora",
+      "topic": "El nuevo impuesto que afectará tu bolsillo",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Relación económica Chile-Argentina-Brasil: corredor bioceánico y comercio regional 2026-2027",
+      "topic": "El negocio oculto tras el litio chileno",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Crecimiento económico en Chile: proyecciones del PIB, inversión extranjera y minería del cobre",
+      "topic": "La crisis silenciosa que golpea a la clase media",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "3 frases silenciosas que usa un manipulador para hacerte dudar de ti",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "El engaño de Theranos: cómo una gota de sangre estafó US$9.000 millones a Silicon Valley",
+      "format": "16:9"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "El efecto Benjamín Franklin: el truco psicológico para caerle bien a cualquiera",
       "format": "9:16"
     },
     {
@@ -1279,45 +1297,27 @@
       "format": "16:9"
     },
     {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
-      "topic": "Por qué quebró Blockbuster tras rechazar comprar Netflix por US$50 millones",
-      "format": "16:9"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
-      "topic": "Enron: el fraude contable más grande de la historia que hundió a Wall Street",
-      "format": "16:9"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
-      "topic": "WeWork: cómo vendieron oficinas vacías como empresa tecnológica de US$47.000 millones",
-      "format": "16:9"
-    },
-    {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The hidden supermarket trick behind putting fresh fruit at the entrance",
+      "topic": "Why airplane windows have a tiny hole and what happens if you plug it",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "How a Japanese engineer invented the QR code by watching a board game",
+      "topic": "How a 10-second melted chocolate accident invented the microwave oven",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why keyboards still use the scrambled QWERTY layout today",
+      "topic": "Why 100,000-ton steel cruise ships float instead of sinking",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The 100-kilogram gold coin stolen from a museum in 4 minutes",
+      "topic": "The real 1932 war in Australia where an army lost to emus",
       "format": "9:16"
     }
   ],
