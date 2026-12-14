@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-14T20:56:21+00:00",
+  "generated_at": "2026-12-14T21:02:54+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 21,
-    "views": 17454,
-    "videos": 51,
+    "views": 17485,
+    "videos": 52,
     "best_tier1_pct": 11.28,
     "best_tier2_pct": 0.67,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 12,
-      "views": 13145,
+      "views": 13151,
       "videos_count": 17,
       "shorts_count": 15,
       "long_count": 0,
       "uploads_90d": 15,
-      "shorts_views_90d": 13145,
+      "shorts_views_90d": 13151,
       "watch_hours_est_365d": 0.0,
       "total_likes": 187,
       "total_comments": 0,
-      "avg_views_per_video": 773.2,
+      "avg_views_per_video": 773.6,
       "like_rate_pct": 1.42,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 6,
-      "views": 2003,
+      "views": 2013,
       "videos_count": 18,
       "shorts_count": 11,
       "long_count": 7,
       "uploads_90d": 18,
-      "shorts_views_90d": 1950,
+      "shorts_views_90d": 1959,
       "watch_hours_est_365d": 1.8,
       "total_likes": 37,
       "total_comments": 6,
-      "avg_views_per_video": 111.3,
-      "like_rate_pct": 1.85,
+      "avg_views_per_video": 111.8,
+      "like_rate_pct": 1.84,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.57,
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 1,
-      "views": 751,
-      "videos_count": 9,
-      "shorts_count": 9,
+      "views": 766,
+      "videos_count": 10,
+      "shorts_count": 10,
       "long_count": 0,
-      "uploads_90d": 9,
-      "shorts_views_90d": 751,
+      "uploads_90d": 10,
+      "shorts_views_90d": 766,
       "watch_hours_est_365d": 0.0,
       "total_likes": 8,
       "total_comments": 0,
-      "avg_views_per_video": 83.4,
-      "like_rate_pct": 1.07,
+      "avg_views_per_video": 76.6,
+      "like_rate_pct": 1.04,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.1,
@@ -174,6 +174,25 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "IH3XEhaDfBI",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Steel Cruise Ships Actually Float",
+      "published_at": "2026-12-14T21:02:25Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 0,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/IH3XEhaDfBI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/IH3XEhaDfBI",
+      "audit_score": 100,
+      "vision_score": 83,
+      "visual_engine": "toon_ink",
+      "voice": "hf_en_ryan"
+    },
     {
       "video_id": "nrzQV7FxIeM",
       "channel_key": "explained_en",
@@ -218,7 +237,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué tu sueldo rinde cada vez menos en Chile?",
       "published_at": "2026-12-14T17:05:44Z",
-      "views": 41,
+      "views": 45,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 78,
@@ -237,12 +256,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Airplane Windows Have This Tiny Hole",
       "published_at": "2026-12-14T15:41:46Z",
-      "views": 28,
+      "views": 43,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 47,
       "format": "Short",
-      "like_rate_pct": 3.6,
+      "like_rate_pct": 2.3,
       "thumbnail": "https://i.ytimg.com/vi/PLAVtriXo2I/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/PLAVtriXo2I",
       "audit_score": 100,
@@ -256,7 +275,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡El error histórico que empobreció a Chile!",
       "published_at": "2026-12-14T13:30:10Z",
-      "views": 493,
+      "views": 494,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 28,
@@ -294,7 +313,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Cuánto gana el Estado? Sueldos públicos vs privados en Chile",
       "published_at": "2026-12-13T22:55:43Z",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 200,
@@ -351,12 +370,12 @@
       "channel_title": "Clipnova politic",
       "title": "Salud en Chile: Listas de espera, Fonasa y Ley Ricarte Soto",
       "published_at": "2026-12-13T16:26:54Z",
-      "views": 160,
+      "views": 166,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 76,
       "format": "Short",
-      "like_rate_pct": 3.1,
+      "like_rate_pct": 3.0,
       "thumbnail": "https://i.ytimg.com/vi/JrA8ixT5IxU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JrA8ixT5IxU",
       "audit_score": null,
@@ -541,7 +560,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las tapas de alcantarilla son redondas?",
       "published_at": "2026-12-12T02:02:49Z",
-      "views": 878,
+      "views": 881,
       "likes": 10,
       "comments": 0,
       "duration_seconds": 41,
@@ -655,7 +674,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo un chocolate derretido creó el microondas?",
       "published_at": "2026-12-11T13:09:14Z",
-      "views": 806,
+      "views": 807,
       "likes": 12,
       "comments": 0,
       "duration_seconds": 38,
@@ -883,7 +902,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las ventanas de los aviones tienen un agujero?",
       "published_at": "2026-12-09T18:15:30Z",
-      "views": 1211,
+      "views": 1212,
       "likes": 18,
       "comments": 0,
       "duration_seconds": 33,
@@ -1054,7 +1073,7 @@
       "channel_title": "Clipnova politic",
       "title": "La batalla por el subsuelo: El proyecto de tierras raras en Penco",
       "published_at": "2026-12-07T21:08:51Z",
-      "views": 378,
+      "views": 377,
       "likes": 8,
       "comments": 1,
       "duration_seconds": 122,
@@ -1107,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-14T20:56:21+00:00",
+    "updated_at": "2026-12-14T21:02:54+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v7.4 ($0 USD/mes)",
@@ -1116,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2520.2,
+      "views_per_day": 2528.0,
       "subs_per_week": 22.8,
       "history_tail": [
         {
@@ -1132,30 +1151,30 @@
         },
         {
           "date": "2026-12-14",
-          "ts": "2026-12-14T20:56:21+00:00",
+          "ts": "2026-12-14T21:02:54+00:00",
           "subscribers": 21,
-          "views": 17454,
-          "videos": 51,
-          "shorts_views": 13145,
+          "views": 17485,
+          "videos": 52,
+          "shorts_views": 13151,
           "shorts_subs": 12,
-          "politic_views": 2003,
+          "politic_views": 2013,
           "politic_subs": 6,
           "imperios_views": 1555,
           "imperios_subs": 2,
-          "explained_en_views": 751,
+          "explained_en_views": 766,
           "explained_en_subs": 1
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 876.3,
-      "avg_politic_short_views": 177.3,
-      "avg_politic_long_views": 7.6,
+      "avg_curiosidades_short_views": 876.7,
+      "avg_politic_short_views": 178.1,
+      "avg_politic_long_views": 7.7,
       "videos_over_1k": 7,
       "pending_curiosidades": 20,
       "pending_politica": 13,
       "pending_imperios": 13,
-      "pending_english": 19,
+      "pending_english": 18,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1237
     },
@@ -1190,21 +1209,21 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (177 vs 8 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (178 vs 8 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (751 v) e Imperios (1555 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (766 v) e Imperios (1555 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 876 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 877 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1235,21 +1254,21 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (177 vs 8 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (178 vs 8 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (751 v) e Imperios (1555 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (766 v) e Imperios (1555 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 876 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 877 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1421,12 +1440,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why 100,000-ton steel cruise ships float instead of sinking",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The real 1932 war in Australia where an army lost to emus",
       "format": "9:16"
     },
@@ -1440,6 +1453,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "What happens to your brain after 72 hours without sleep",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "The con man who sold the Eiffel Tower for scrap metal twice",
       "format": "9:16"
     }
   ],
