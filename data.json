@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "6.2.0",
-  "generated_at": "2026-12-14T12:21:45+00:00",
+  "generated_at": "2026-12-14T12:44:21+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 19,
-    "views": 16879,
+    "views": 16877,
     "videos": 48,
     "best_tier1_pct": 11.09,
     "best_tier2_pct": 0.56,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 10,
-      "views": 12695,
+      "views": 12693,
       "videos_count": 17,
       "shorts_count": 14,
       "long_count": 3,
       "uploads_90d": 17,
-      "shorts_views_90d": 12651,
+      "shorts_views_90d": 12649,
       "watch_hours_est_365d": 1.4,
       "total_likes": 192,
       "total_comments": 0,
-      "avg_views_per_video": 746.8,
+      "avg_views_per_video": 746.6,
       "like_rate_pct": 1.51,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las frutas siempre están en la entrada del súper?",
       "published_at": "2026-12-14T02:11:17Z",
-      "views": 1041,
+      "views": 1039,
       "likes": 15,
       "comments": 0,
       "duration_seconds": 38,
@@ -992,7 +992,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-14T12:21:45+00:00",
+    "updated_at": "2026-12-14T12:44:21+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Inicial ($0 USD/mes)",
@@ -1001,7 +1001,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2376.5,
+      "views_per_day": 2376.0,
       "subs_per_week": 19.2,
       "history_tail": [
         {
@@ -1017,11 +1017,11 @@
         },
         {
           "date": "2026-12-14",
-          "ts": "2026-12-14T12:21:45+00:00",
+          "ts": "2026-12-14T12:44:21+00:00",
           "subscribers": 19,
-          "views": 16879,
+          "views": 16877,
           "videos": 48,
-          "shorts_views": 12695,
+          "shorts_views": 12693,
           "shorts_subs": 10,
           "politic_views": 1943,
           "politic_subs": 6
@@ -1029,7 +1029,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 903.6,
+      "avg_curiosidades_short_views": 903.5,
       "avg_politic_short_views": 189.0,
       "avg_politic_long_views": 7.6,
       "videos_over_1k": 7,
@@ -1221,19 +1221,7 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El error humano que casi borra la Tierra",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
-      "topic": "Lo que ocultaban las momias del antiguo Egipto",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
-      "topic": "El misterio de la isla prohibida en Chile",
+      "topic": "El error histórico que empobreció a Chile",
       "format": "9:16"
     },
     {
@@ -1245,31 +1233,43 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El oro invisible que nadie puede comprar",
+      "topic": "El misterio del oro que nadie ha reclamado",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "La extraña sustancia que vale más que el oro",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Lo que ocultaban los mapas antiguos de Chile",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "¿Por qué tu sueldo rinde cada vez menos en Chile?",
+      "topic": "¿Por qué tu sueldo rinde cada vez menos?",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "El nuevo impuesto que afectará tu bolsillo",
+      "topic": "El impuesto secreto que pagas sin darte cuenta",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "El negocio oculto tras el litio chileno",
+      "topic": "Chile en la mira: el peligro económico oculto",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "La crisis silenciosa que golpea a la clase media",
+      "topic": "La nueva ley que afectará tu bolsillo este mes",
       "format": "9:16"
     },
     {
