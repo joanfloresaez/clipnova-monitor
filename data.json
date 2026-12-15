@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-15T11:33:21+00:00",
+  "generated_at": "2026-12-15T11:58:19+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 24,
-    "views": 18611,
+    "views": 18615,
     "videos": 52,
     "best_tier1_pct": 11.38,
     "best_tier2_pct": 0.72,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 13,
-      "views": 13930,
+      "views": 13936,
       "videos_count": 16,
       "shorts_count": 16,
       "long_count": 0,
       "uploads_90d": 16,
-      "shorts_views_90d": 13930,
+      "shorts_views_90d": 13936,
       "watch_hours_est_365d": 0.0,
       "total_likes": 210,
       "total_comments": 0,
-      "avg_views_per_video": 870.6,
+      "avg_views_per_video": 871.0,
       "like_rate_pct": 1.51,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 8,
-      "views": 2117,
+      "views": 2116,
       "videos_count": 19,
       "shorts_count": 11,
       "long_count": 8,
       "uploads_90d": 19,
-      "shorts_views_90d": 2055,
+      "shorts_views_90d": 2054,
       "watch_hours_est_365d": 2.0,
       "total_likes": 42,
       "total_comments": 6,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 1,
-      "views": 945,
+      "views": 944,
       "videos_count": 10,
       "shorts_count": 10,
       "long_count": 0,
       "uploads_90d": 10,
-      "shorts_views_90d": 945,
+      "shorts_views_90d": 944,
       "watch_hours_est_365d": 0.0,
       "total_likes": 10,
       "total_comments": 0,
-      "avg_views_per_video": 94.5,
+      "avg_views_per_video": 94.4,
       "like_rate_pct": 1.06,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Tu cerebro te miente? Descubre cómo te engaña cada día?",
       "published_at": "2026-12-15T02:06:29Z",
-      "views": 667,
+      "views": 669,
       "likes": 8,
       "comments": 0,
       "duration_seconds": 32,
@@ -237,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "How Melted Chocolate Invented The Microwave!",
       "published_at": "2026-12-14T20:56:13Z",
-      "views": 90,
+      "views": 89,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 38,
@@ -275,7 +275,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué tu sueldo rinde cada vez menos en Chile?",
       "published_at": "2026-12-14T17:05:44Z",
-      "views": 105,
+      "views": 104,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 78,
@@ -313,7 +313,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡El error histórico que empobreció a Chile!",
       "published_at": "2026-12-14T13:30:10Z",
-      "views": 603,
+      "views": 607,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 28,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-15T11:33:21+00:00",
+    "updated_at": "2026-12-15T11:58:19+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v7.4 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2247.6,
+      "views_per_day": 2248.4,
       "subs_per_week": 22.4,
       "history_tail": [
         {
@@ -1151,24 +1151,24 @@
         },
         {
           "date": "2026-12-15",
-          "ts": "2026-12-15T11:33:21+00:00",
+          "ts": "2026-12-15T11:58:19+00:00",
           "subscribers": 24,
-          "views": 18611,
+          "views": 18615,
           "videos": 52,
-          "shorts_views": 13930,
+          "shorts_views": 13936,
           "shorts_subs": 13,
-          "politic_views": 2117,
+          "politic_views": 2116,
           "politic_subs": 8,
           "imperios_views": 1619,
           "imperios_subs": 2,
-          "explained_en_views": 945,
+          "explained_en_views": 944,
           "explained_en_subs": 1
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 870.6,
-      "avg_politic_short_views": 186.8,
+      "avg_curiosidades_short_views": 871.0,
+      "avg_politic_short_views": 186.7,
       "avg_politic_long_views": 7.8,
       "videos_over_1k": 7,
       "pending_curiosidades": 19,
@@ -1216,7 +1216,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (945 v) e Imperios (1619 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (944 v) e Imperios (1619 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1261,7 +1261,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (945 v) e Imperios (1619 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (944 v) e Imperios (1619 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
