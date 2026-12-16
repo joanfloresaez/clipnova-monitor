@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-16T14:30:55+00:00",
+  "generated_at": "2026-12-16T14:36:33+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 20764,
-    "videos": 47,
+    "views": 20766,
+    "videos": 48,
     "best_tier1_pct": 11.57,
     "best_tier2_pct": 0.82,
     "daily_quota": 7
@@ -63,7 +63,7 @@
       "shorts_count": 12,
       "long_count": 3,
       "uploads_90d": 15,
-      "shorts_views_90d": 2090,
+      "shorts_views_90d": 2089,
       "watch_hours_est_365d": 1.0,
       "total_likes": 39,
       "total_comments": 5,
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2608,
+      "views": 2610,
       "videos_count": 7,
       "shorts_count": 7,
       "long_count": 0,
       "uploads_90d": 7,
-      "shorts_views_90d": 2608,
+      "shorts_views_90d": 2610,
       "watch_hours_est_365d": 0.0,
       "total_likes": 60,
       "total_comments": 0,
-      "avg_views_per_video": 372.6,
+      "avg_views_per_video": 372.9,
       "like_rate_pct": 2.3,
       "monetization": {
         "tier1_fan_funding": {
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
       "views": 1004,
-      "videos_count": 6,
-      "shorts_count": 6,
+      "videos_count": 7,
+      "shorts_count": 7,
       "long_count": 0,
-      "uploads_90d": 6,
+      "uploads_90d": 7,
       "shorts_views_90d": 1004,
       "watch_hours_est_365d": 0.0,
       "total_likes": 6,
       "total_comments": 0,
-      "avg_views_per_video": 167.3,
+      "avg_views_per_video": 143.4,
       "like_rate_pct": 1.0,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,17 +175,36 @@
   ],
   "videos": [
     {
+      "video_id": "VbTRux0zcbY",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Planes Don't Fly Straight Lines",
+      "published_at": "2026-12-16T14:36:04Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 45,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/VbTRux0zcbY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/VbTRux0zcbY",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_en_ava"
+    },
+    {
       "video_id": "A0P6PLi5-u0",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué ocultaban los mapas antiguos de Chile?",
       "published_at": "2026-12-16T12:30:44Z",
-      "views": 434,
+      "views": 446,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 30,
       "format": "Short",
-      "like_rate_pct": 1.4,
+      "like_rate_pct": 1.3,
       "thumbnail": "https://i.ytimg.com/vi/A0P6PLi5-u0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/A0P6PLi5-u0",
       "audit_score": 100,
@@ -199,12 +218,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué este veneno vale millones más que el oro?",
       "published_at": "2026-12-16T01:33:53Z",
-      "views": 327,
+      "views": 315,
       "likes": 18,
       "comments": 0,
       "duration_seconds": 34,
       "format": "Short",
-      "like_rate_pct": 5.5,
+      "like_rate_pct": 5.7,
       "thumbnail": "https://i.ytimg.com/vi/ZdkSd1EPK48/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ZdkSd1EPK48",
       "audit_score": 100,
@@ -308,25 +327,6 @@
       "voice": "hf_lorenzo_chile"
     },
     {
-      "video_id": "iZxzdNMZUpQ",
-      "channel_key": "explained_en",
-      "channel_title": "ClipNova Explained",
-      "title": "When Australia Declared War On Birds",
-      "published_at": "2026-12-15T15:23:06+00:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 40,
-      "format": "Short",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/iZxzdNMZUpQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/iZxzdNMZUpQ",
-      "audit_score": 100,
-      "vision_score": 82,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_en_brian"
-    },
-    {
       "video_id": "KoUj5vproxo",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
@@ -389,12 +389,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "3 frases silenciosas para presionarte psicológicamente",
       "published_at": "2026-12-14T18:06:52Z",
-      "views": 118,
+      "views": 120,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 46,
       "format": "Short",
-      "like_rate_pct": 5.1,
+      "like_rate_pct": 5.0,
       "thumbnail": "https://i.ytimg.com/vi/unfqSmEPdt4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/unfqSmEPdt4",
       "audit_score": 100,
@@ -408,7 +408,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué tu sueldo rinde cada vez menos en Chile?",
       "published_at": "2026-12-14T17:05:44Z",
-      "views": 121,
+      "views": 120,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 78,
@@ -1107,7 +1107,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-16T14:30:55+00:00",
+    "updated_at": "2026-12-16T14:36:33+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v7.6 ($0 USD/mes)",
@@ -1116,7 +1116,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2231.8,
+      "views_per_day": 2232.2,
       "subs_per_week": 28.0,
       "history_tail": [
         {
@@ -1132,15 +1132,15 @@
         },
         {
           "date": "2026-12-16",
-          "ts": "2026-12-16T14:30:55+00:00",
+          "ts": "2026-12-16T14:36:33+00:00",
           "subscribers": 32,
-          "views": 20764,
-          "videos": 47,
+          "views": 20766,
+          "videos": 48,
           "shorts_views": 15010,
           "shorts_subs": 15,
           "politic_views": 2142,
           "politic_subs": 8,
-          "imperios_views": 2608,
+          "imperios_views": 2610,
           "imperios_subs": 7,
           "explained_en_views": 1004,
           "explained_en_subs": 2
@@ -1149,13 +1149,13 @@
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 790.0,
-      "avg_politic_short_views": 174.2,
+      "avg_politic_short_views": 174.1,
       "avg_politic_long_views": 11.0,
       "videos_over_1k": 7,
       "pending_curiosidades": 16,
       "pending_politica": 10,
       "pending_imperios": 11,
-      "pending_english": 16,
+      "pending_english": 13,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1198,7 +1198,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2608 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2610 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1243,7 +1243,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2608 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2610 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1422,25 +1422,25 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "What happens to your brain after 72 hours without sleep",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
-      "topic": "The con man who sold the Eiffel Tower for scrap metal twice",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
-      "topic": "Why airplanes fly in curved arcs on maps instead of straight lines",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The hidden supermarket trick behind putting fresh fruit at the entrance",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "How a Japanese engineer invented the QR code by watching a board game",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why keyboards still use the scrambled QWERTY layout today",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "The 100-kilogram gold coin stolen from a museum in 4 minutes",
       "format": "9:16"
     }
   ],
