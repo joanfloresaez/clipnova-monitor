@@ -1,7 +1,7 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-16T21:26:11+00:00",
+  "generated_at": "2026-12-16T21:27:26+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
@@ -148,7 +148,7 @@
       "total_likes": 6,
       "total_comments": 0,
       "avg_views_per_video": 147.4,
-      "like_rate_pct": 0.91,
+      "like_rate_pct": 0.9,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.2,
@@ -237,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Planes Don't Fly Straight Lines",
       "published_at": "2026-12-16T14:36:36Z",
-      "views": 35,
+      "views": 40,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -1126,10 +1126,10 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-16T21:26:11+00:00",
+    "updated_at": "2026-12-16T21:27:26+00:00",
     "phase": {
       "id": "fase_1_traccion",
-      "label": "Fase 1 · Tracción Multi-Motor v7.6 ($0 USD/mes)",
+      "label": "Fase 1 · Tracción Multi-Motor v8.0 ($0 USD/mes)",
       "budget_now": "$0 USD/mes (100% gratis en nube 4 canales)",
       "next_milestone": "Primer hito: 100 suscriptores y 50.000 vistas/mes"
     },
@@ -1151,7 +1151,7 @@
         },
         {
           "date": "2026-12-16",
-          "ts": "2026-12-16T21:26:11+00:00",
+          "ts": "2026-12-16T21:27:26+00:00",
           "subscribers": 32,
           "views": 21099,
           "videos": 51,
@@ -1172,21 +1172,21 @@
       "avg_politic_long_views": 11.3,
       "videos_over_1k": 7,
       "pending_curiosidades": 16,
-      "pending_politica": 9,
+      "pending_politica": 14,
       "pending_imperios": 10,
       "pending_english": 12,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
     "applied_upgrades": [
+      "Clipnova Politic v8.0: 50% Geopolítica/Economía Mundial + 50% Avance IA intercalado diario, Dossiers 4-5 min, Portada con foto REAL (cajas negro/rojo/amarillo) y Bienvenida Opción 1",
       "Cierres CTA Híbridos v7.6 con avatar oficial + Me Gusta / Comparte / Suscríbete (9:16 y 16:9) y Shorts 52–56s",
       "Blindaje YPP-Safe v7.5.1: cero fondos vacíos en Toon-Ink/Macro, fotos 100% CC en Política y anti-duplicado",
-      "Motor Politic Cinema Brief v7.3 (Editorial Doc, News Flash y Geopolitics Map · 9:16 y 16:9 · -14 LUFS)",
+      "Motor Politic Cinema Brief (Editorial Doc, News Flash, Geopolitics Map y AI Tech Brief · 9:16 y 16:9 · -14 LUFS)",
       "Motor Macro Chiaroscuro Doc 3D PBR (Curiosidades, Imperios y NovaExplained EN · -14 LUFS)",
       "Motor Toon-Ink 3D Explainer Diurno (Física real, tipografía Bangers y foley orgánico)",
       "Rotación anti-repetición de biblioteca de 16 voces Higgsfield (cero voz repetida seguida)",
-      "Embudo automático Short 12:30 → último Dossier 16:9 + capítulos SEO 00:00 en YouTube",
-      "Fábrica autónoma 4 canales (7 videos/día) + renovación semanal IA de los 4 bancos según ganadores"
+      "Embudo automático Short 12:30 → último Dossier 16:9 + capítulos SEO 00:00 en YouTube"
     ],
     "resource_roadmap": [
       {
@@ -1307,7 +1307,7 @@
       "hour": "12:30",
       "channel": "Clipnova politic",
       "aspect_ratio": "9:16",
-      "label": "Flash Político Mediodía (9:16 Contingencia)"
+      "label": "Short Geopolítica / IA Mediodía (9:16 · Intercalado 50/50)"
     },
     {
       "slot": "curiosidades_2",
@@ -1321,7 +1321,7 @@
       "hour": "19:00",
       "channel": "Clipnova politic",
       "aspect_ratio": "16:9",
-      "label": "Dossier Político Estelar (16:9 Horizontal Alto RPM · 3 min ágiles)"
+      "label": "Dossier Global 16:9 (4-5 min · Intercalado Geopolítica / Avance IA)"
     },
     {
       "slot": "curiosidades_3",
@@ -1393,26 +1393,26 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "El negocio detrás de la crisis del agua",
-      "format": "9:16"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
-      "topic": "Guerra comercial: cómo afecta tu día a día",
+      "topic": "Estados Unidos vs China: la guerra total de aranceles y chips que sacude al comercio mundial",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "El plan secreto para controlar la inflación",
+      "topic": "Por qué el dólar enfrenta su mayor desafío frente a los BRICS y el oro en los bancos centrales",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Por qué los jóvenes ya no pueden comprar casa",
+      "topic": "Canal de Panamá y Megapuerto de Chancay: la batalla de China y EE.UU. por las rutas de América",
       "format": "16:9"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Europa en encrucijada energética: por qué las fábricas alemanas pierden competitividad global",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
