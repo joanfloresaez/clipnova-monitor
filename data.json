@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-16T00:25:27+00:00",
+  "generated_at": "2026-12-16T01:33:47+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 27,
-    "views": 19367,
-    "videos": 59,
+    "views": 19408,
+    "videos": 60,
     "best_tier1_pct": 11.38,
     "best_tier2_pct": 0.72,
     "daily_quota": 7
@@ -19,15 +19,15 @@
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 13,
       "views": 14167,
-      "videos_count": 17,
-      "shorts_count": 17,
+      "videos_count": 18,
+      "shorts_count": 18,
       "long_count": 0,
-      "uploads_90d": 17,
+      "uploads_90d": 18,
       "shorts_views_90d": 14167,
       "watch_hours_est_365d": 0.0,
       "total_likes": 214,
       "total_comments": 0,
-      "avg_views_per_video": 833.4,
+      "avg_views_per_video": 787.1,
       "like_rate_pct": 1.51,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,23 +98,23 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 4,
-      "views": 1942,
+      "views": 1979,
       "videos_count": 9,
       "shorts_count": 9,
       "long_count": 0,
       "uploads_90d": 9,
-      "shorts_views_90d": 1942,
+      "shorts_views_90d": 1979,
       "watch_hours_est_365d": 0.0,
       "total_likes": 38,
       "total_comments": 0,
-      "avg_views_per_video": 215.8,
-      "like_rate_pct": 1.96,
+      "avg_views_per_video": 219.9,
+      "like_rate_pct": 1.92,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.39,
           "subs_pct": 0.8,
           "subs_target": 500,
-          "shorts_pct": 0.06,
+          "shorts_pct": 0.07,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1116,
+      "views": 1120,
       "videos_count": 12,
       "shorts_count": 12,
       "long_count": 0,
       "uploads_90d": 12,
-      "shorts_views_90d": 1116,
+      "shorts_views_90d": 1120,
       "watch_hours_est_365d": 0.0,
       "total_likes": 11,
       "total_comments": 0,
-      "avg_views_per_video": 93.0,
-      "like_rate_pct": 0.99,
+      "avg_views_per_video": 93.3,
+      "like_rate_pct": 0.98,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.2,
@@ -175,11 +175,30 @@
   ],
   "videos": [
     {
+      "video_id": "ZdkSd1EPK48",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Por qué este veneno vale millones más que el oro?",
+      "published_at": "2026-12-16T01:33:21Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 34,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/ZdkSd1EPK48/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/ZdkSd1EPK48",
+      "audit_score": 100,
+      "vision_score": 90,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_atlas_doc"
+    },
+    {
       "video_id": "1EhGI6OXhwU",
       "channel_key": "imperios",
       "channel_title": "ClipNova Imperios",
       "title": "Theranos: US$9.000 Millones de Estafa en Silicon Valley",
-      "published_at": "2026-12-16T00:24:57Z",
+      "published_at": "2026-12-16T00:25:26Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -218,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Manhole Covers Are Round",
       "published_at": "2026-12-15T21:01:30Z",
-      "views": 112,
+      "views": 116,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 40,
@@ -237,12 +256,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Hazle un favor a tu peor enemigo y te amará",
       "published_at": "2026-12-15T18:07:04Z",
-      "views": 299,
+      "views": 336,
       "likes": 7,
       "comments": 0,
       "duration_seconds": 43,
       "format": "Short",
-      "like_rate_pct": 2.3,
+      "like_rate_pct": 2.1,
       "thumbnail": "https://i.ytimg.com/vi/2FlEoHlf2rk/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/2FlEoHlf2rk",
       "audit_score": 100,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "c7VdC2VgMm4",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "La trampa oculta del CAE en Chile",
-      "published_at": "2026-12-09T16:59:30Z",
-      "views": 1143,
-      "likes": 18,
-      "comments": 0,
-      "duration_seconds": 46,
-      "format": "Short",
-      "like_rate_pct": 1.6,
-      "thumbnail": "https://i.ytimg.com/vi/c7VdC2VgMm4/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/c7VdC2VgMm4",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-16T00:25:27+00:00",
+    "updated_at": "2026-12-16T01:33:47+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v7.4 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1999.0,
+      "views_per_day": 2005.8,
       "subs_per_week": 22.2,
       "history_tail": [
         {
@@ -1151,27 +1151,27 @@
         },
         {
           "date": "2026-12-16",
-          "ts": "2026-12-16T00:25:27+00:00",
+          "ts": "2026-12-16T01:33:47+00:00",
           "subscribers": 27,
-          "views": 19367,
-          "videos": 59,
+          "views": 19408,
+          "videos": 60,
           "shorts_views": 14167,
           "shorts_subs": 13,
           "politic_views": 2142,
           "politic_subs": 8,
-          "imperios_views": 1942,
+          "imperios_views": 1979,
           "imperios_subs": 4,
-          "explained_en_views": 1116,
+          "explained_en_views": 1120,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 833.4,
+      "avg_curiosidades_short_views": 787.1,
       "avg_politic_short_views": 159.4,
       "avg_politic_long_views": 8.8,
       "videos_over_1k": 7,
-      "pending_curiosidades": 18,
+      "pending_curiosidades": 17,
       "pending_politica": 10,
       "pending_imperios": 11,
       "pending_english": 16,
@@ -1216,14 +1216,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1116 v) e Imperios (1942 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1120 v) e Imperios (1979 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 833 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 787 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1261,14 +1261,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1116 v) e Imperios (1942 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1120 v) e Imperios (1979 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 833 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 787 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1362,12 +1362,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La extraña sustancia que vale más que el oro",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Lo que ocultaban los mapas antiguos de Chile",
       "format": "9:16"
     },
@@ -1387,6 +1381,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Por qué este animal es inmortal",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El día que el mundo se quedó sin colores",
       "format": "9:16"
     },
     {
