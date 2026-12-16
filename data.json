@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-16T19:06:32+00:00",
+  "generated_at": "2026-12-16T20:22:26+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 20884,
-    "videos": 50,
+    "views": 20887,
+    "videos": 51,
     "best_tier1_pct": 11.57,
     "best_tier2_pct": 0.82,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15104,
+      "views": 15091,
       "videos_count": 19,
       "shorts_count": 19,
       "long_count": 0,
       "uploads_90d": 19,
-      "shorts_views_90d": 15104,
+      "shorts_views_90d": 15091,
       "watch_hours_est_365d": 0.0,
       "total_likes": 238,
       "total_comments": 0,
-      "avg_views_per_video": 794.9,
+      "avg_views_per_video": 794.3,
       "like_rate_pct": 1.58,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2615,
+      "views": 2631,
       "videos_count": 8,
       "shorts_count": 8,
       "long_count": 0,
       "uploads_90d": 8,
-      "shorts_views_90d": 2615,
+      "shorts_views_90d": 2631,
       "watch_hours_est_365d": 0.0,
       "total_likes": 60,
       "total_comments": 0,
-      "avg_views_per_video": 326.9,
-      "like_rate_pct": 2.29,
+      "avg_views_per_video": 328.9,
+      "like_rate_pct": 2.28,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.67,
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
       "views": 1004,
-      "videos_count": 7,
-      "shorts_count": 7,
+      "videos_count": 8,
+      "shorts_count": 8,
       "long_count": 0,
-      "uploads_90d": 7,
+      "uploads_90d": 8,
       "shorts_views_90d": 1004,
       "watch_hours_est_365d": 0.0,
       "total_likes": 6,
       "total_comments": 0,
-      "avg_views_per_video": 143.4,
+      "avg_views_per_video": 125.5,
       "like_rate_pct": 0.94,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "GZNuRqmT-7Q",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Supermarkets Put Fruit First",
+      "published_at": "2026-12-16T20:21:56Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 56,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/GZNuRqmT-7Q/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/GZNuRqmT-7Q",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "toon_ink",
+      "voice": "hf_en_andrew"
+    },
+    {
       "video_id": "Ie6gqnSm-gE",
       "channel_key": "imperios",
       "channel_title": "ClipNova Imperios",
       "title": "Refuerzo Intermitente: Por qué te obsesionas con quien",
       "published_at": "2026-12-16T17:21:49Z",
-      "views": 0,
+      "views": 14,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 61,
@@ -237,12 +256,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué ocultaban los mapas antiguos de Chile?",
       "published_at": "2026-12-16T12:30:44Z",
-      "views": 479,
+      "views": 475,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 30,
       "format": "Short",
-      "like_rate_pct": 1.0,
+      "like_rate_pct": 1.1,
       "thumbnail": "https://i.ytimg.com/vi/A0P6PLi5-u0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/A0P6PLi5-u0",
       "audit_score": 100,
@@ -256,12 +275,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué este veneno vale millones más que el oro?",
       "published_at": "2026-12-16T01:33:53Z",
-      "views": 372,
+      "views": 364,
       "likes": 18,
       "comments": 0,
       "duration_seconds": 34,
       "format": "Short",
-      "like_rate_pct": 4.8,
+      "like_rate_pct": 4.9,
       "thumbnail": "https://i.ytimg.com/vi/ZdkSd1EPK48/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ZdkSd1EPK48",
       "audit_score": 100,
@@ -306,25 +325,6 @@
       "vision_score": null,
       "visual_engine": "politic_cinema",
       "voice": "hf_elena_periodismo"
-    },
-    {
-      "video_id": "uMdkEiVLHq0",
-      "channel_key": "explained_en",
-      "channel_title": "ClipNova Explained",
-      "title": "Why Manhole Covers Are Round",
-      "published_at": "2026-12-15T21:01:10+00:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 40,
-      "format": "Short",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/uMdkEiVLHq0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/uMdkEiVLHq0",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_en_andrew"
     },
     {
       "video_id": "2FlEoHlf2rk",
@@ -427,12 +427,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "3 frases silenciosas para presionarte psicológicamente",
       "published_at": "2026-12-14T18:06:52Z",
-      "views": 120,
+      "views": 122,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 46,
       "format": "Short",
-      "like_rate_pct": 5.0,
+      "like_rate_pct": 4.9,
       "thumbnail": "https://i.ytimg.com/vi/unfqSmEPdt4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/unfqSmEPdt4",
       "audit_score": 100,
@@ -484,7 +484,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡El error histórico que empobreció a Chile!",
       "published_at": "2026-12-14T13:30:10Z",
-      "views": 606,
+      "views": 605,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 28,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-16T19:06:32+00:00",
+    "updated_at": "2026-12-16T20:22:26+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v7.6 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2251.8,
+      "views_per_day": 2252.3,
       "subs_per_week": 28.0,
       "history_tail": [
         {
@@ -1151,15 +1151,15 @@
         },
         {
           "date": "2026-12-16",
-          "ts": "2026-12-16T19:06:32+00:00",
+          "ts": "2026-12-16T20:22:26+00:00",
           "subscribers": 32,
-          "views": 20884,
-          "videos": 50,
-          "shorts_views": 15104,
+          "views": 20887,
+          "videos": 51,
+          "shorts_views": 15091,
           "shorts_subs": 15,
           "politic_views": 2161,
           "politic_subs": 8,
-          "imperios_views": 2615,
+          "imperios_views": 2631,
           "imperios_subs": 7,
           "explained_en_views": 1004,
           "explained_en_subs": 2
@@ -1167,14 +1167,14 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 794.9,
+      "avg_curiosidades_short_views": 794.3,
       "avg_politic_short_views": 160.8,
       "avg_politic_long_views": 11.3,
       "videos_over_1k": 7,
       "pending_curiosidades": 16,
       "pending_politica": 9,
       "pending_imperios": 10,
-      "pending_english": 13,
+      "pending_english": 12,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1217,14 +1217,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2615 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2631 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 795 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 794 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1262,14 +1262,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2615 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2631 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 795 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 794 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1441,12 +1441,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The hidden supermarket trick behind putting fresh fruit at the entrance",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "How a Japanese engineer invented the QR code by watching a board game",
       "format": "9:16"
     },
@@ -1460,6 +1454,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The 100-kilogram gold coin stolen from a museum in 4 minutes",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why astronauts actually grow up to 2 inches taller in space",
       "format": "9:16"
     }
   ],
