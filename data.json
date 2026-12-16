@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-16T14:22:13+00:00",
+  "generated_at": "2026-12-16T14:30:55+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 20741,
+    "views": 20764,
     "videos": 47,
     "best_tier1_pct": 11.57,
     "best_tier2_pct": 0.82,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 14987,
+      "views": 15010,
       "videos_count": 19,
       "shorts_count": 19,
       "long_count": 0,
       "uploads_90d": 19,
-      "shorts_views_90d": 14987,
+      "shorts_views_90d": 15010,
       "watch_hours_est_365d": 0.0,
       "total_likes": 239,
       "total_comments": 0,
-      "avg_views_per_video": 788.8,
+      "avg_views_per_video": 790.0,
       "like_rate_pct": 1.59,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué ocultaban los mapas antiguos de Chile?",
       "published_at": "2026-12-16T12:30:44Z",
-      "views": 411,
+      "views": 434,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 30,
       "format": "Short",
-      "like_rate_pct": 1.5,
+      "like_rate_pct": 1.4,
       "thumbnail": "https://i.ytimg.com/vi/A0P6PLi5-u0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/A0P6PLi5-u0",
       "audit_score": 100,
@@ -275,7 +275,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Hazle un favor a tu peor enemigo y te amará",
       "published_at": "2026-12-15T18:07:04Z",
-      "views": 944,
+      "views": 946,
       "likes": 28,
       "comments": 0,
       "duration_seconds": 43,
@@ -389,12 +389,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "3 frases silenciosas para presionarte psicológicamente",
       "published_at": "2026-12-14T18:06:52Z",
-      "views": 120,
+      "views": 118,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 46,
       "format": "Short",
-      "like_rate_pct": 5.0,
+      "like_rate_pct": 5.1,
       "thumbnail": "https://i.ytimg.com/vi/unfqSmEPdt4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/unfqSmEPdt4",
       "audit_score": 100,
@@ -1107,7 +1107,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-16T14:22:13+00:00",
+    "updated_at": "2026-12-16T14:30:55+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v7.6 ($0 USD/mes)",
@@ -1116,7 +1116,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2228.0,
+      "views_per_day": 2231.8,
       "subs_per_week": 28.0,
       "history_tail": [
         {
@@ -1132,11 +1132,11 @@
         },
         {
           "date": "2026-12-16",
-          "ts": "2026-12-16T14:22:13+00:00",
+          "ts": "2026-12-16T14:30:55+00:00",
           "subscribers": 32,
-          "views": 20741,
+          "views": 20764,
           "videos": 47,
-          "shorts_views": 14987,
+          "shorts_views": 15010,
           "shorts_subs": 15,
           "politic_views": 2142,
           "politic_subs": 8,
@@ -1148,7 +1148,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 788.8,
+      "avg_curiosidades_short_views": 790.0,
       "avg_politic_short_views": 174.2,
       "avg_politic_long_views": 11.0,
       "videos_over_1k": 7,
@@ -1205,7 +1205,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 789 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 790 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1250,7 +1250,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 789 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 790 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
