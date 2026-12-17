@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-17T17:02:21+00:00",
+  "generated_at": "2026-12-17T17:25:43+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21186,
-    "videos": 56,
+    "views": 21181,
+    "videos": 57,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15507,
+      "views": 15505,
       "videos_count": 21,
       "shorts_count": 21,
       "long_count": 0,
       "uploads_90d": 21,
-      "shorts_views_90d": 15507,
+      "shorts_views_90d": 15505,
       "watch_hours_est_365d": 0.0,
       "total_likes": 244,
       "total_comments": 0,
-      "avg_views_per_video": 738.4,
+      "avg_views_per_video": 738.3,
       "like_rate_pct": 1.57,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 8,
-      "views": 2237,
+      "views": 2232,
       "videos_count": 18,
       "shorts_count": 14,
       "long_count": 4,
       "uploads_90d": 18,
-      "shorts_views_90d": 2198,
+      "shorts_views_90d": 2193,
       "watch_hours_est_365d": 1.2,
       "total_likes": 40,
       "total_comments": 5,
-      "avg_views_per_video": 124.3,
+      "avg_views_per_video": 124.0,
       "like_rate_pct": 1.79,
       "monetization": {
         "tier1_fan_funding": {
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
       "views": 2725,
-      "videos_count": 8,
-      "shorts_count": 8,
+      "videos_count": 9,
+      "shorts_count": 9,
       "long_count": 0,
-      "uploads_90d": 8,
+      "uploads_90d": 9,
       "shorts_views_90d": 2725,
       "watch_hours_est_365d": 0.0,
       "total_likes": 63,
       "total_comments": 0,
-      "avg_views_per_video": 340.6,
+      "avg_views_per_video": 302.8,
       "like_rate_pct": 2.31,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 717,
+      "views": 719,
       "videos_count": 9,
       "shorts_count": 9,
       "long_count": 0,
       "uploads_90d": 9,
-      "shorts_views_90d": 717,
+      "shorts_views_90d": 719,
       "watch_hours_est_365d": 0.0,
       "total_likes": 8,
       "total_comments": 0,
-      "avg_views_per_video": 79.7,
-      "like_rate_pct": 1.12,
+      "avg_views_per_video": 79.9,
+      "like_rate_pct": 1.11,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.19,
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "PnjI4R2RHhg",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "¿Cómo te manipulan sin que lo notes?",
+      "published_at": "2026-12-17T17:25:14Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 57,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/PnjI4R2RHhg/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/PnjI4R2RHhg",
+      "audit_score": 100,
+      "vision_score": 88,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_alonso_noir"
+    },
+    {
       "video_id": "Ji3BrZzucoM",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "¿Cómo DeepSeek está rompiendo el monopolio de Silicon?",
       "published_at": "2026-12-17T16:05:14Z",
-      "views": 3,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 58,
@@ -199,7 +218,7 @@
       "channel_title": "NovaExplained",
       "title": "How a Board Game Invented the QR Code",
       "published_at": "2026-12-17T14:32:26Z",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 58,
@@ -313,7 +332,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Tu bolsillo en riesgo? El impacto real de la Ley",
       "published_at": "2026-12-16T16:06:49Z",
-      "views": 93,
+      "views": 91,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 71,
@@ -332,7 +351,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Planes Don't Fly Straight Lines",
       "published_at": "2026-12-16T14:36:36Z",
-      "views": 46,
+      "views": 47,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -370,7 +389,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué este veneno vale millones más que el oro?",
       "published_at": "2026-12-16T01:33:53Z",
-      "views": 495,
+      "views": 496,
       "likes": 19,
       "comments": 0,
       "duration_seconds": 34,
@@ -1092,7 +1111,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "La trampa oculta del CAE en Chile",
       "published_at": "2026-12-09T16:59:30Z",
-      "views": 1147,
+      "views": 1144,
       "likes": 18,
       "comments": 0,
       "duration_seconds": 46,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "QefvF2SEWB0",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "Caso Maximiliano Rosas: Capturan en Argentina a los hermanos Ñanco prófugos",
-      "published_at": "2026-12-09T16:02:18Z",
-      "views": 418,
-      "likes": 7,
-      "comments": 1,
-      "duration_seconds": 85,
-      "format": "Short",
-      "like_rate_pct": 1.7,
-      "thumbnail": "https://i.ytimg.com/vi/QefvF2SEWB0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/QefvF2SEWB0",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-17T17:02:21+00:00",
+    "updated_at": "2026-12-17T17:25:43+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.0 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1973.3,
+      "views_per_day": 1972.6,
       "subs_per_week": 24.0,
       "history_tail": [
         {
@@ -1151,29 +1151,29 @@
         },
         {
           "date": "2026-12-17",
-          "ts": "2026-12-17T17:02:21+00:00",
+          "ts": "2026-12-17T17:25:43+00:00",
           "subscribers": 32,
-          "views": 21186,
-          "videos": 56,
-          "shorts_views": 15507,
+          "views": 21181,
+          "videos": 57,
+          "shorts_views": 15505,
           "shorts_subs": 15,
-          "politic_views": 2237,
+          "politic_views": 2232,
           "politic_subs": 8,
           "imperios_views": 2725,
           "imperios_subs": 7,
-          "explained_en_views": 717,
+          "explained_en_views": 719,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 738.4,
-      "avg_politic_short_views": 157.0,
+      "avg_curiosidades_short_views": 738.3,
+      "avg_politic_short_views": 156.6,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 7,
       "pending_curiosidades": 14,
       "pending_politica": 12,
-      "pending_imperios": 10,
+      "pending_imperios": 9,
       "pending_english": 11,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
@@ -1217,7 +1217,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (717 v) e Imperios (2725 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (719 v) e Imperios (2725 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1262,7 +1262,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (717 v) e Imperios (2725 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (719 v) e Imperios (2725 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1429,14 +1429,14 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "La táctica del pie en la puerta que usan vendedores y estafadores contigo cada día",
-      "format": "9:16"
+      "topic": "Enron: el fraude contable más grande de la historia que hundió a Wall Street",
+      "format": "16:9"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Enron: el fraude contable más grande de la historia que hundió a Wall Street",
-      "format": "16:9"
+      "topic": "3 señales rápidas de la tríada oscura en un jefe o socio tóxico",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
