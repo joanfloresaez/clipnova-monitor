@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-17T20:47:54+00:00",
+  "generated_at": "2026-12-17T20:59:08+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21263,
+    "views": 21262,
     "videos": 54,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15534,
+      "views": 15535,
       "videos_count": 21,
       "shorts_count": 21,
       "long_count": 0,
       "uploads_90d": 21,
-      "shorts_views_90d": 15534,
+      "shorts_views_90d": 15535,
       "watch_hours_est_365d": 0.0,
       "total_likes": 245,
       "total_comments": 0,
-      "avg_views_per_video": 739.7,
+      "avg_views_per_video": 739.8,
       "like_rate_pct": 1.58,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 753,
+      "views": 751,
       "videos_count": 9,
       "shorts_count": 9,
       "long_count": 0,
       "uploads_90d": 9,
-      "shorts_views_90d": 753,
+      "shorts_views_90d": 751,
       "watch_hours_est_365d": 0.0,
       "total_likes": 8,
       "total_comments": 0,
-      "avg_views_per_video": 83.7,
-      "like_rate_pct": 1.06,
+      "avg_views_per_video": 83.4,
+      "like_rate_pct": 1.07,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.19,
@@ -180,7 +180,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Is Your Keyboard Scrambled?",
       "published_at": "2026-12-17T20:23:05Z",
-      "views": 28,
+      "views": 31,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 47,
@@ -237,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "How a Board Game Invented the QR Code",
       "published_at": "2026-12-17T14:32:26Z",
-      "views": 37,
+      "views": 32,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 58,
@@ -256,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿La isla que desaparece?",
       "published_at": "2026-12-17T12:23:52Z",
-      "views": 145,
+      "views": 146,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 42,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-17T20:47:54+00:00",
+    "updated_at": "2026-12-17T20:59:08+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1984.3,
+      "views_per_day": 1984.1,
       "subs_per_week": 24.0,
       "history_tail": [
         {
@@ -1151,23 +1151,23 @@
         },
         {
           "date": "2026-12-17",
-          "ts": "2026-12-17T20:47:54+00:00",
+          "ts": "2026-12-17T20:59:08+00:00",
           "subscribers": 32,
-          "views": 21263,
+          "views": 21262,
           "videos": 54,
-          "shorts_views": 15534,
+          "shorts_views": 15535,
           "shorts_subs": 15,
           "politic_views": 2258,
           "politic_subs": 8,
           "imperios_views": 2718,
           "imperios_subs": 7,
-          "explained_en_views": 753,
+          "explained_en_views": 751,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 739.7,
+      "avg_curiosidades_short_views": 739.8,
       "avg_politic_short_views": 158.5,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 7,
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (753 v) e Imperios (2718 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (751 v) e Imperios (2718 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (753 v) e Imperios (2718 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (751 v) e Imperios (2718 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
