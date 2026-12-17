@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-17T05:06:22+00:00",
+  "generated_at": "2026-12-17T07:27:26+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21400,
+    "views": 20942,
     "videos": 53,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.82,
@@ -65,10 +65,10 @@
       "uploads_90d": 17,
       "shorts_views_90d": 2177,
       "watch_hours_est_365d": 1.2,
-      "total_likes": 39,
+      "total_likes": 40,
       "total_comments": 5,
       "avg_views_per_video": 130.3,
-      "like_rate_pct": 1.76,
+      "like_rate_pct": 1.81,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.75,
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2651,
+      "views": 2666,
       "videos_count": 8,
       "shorts_count": 8,
       "long_count": 0,
       "uploads_90d": 8,
-      "shorts_views_90d": 2651,
+      "shorts_views_90d": 2666,
       "watch_hours_est_365d": 0.0,
       "total_likes": 62,
       "total_comments": 0,
-      "avg_views_per_video": 331.4,
-      "like_rate_pct": 2.34,
+      "avg_views_per_video": 333.2,
+      "like_rate_pct": 2.33,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.67,
@@ -138,23 +138,23 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1179,
+      "views": 706,
       "videos_count": 8,
       "shorts_count": 8,
       "long_count": 0,
       "uploads_90d": 8,
-      "shorts_views_90d": 1179,
+      "shorts_views_90d": 706,
       "watch_hours_est_365d": 0.0,
       "total_likes": 8,
       "total_comments": 0,
-      "avg_views_per_video": 147.4,
+      "avg_views_per_video": 88.2,
       "like_rate_pct": 1.13,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 10.2,
+          "overall_pct": 10.19,
           "subs_pct": 0.4,
           "subs_target": 500,
-          "shorts_pct": 0.04,
+          "shorts_pct": 0.02,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
@@ -237,12 +237,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Refuerzo Intermitente: Por qué te obsesionas con quien",
       "published_at": "2026-12-16T17:21:49Z",
-      "views": 30,
+      "views": 41,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 61,
       "format": "Short",
-      "like_rate_pct": 3.3,
+      "like_rate_pct": 2.4,
       "thumbnail": "https://i.ytimg.com/vi/Ie6gqnSm-gE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Ie6gqnSm-gE",
       "audit_score": 100,
@@ -370,7 +370,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Hazle un favor a tu peor enemigo y te amará",
       "published_at": "2026-12-15T18:07:04Z",
-      "views": 953,
+      "views": 957,
       "likes": 29,
       "comments": 0,
       "duration_seconds": 43,
@@ -732,11 +732,11 @@
       "title": "¿Megapuerto de Chancay deja atrás a los puertos de Chile?",
       "published_at": "2026-12-12T16:31:23Z",
       "views": 224,
-      "likes": 4,
+      "likes": 5,
       "comments": 0,
       "duration_seconds": 86,
       "format": "Short",
-      "like_rate_pct": 1.8,
+      "like_rate_pct": 2.2,
       "thumbnail": "https://i.ytimg.com/vi/LS3hlo1Q22A/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/LS3hlo1Q22A",
       "audit_score": null,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-17T05:06:22+00:00",
+    "updated_at": "2026-12-17T07:27:26+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.0 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 2003.9,
+      "views_per_day": 1938.4,
       "subs_per_week": 24.0,
       "history_tail": [
         {
@@ -1151,17 +1151,17 @@
         },
         {
           "date": "2026-12-17",
-          "ts": "2026-12-17T05:06:22+00:00",
+          "ts": "2026-12-17T07:27:26+00:00",
           "subscribers": 32,
-          "views": 21400,
+          "views": 20942,
           "videos": 53,
           "shorts_views": 15355,
           "shorts_subs": 15,
           "politic_views": 2215,
           "politic_subs": 8,
-          "imperios_views": 2651,
+          "imperios_views": 2666,
           "imperios_subs": 7,
-          "explained_en_views": 1179,
+          "explained_en_views": 706,
           "explained_en_subs": 2
         }
       ]
@@ -1217,7 +1217,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1179 v) e Imperios (2651 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (706 v) e Imperios (2666 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1262,7 +1262,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1179 v) e Imperios (2651 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (706 v) e Imperios (2666 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
