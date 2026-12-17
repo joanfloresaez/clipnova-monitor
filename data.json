@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-17T11:00:52+00:00",
+  "generated_at": "2026-12-17T12:23:56+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21031,
-    "videos": 53,
+    "views": 21044,
+    "videos": 54,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.82,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15388,
-      "videos_count": 20,
-      "shorts_count": 20,
+      "views": 15386,
+      "videos_count": 21,
+      "shorts_count": 21,
       "long_count": 0,
-      "uploads_90d": 20,
-      "shorts_views_90d": 15388,
+      "uploads_90d": 21,
+      "shorts_views_90d": 15386,
       "watch_hours_est_365d": 0.0,
       "total_likes": 241,
       "total_comments": 0,
-      "avg_views_per_video": 769.4,
+      "avg_views_per_video": 732.7,
       "like_rate_pct": 1.57,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 8,
-      "views": 2228,
+      "views": 2230,
       "videos_count": 17,
       "shorts_count": 13,
       "long_count": 4,
       "uploads_90d": 17,
-      "shorts_views_90d": 2189,
+      "shorts_views_90d": 2191,
       "watch_hours_est_365d": 1.2,
       "total_likes": 40,
       "total_comments": 5,
-      "avg_views_per_video": 131.1,
-      "like_rate_pct": 1.8,
+      "avg_views_per_video": 131.2,
+      "like_rate_pct": 1.79,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.75,
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2706,
+      "views": 2717,
       "videos_count": 8,
       "shorts_count": 8,
       "long_count": 0,
       "uploads_90d": 8,
-      "shorts_views_90d": 2706,
+      "shorts_views_90d": 2717,
       "watch_hours_est_365d": 0.0,
       "total_likes": 62,
       "total_comments": 0,
-      "avg_views_per_video": 338.2,
-      "like_rate_pct": 2.29,
+      "avg_views_per_video": 339.6,
+      "like_rate_pct": 2.28,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.67,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 709,
+      "views": 711,
       "videos_count": 8,
       "shorts_count": 8,
       "long_count": 0,
       "uploads_90d": 8,
-      "shorts_views_90d": 709,
+      "shorts_views_90d": 711,
       "watch_hours_est_365d": 0.0,
       "total_likes": 8,
       "total_comments": 0,
-      "avg_views_per_video": 88.6,
+      "avg_views_per_video": 88.9,
       "like_rate_pct": 1.13,
       "monetization": {
         "tier1_fan_funding": {
@@ -174,6 +174,25 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "c8QTXoZKZl4",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿La isla que desaparece?",
+      "published_at": "2026-12-17T12:23:52Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 42,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/c8QTXoZKZl4/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/c8QTXoZKZl4",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_nova_explainer"
+    },
     {
       "video_id": "VHZOQFhYuM4",
       "channel_key": "shorts",
@@ -218,12 +237,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Supermarkets Put Fruit First",
       "published_at": "2026-12-16T20:22:34Z",
-      "views": 61,
+      "views": 63,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 56,
       "format": "Short",
-      "like_rate_pct": 3.3,
+      "like_rate_pct": 3.2,
       "thumbnail": "https://i.ytimg.com/vi/GZNuRqmT-7Q/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GZNuRqmT-7Q",
       "audit_score": 100,
@@ -237,12 +256,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Refuerzo Intermitente: Por qué te obsesionas con quien",
       "published_at": "2026-12-16T17:21:49Z",
-      "views": 41,
+      "views": 53,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 61,
       "format": "Short",
-      "like_rate_pct": 2.4,
+      "like_rate_pct": 1.9,
       "thumbnail": "https://i.ytimg.com/vi/Ie6gqnSm-gE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Ie6gqnSm-gE",
       "audit_score": 100,
@@ -256,7 +275,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Tu bolsillo en riesgo? El impacto real de la Ley",
       "published_at": "2026-12-16T16:06:49Z",
-      "views": 89,
+      "views": 90,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 71,
@@ -313,7 +332,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué este veneno vale millones más que el oro?",
       "published_at": "2026-12-16T01:33:53Z",
-      "views": 496,
+      "views": 494,
       "likes": 19,
       "comments": 0,
       "duration_seconds": 34,
@@ -370,7 +389,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Hazle un favor a tu peor enemigo y te amará",
       "published_at": "2026-12-15T18:07:04Z",
-      "views": 997,
+      "views": 996,
       "likes": 29,
       "comments": 0,
       "duration_seconds": 43,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "UMXagutX8as",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "El accidente de chicle que creó el caucho sintético",
-      "published_at": "2026-12-08T23:50:02Z",
-      "views": 1106,
-      "likes": 17,
-      "comments": 0,
-      "duration_seconds": 45,
-      "format": "Short",
-      "like_rate_pct": 1.5,
-      "thumbnail": "https://i.ytimg.com/vi/UMXagutX8as/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/UMXagutX8as",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-17T11:00:52+00:00",
+    "updated_at": "2026-12-17T12:23:56+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.0 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1951.1,
+      "views_per_day": 1953.0,
       "subs_per_week": 24.0,
       "history_tail": [
         {
@@ -1151,27 +1151,27 @@
         },
         {
           "date": "2026-12-17",
-          "ts": "2026-12-17T11:00:52+00:00",
+          "ts": "2026-12-17T12:23:56+00:00",
           "subscribers": 32,
-          "views": 21031,
-          "videos": 53,
-          "shorts_views": 15388,
+          "views": 21044,
+          "videos": 54,
+          "shorts_views": 15386,
           "shorts_subs": 15,
-          "politic_views": 2228,
+          "politic_views": 2230,
           "politic_subs": 8,
-          "imperios_views": 2706,
+          "imperios_views": 2717,
           "imperios_subs": 7,
-          "explained_en_views": 709,
+          "explained_en_views": 711,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 769.4,
-      "avg_politic_short_views": 168.4,
+      "avg_curiosidades_short_views": 732.7,
+      "avg_politic_short_views": 168.5,
       "avg_politic_long_views": 9.8,
       "videos_over_1k": 7,
-      "pending_curiosidades": 15,
+      "pending_curiosidades": 14,
       "pending_politica": 13,
       "pending_imperios": 10,
       "pending_english": 12,
@@ -1217,14 +1217,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (709 v) e Imperios (2706 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (711 v) e Imperios (2717 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 769 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 733 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1262,14 +1262,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (709 v) e Imperios (2706 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (711 v) e Imperios (2717 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 769 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 733 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1363,12 +1363,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La isla fantasma que aparece y desaparece",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué este animal es inmortal",
       "format": "9:16"
     },
@@ -1388,6 +1382,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "El truco mental para duplicar tu memoria hoy",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El tesoro enterrado bajo las calles de Santiago",
       "format": "9:16"
     },
     {
