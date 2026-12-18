@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T14:32:06+00:00",
+  "generated_at": "2026-12-18T15:02:13+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21623,
+    "views": 21639,
     "videos": 59,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15650,
+      "views": 15666,
       "videos_count": 23,
       "shorts_count": 23,
       "long_count": 0,
       "uploads_90d": 23,
-      "shorts_views_90d": 15650,
+      "shorts_views_90d": 15666,
       "watch_hours_est_365d": 0.0,
       "total_likes": 246,
       "total_comments": 0,
-      "avg_views_per_video": 680.4,
+      "avg_views_per_video": 681.1,
       "like_rate_pct": 1.57,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,8 +179,8 @@
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
       "title": "The 100KG Gold Coin Heist in 4 Minutes",
-      "published_at": "2026-12-18T14:31:35Z",
-      "views": 0,
+      "published_at": "2026-12-18T14:32:08Z",
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
@@ -199,7 +199,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el cielo se apagó en 1950?",
       "published_at": "2026-12-18T12:26:12Z",
-      "views": 0,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 54,
@@ -275,7 +275,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Is Your Keyboard Scrambled?",
       "published_at": "2026-12-17T20:23:05Z",
-      "views": 151,
+      "views": 148,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 47,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T14:32:06+00:00",
+    "updated_at": "2026-12-18T15:02:13+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1781.2,
+      "views_per_day": 1783.2,
       "subs_per_week": 21.0,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T14:32:06+00:00",
+          "ts": "2026-12-18T15:02:13+00:00",
           "subscribers": 32,
-          "views": 21623,
+          "views": 21639,
           "videos": 59,
-          "shorts_views": 15650,
+          "shorts_views": 15666,
           "shorts_subs": 15,
           "politic_views": 2287,
           "politic_subs": 8,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 680.4,
+      "avg_curiosidades_short_views": 681.1,
       "avg_politic_short_views": 160.4,
       "avg_politic_long_views": 8.2,
       "videos_over_1k": 8,
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 680 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 681 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 680 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 681 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
