@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T22:29:27+00:00",
+  "generated_at": "2026-12-18T22:55:15+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 21456,
+    "views": 21464,
     "videos": 63,
     "best_tier1_pct": 11.59,
     "best_tier2_pct": 0.83,
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2308,
+      "views": 2315,
       "videos_count": 21,
       "shorts_count": 15,
       "long_count": 6,
       "uploads_90d": 21,
-      "shorts_views_90d": 2267,
+      "shorts_views_90d": 2274,
       "watch_hours_est_365d": 1.3,
       "total_likes": 42,
       "total_comments": 5,
-      "avg_views_per_video": 109.9,
-      "like_rate_pct": 1.82,
+      "avg_views_per_video": 110.2,
+      "like_rate_pct": 1.81,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.85,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 980,
+      "views": 981,
       "videos_count": 11,
       "shorts_count": 11,
       "long_count": 0,
       "uploads_90d": 11,
-      "shorts_views_90d": 980,
+      "shorts_views_90d": 981,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 89.1,
+      "avg_views_per_video": 89.2,
       "like_rate_pct": 0.92,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,7 +179,7 @@
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "¿Cómo controla Nvidia y Jensen Huang el dinero?",
-      "published_at": "2026-12-18T22:28:55Z",
+      "published_at": "2026-12-18T22:29:31Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -237,12 +237,12 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué los bancos centrales dividen al oro?",
       "published_at": "2026-12-18T16:00:24Z",
-      "views": 16,
+      "views": 19,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 73,
       "format": "Short",
-      "like_rate_pct": 6.2,
+      "like_rate_pct": 5.3,
       "thumbnail": "https://i.ytimg.com/vi/f9-RZqHrCq0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/f9-RZqHrCq0",
       "audit_score": 97,
@@ -256,7 +256,7 @@
       "channel_title": "NovaExplained",
       "title": "The 100KG Gold Coin Heist in 4 Minutes",
       "published_at": "2026-12-18T14:32:08Z",
-      "views": 28,
+      "views": 29,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
@@ -940,12 +940,12 @@
       "channel_title": "Clipnova politic",
       "title": "¿Megapuerto de Chancay deja atrás a los puertos de Chile?",
       "published_at": "2026-12-12T16:31:23Z",
-      "views": 231,
+      "views": 234,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 86,
       "format": "Short",
-      "like_rate_pct": 2.2,
+      "like_rate_pct": 2.1,
       "thumbnail": "https://i.ytimg.com/vi/LS3hlo1Q22A/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/LS3hlo1Q22A",
       "audit_score": null,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T22:29:27+00:00",
+    "updated_at": "2026-12-18T22:55:15+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1760.4,
+      "views_per_day": 1761.4,
       "subs_per_week": 21.9,
       "history_tail": [
         {
@@ -1151,24 +1151,24 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T22:29:27+00:00",
+          "ts": "2026-12-18T22:55:15+00:00",
           "subscribers": 33,
-          "views": 21456,
+          "views": 21464,
           "videos": 63,
           "shorts_views": 15757,
           "shorts_subs": 15,
-          "politic_views": 2308,
+          "politic_views": 2315,
           "politic_subs": 9,
           "imperios_views": 2411,
           "imperios_subs": 7,
-          "explained_en_views": 980,
+          "explained_en_views": 981,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 685.1,
-      "avg_politic_short_views": 151.1,
+      "avg_politic_short_views": 151.6,
       "avg_politic_long_views": 6.8,
       "videos_over_1k": 8,
       "pending_curiosidades": 12,
@@ -1211,14 +1211,14 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (151 vs 7 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (152 vs 7 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (980 v) e Imperios (2411 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (981 v) e Imperios (2411 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1256,14 +1256,14 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (151 vs 7 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (152 vs 7 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (980 v) e Imperios (2411 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (981 v) e Imperios (2411 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
