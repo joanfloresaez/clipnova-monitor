@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T13:19:22+00:00",
+  "generated_at": "2026-12-18T14:32:06+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21622,
-    "videos": 58,
+    "views": 21623,
+    "videos": 59,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15653,
+      "views": 15650,
       "videos_count": 23,
       "shorts_count": 23,
       "long_count": 0,
       "uploads_90d": 23,
-      "shorts_views_90d": 15653,
+      "shorts_views_90d": 15650,
       "watch_hours_est_365d": 0.0,
       "total_likes": 246,
       "total_comments": 0,
-      "avg_views_per_video": 680.6,
+      "avg_views_per_video": 680.4,
       "like_rate_pct": 1.57,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 897,
-      "videos_count": 9,
-      "shorts_count": 9,
+      "views": 901,
+      "videos_count": 10,
+      "shorts_count": 10,
       "long_count": 0,
-      "uploads_90d": 9,
-      "shorts_views_90d": 897,
+      "uploads_90d": 10,
+      "shorts_views_90d": 901,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 99.7,
+      "avg_views_per_video": 90.1,
       "like_rate_pct": 1.0,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "LSnHwlJ4xyI",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "The 100KG Gold Coin Heist in 4 Minutes",
+      "published_at": "2026-12-18T14:31:35Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 50,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/LSnHwlJ4xyI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/LSnHwlJ4xyI",
+      "audit_score": 100,
+      "vision_score": 84,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_en_brian"
+    },
+    {
       "video_id": "f1c3kUrxKOo",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el cielo se apagó en 1950?",
       "published_at": "2026-12-18T12:26:12Z",
-      "views": 3,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 54,
@@ -313,7 +332,7 @@
       "channel_title": "NovaExplained",
       "title": "How a Board Game Invented the QR Code",
       "published_at": "2026-12-17T14:32:26Z",
-      "views": 48,
+      "views": 50,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 58,
@@ -389,12 +408,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Supermarkets Put Fruit First",
       "published_at": "2026-12-16T20:22:34Z",
-      "views": 71,
+      "views": 73,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 56,
       "format": "Short",
-      "like_rate_pct": 2.8,
+      "like_rate_pct": 2.7,
       "thumbnail": "https://i.ytimg.com/vi/GZNuRqmT-7Q/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GZNuRqmT-7Q",
       "audit_score": 100,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "AusVH78-8Nw",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "Cuenta de la luz en Chile: causas de las alzas y proyecciones tarifarias",
-      "published_at": "2026-12-09T19:15:35Z",
-      "views": 147,
-      "likes": 1,
-      "comments": 0,
-      "duration_seconds": 67,
-      "format": "Short",
-      "like_rate_pct": 0.7,
-      "thumbnail": "https://i.ytimg.com/vi/AusVH78-8Nw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/AusVH78-8Nw",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T13:19:22+00:00",
+    "updated_at": "2026-12-18T14:32:06+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1781.1,
+      "views_per_day": 1781.2,
       "subs_per_week": 21.0,
       "history_tail": [
         {
@@ -1151,30 +1151,30 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T13:19:22+00:00",
+          "ts": "2026-12-18T14:32:06+00:00",
           "subscribers": 32,
-          "views": 21622,
-          "videos": 58,
-          "shorts_views": 15653,
+          "views": 21623,
+          "videos": 59,
+          "shorts_views": 15650,
           "shorts_subs": 15,
           "politic_views": 2287,
           "politic_subs": 8,
           "imperios_views": 2785,
           "imperios_subs": 7,
-          "explained_en_views": 897,
+          "explained_en_views": 901,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 680.6,
+      "avg_curiosidades_short_views": 680.4,
       "avg_politic_short_views": 160.4,
       "avg_politic_long_views": 8.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 12,
       "pending_politica": 11,
       "pending_imperios": 7,
-      "pending_english": 10,
+      "pending_english": 9,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1218,14 +1218,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (897 v) e Imperios (2785 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (901 v) e Imperios (2785 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 681 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 680 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1263,14 +1263,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (897 v) e Imperios (2785 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (901 v) e Imperios (2785 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 681 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 680 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1442,12 +1442,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The 100-kilogram gold coin stolen from a museum in 4 minutes",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "Why astronauts actually grow up to 2 inches taller in space",
       "format": "9:16"
     },
@@ -1461,6 +1455,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The atomic clock that will not lose a single second in 15 billion years",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "How suspension bridges survive hurricane winds without collapsing",
       "format": "9:16"
     }
   ],
