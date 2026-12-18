@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T11:00:57+00:00",
+  "generated_at": "2026-12-18T11:42:01+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21614,
+    "views": 21613,
     "videos": 57,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 894,
+      "views": 893,
       "videos_count": 9,
       "shorts_count": 9,
       "long_count": 0,
       "uploads_90d": 9,
-      "shorts_views_90d": 894,
+      "shorts_views_90d": 893,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 99.3,
+      "avg_views_per_video": 99.2,
       "like_rate_pct": 1.01,
       "monetization": {
         "tier1_fan_funding": {
@@ -294,7 +294,7 @@
       "channel_title": "NovaExplained",
       "title": "How a Board Game Invented the QR Code",
       "published_at": "2026-12-17T14:32:26Z",
-      "views": 49,
+      "views": 48,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 58,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T11:00:57+00:00",
+    "updated_at": "2026-12-18T11:42:01+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1780.1,
+      "views_per_day": 1780.0,
       "subs_per_week": 21.0,
       "history_tail": [
         {
@@ -1151,9 +1151,9 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T11:00:57+00:00",
+          "ts": "2026-12-18T11:42:01+00:00",
           "subscribers": 32,
-          "views": 21614,
+          "views": 21613,
           "videos": 57,
           "shorts_views": 15648,
           "shorts_subs": 15,
@@ -1161,7 +1161,7 @@
           "politic_subs": 8,
           "imperios_views": 2785,
           "imperios_subs": 7,
-          "explained_en_views": 894,
+          "explained_en_views": 893,
           "explained_en_subs": 2
         }
       ]
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (894 v) e Imperios (2785 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (893 v) e Imperios (2785 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (894 v) e Imperios (2785 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (893 v) e Imperios (2785 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
