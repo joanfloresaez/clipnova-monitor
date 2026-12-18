@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T01:25:52+00:00",
+  "generated_at": "2026-12-18T01:27:05+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21401,
-    "videos": 57,
+    "views": 21393,
+    "videos": 58,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 8,
-      "views": 2271,
+      "views": 2264,
       "videos_count": 19,
       "shorts_count": 14,
       "long_count": 5,
       "uploads_90d": 19,
-      "shorts_views_90d": 2232,
+      "shorts_views_90d": 2225,
       "watch_hours_est_365d": 1.2,
       "total_likes": 40,
       "total_comments": 5,
-      "avg_views_per_video": 119.5,
-      "like_rate_pct": 1.76,
+      "avg_views_per_video": 119.2,
+      "like_rate_pct": 1.77,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.75,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 841,
-      "videos_count": 9,
+      "views": 840,
+      "videos_count": 10,
       "shorts_count": 9,
       "long_count": 0,
       "uploads_90d": 9,
-      "shorts_views_90d": 841,
+      "shorts_views_90d": 840,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 93.4,
+      "avg_views_per_video": 84.0,
       "like_rate_pct": 1.07,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,7 +179,7 @@
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo este animal desafía a la muerte?",
-      "published_at": "2026-12-18T01:25:27Z",
+      "published_at": "2026-12-18T01:25:58Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -275,7 +275,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Cómo DeepSeek está rompiendo el monopolio de Silicon?",
       "published_at": "2026-12-17T16:05:14Z",
-      "views": 32,
+      "views": 24,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 58,
@@ -294,7 +294,7 @@
       "channel_title": "NovaExplained",
       "title": "How a Board Game Invented the QR Code",
       "published_at": "2026-12-17T14:32:26Z",
-      "views": 38,
+      "views": 37,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 58,
@@ -389,7 +389,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Tu bolsillo en riesgo? El impacto real de la Ley",
       "published_at": "2026-12-16T16:06:49Z",
-      "views": 96,
+      "views": 97,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 71,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T01:25:52+00:00",
+    "updated_at": "2026-12-18T01:27:05+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1753.5,
+      "views_per_day": 1752.5,
       "subs_per_week": 21.0,
       "history_tail": [
         {
@@ -1151,24 +1151,24 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T01:25:52+00:00",
+          "ts": "2026-12-18T01:27:05+00:00",
           "subscribers": 32,
-          "views": 21401,
-          "videos": 57,
+          "views": 21393,
+          "videos": 58,
           "shorts_views": 15571,
           "shorts_subs": 15,
-          "politic_views": 2271,
+          "politic_views": 2264,
           "politic_subs": 8,
           "imperios_views": 2718,
           "imperios_subs": 7,
-          "explained_en_views": 841,
+          "explained_en_views": 840,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 707.8,
-      "avg_politic_short_views": 159.4,
+      "avg_politic_short_views": 158.9,
       "avg_politic_long_views": 7.8,
       "videos_over_1k": 7,
       "pending_curiosidades": 13,
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (841 v) e Imperios (2718 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (840 v) e Imperios (2718 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (841 v) e Imperios (2718 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (840 v) e Imperios (2718 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
