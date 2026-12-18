@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T02:11:56+00:00",
+  "generated_at": "2026-12-18T03:05:35+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21490,
+    "views": 21497,
     "videos": 57,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15588,
+      "views": 15594,
       "videos_count": 22,
       "shorts_count": 22,
       "long_count": 0,
       "uploads_90d": 22,
-      "shorts_views_90d": 15588,
+      "shorts_views_90d": 15594,
       "watch_hours_est_365d": 0.0,
       "total_likes": 246,
       "total_comments": 0,
-      "avg_views_per_video": 708.5,
+      "avg_views_per_video": 708.8,
       "like_rate_pct": 1.58,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 8,
-      "views": 2274,
+      "views": 2275,
       "videos_count": 19,
       "shorts_count": 14,
       "long_count": 5,
       "uploads_90d": 19,
-      "shorts_views_90d": 2233,
+      "shorts_views_90d": 2234,
       "watch_hours_est_365d": 1.3,
       "total_likes": 41,
       "total_comments": 5,
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo este animal desafía a la muerte?",
       "published_at": "2026-12-18T01:25:58Z",
-      "views": 14,
+      "views": 20,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 44,
       "format": "Short",
-      "like_rate_pct": 7.1,
+      "like_rate_pct": 5.0,
       "thumbnail": "https://i.ytimg.com/vi/XwaS6fzESdc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/XwaS6fzESdc",
       "audit_score": 100,
@@ -199,7 +199,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "FTX: Cómo 8.000 Millones Desaparecieron",
       "published_at": "2026-12-17T23:38:33Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 136,
@@ -389,7 +389,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Tu bolsillo en riesgo? El impacto real de la Ley",
       "published_at": "2026-12-16T16:06:49Z",
-      "views": 96,
+      "views": 97,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 71,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T02:11:56+00:00",
+    "updated_at": "2026-12-18T03:05:35+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1764.6,
+      "views_per_day": 1765.5,
       "subs_per_week": 21.0,
       "history_tail": [
         {
@@ -1151,13 +1151,13 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T02:11:55+00:00",
+          "ts": "2026-12-18T03:05:35+00:00",
           "subscribers": 32,
-          "views": 21490,
+          "views": 21497,
           "videos": 57,
-          "shorts_views": 15588,
+          "shorts_views": 15594,
           "shorts_subs": 15,
-          "politic_views": 2274,
+          "politic_views": 2275,
           "politic_subs": 8,
           "imperios_views": 2785,
           "imperios_subs": 7,
@@ -1167,8 +1167,8 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 708.5,
-      "avg_politic_short_views": 159.5,
+      "avg_curiosidades_short_views": 708.8,
+      "avg_politic_short_views": 159.6,
       "avg_politic_long_views": 8.2,
       "videos_over_1k": 7,
       "pending_curiosidades": 13,
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 708 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 709 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 708 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 709 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
