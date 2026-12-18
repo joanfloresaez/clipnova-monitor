@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T19:13:16+00:00",
+  "generated_at": "2026-12-18T20:22:09+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 21386,
-    "videos": 61,
+    "views": 21394,
+    "videos": 62,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15742,
+      "views": 15745,
       "videos_count": 23,
       "shorts_count": 23,
       "long_count": 0,
       "uploads_90d": 23,
-      "shorts_views_90d": 15742,
+      "shorts_views_90d": 15745,
       "watch_hours_est_365d": 0.0,
       "total_likes": 246,
       "total_comments": 0,
-      "avg_views_per_video": 684.4,
+      "avg_views_per_video": 684.6,
       "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2301,
+      "views": 2300,
       "videos_count": 20,
       "shorts_count": 15,
       "long_count": 5,
       "uploads_90d": 20,
-      "shorts_views_90d": 2260,
+      "shorts_views_90d": 2259,
       "watch_hours_est_365d": 1.3,
       "total_likes": 42,
       "total_comments": 5,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 934,
-      "videos_count": 10,
-      "shorts_count": 10,
+      "views": 940,
+      "videos_count": 11,
+      "shorts_count": 11,
       "long_count": 0,
-      "uploads_90d": 10,
-      "shorts_views_90d": 934,
+      "uploads_90d": 11,
+      "shorts_views_90d": 940,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 93.4,
+      "avg_views_per_video": 85.5,
       "like_rate_pct": 0.96,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "Imk2ZPLOcZo",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Astronauts Grow 2 Inches in Space",
+      "published_at": "2026-12-18T20:21:39Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 52,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/Imk2ZPLOcZo/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Imk2ZPLOcZo",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "toon_ink",
+      "voice": "hf_en_andrew"
+    },
+    {
       "video_id": "qjP89XwClSw",
       "channel_key": "imperios",
       "channel_title": "ClipNova Imperios",
@@ -199,12 +218,12 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué los bancos centrales dividen al oro?",
       "published_at": "2026-12-18T16:00:24Z",
-      "views": 9,
+      "views": 8,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 73,
       "format": "Short",
-      "like_rate_pct": 11.1,
+      "like_rate_pct": 12.5,
       "thumbnail": "https://i.ytimg.com/vi/f9-RZqHrCq0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/f9-RZqHrCq0",
       "audit_score": 97,
@@ -218,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "The 100KG Gold Coin Heist in 4 Minutes",
       "published_at": "2026-12-18T14:32:08Z",
-      "views": 19,
+      "views": 22,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
@@ -237,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el cielo se apagó en 1950?",
       "published_at": "2026-12-18T12:26:12Z",
-      "views": 91,
+      "views": 89,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 54,
@@ -313,7 +332,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Is Your Keyboard Scrambled?",
       "published_at": "2026-12-17T20:23:05Z",
-      "views": 157,
+      "views": 159,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 47,
@@ -370,7 +389,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿La isla que desaparece?",
       "published_at": "2026-12-17T12:23:52Z",
-      "views": 233,
+      "views": 238,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 42,
@@ -427,7 +446,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Supermarkets Put Fruit First",
       "published_at": "2026-12-16T20:22:34Z",
-      "views": 80,
+      "views": 81,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 56,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "QV4-Zy-3SgI",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Cómo flota un coloso de acero en el mar?",
-      "published_at": "2026-12-10T13:14:46Z",
-      "views": 447,
-      "likes": 9,
-      "comments": 0,
-      "duration_seconds": 39,
-      "format": "Short",
-      "like_rate_pct": 2.0,
-      "thumbnail": "https://i.ytimg.com/vi/QV4-Zy-3SgI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/QV4-Zy-3SgI",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T19:13:16+00:00",
+    "updated_at": "2026-12-18T20:22:09+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1751.6,
+      "views_per_day": 1752.6,
       "subs_per_week": 21.9,
       "history_tail": [
         {
@@ -1151,30 +1151,30 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T19:13:16+00:00",
+          "ts": "2026-12-18T20:22:09+00:00",
           "subscribers": 33,
-          "views": 21386,
-          "videos": 61,
-          "shorts_views": 15742,
+          "views": 21394,
+          "videos": 62,
+          "shorts_views": 15745,
           "shorts_subs": 15,
-          "politic_views": 2301,
+          "politic_views": 2300,
           "politic_subs": 9,
           "imperios_views": 2409,
           "imperios_subs": 7,
-          "explained_en_views": 934,
+          "explained_en_views": 940,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 684.4,
-      "avg_politic_short_views": 150.7,
+      "avg_curiosidades_short_views": 684.6,
+      "avg_politic_short_views": 150.6,
       "avg_politic_long_views": 8.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 12,
       "pending_politica": 10,
       "pending_imperios": 6,
-      "pending_english": 9,
+      "pending_english": 8,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1218,14 +1218,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (934 v) e Imperios (2409 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (940 v) e Imperios (2409 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 684 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 685 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1263,14 +1263,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (934 v) e Imperios (2409 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (940 v) e Imperios (2409 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 684 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 685 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1442,12 +1442,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why astronauts actually grow up to 2 inches taller in space",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "Why carrots used to be purple before politics turned them orange",
       "format": "9:16"
     },
@@ -1461,6 +1455,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "How suspension bridges survive hurricane winds without collapsing",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why listening to sad music actually makes your brain feel happier",
       "format": "9:16"
     }
   ],
