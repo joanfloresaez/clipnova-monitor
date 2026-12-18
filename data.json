@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T11:42:01+00:00",
+  "generated_at": "2026-12-18T12:26:14+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 32,
-    "views": 21613,
-    "videos": 57,
+    "views": 21614,
+    "videos": 58,
     "best_tier1_pct": 11.58,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15648,
-      "videos_count": 22,
-      "shorts_count": 22,
+      "views": 15649,
+      "videos_count": 23,
+      "shorts_count": 23,
       "long_count": 0,
-      "uploads_90d": 22,
-      "shorts_views_90d": 15648,
+      "uploads_90d": 23,
+      "shorts_views_90d": 15649,
       "watch_hours_est_365d": 0.0,
       "total_likes": 246,
       "total_comments": 0,
-      "avg_views_per_video": 711.3,
+      "avg_views_per_video": 680.4,
       "like_rate_pct": 1.57,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "f1c3kUrxKOo",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Por qué el cielo se apagó en 1950?",
+      "published_at": "2026-12-18T12:25:47Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 54,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/f1c3kUrxKOo/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/f1c3kUrxKOo",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "toon_ink",
+      "voice": "hf_alvaro_mystery"
+    },
+    {
       "video_id": "XwaS6fzESdc",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
@@ -313,7 +332,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿La isla que desaparece?",
       "published_at": "2026-12-17T12:23:52Z",
-      "views": 231,
+      "views": 232,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 42,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "GhvKT_G02P0",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Por qué las ventanas de los aviones tienen un agujero?",
-      "published_at": "2026-12-09T18:15:30Z",
-      "views": 1215,
-      "likes": 19,
-      "comments": 0,
-      "duration_seconds": 33,
-      "format": "Short",
-      "like_rate_pct": 1.6,
-      "thumbnail": "https://i.ytimg.com/vi/GhvKT_G02P0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/GhvKT_G02P0",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T11:42:01+00:00",
+    "updated_at": "2026-12-18T12:26:14+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1780.0,
+      "views_per_day": 1780.1,
       "subs_per_week": 21.0,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-18",
-          "ts": "2026-12-18T11:42:01+00:00",
+          "ts": "2026-12-18T12:26:14+00:00",
           "subscribers": 32,
-          "views": 21613,
-          "videos": 57,
-          "shorts_views": 15648,
+          "views": 21614,
+          "videos": 58,
+          "shorts_views": 15649,
           "shorts_subs": 15,
           "politic_views": 2287,
           "politic_subs": 8,
@@ -1167,11 +1167,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 711.3,
+      "avg_curiosidades_short_views": 680.4,
       "avg_politic_short_views": 160.4,
       "avg_politic_long_views": 8.2,
       "videos_over_1k": 8,
-      "pending_curiosidades": 13,
+      "pending_curiosidades": 12,
       "pending_politica": 11,
       "pending_imperios": 7,
       "pending_english": 10,
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 711 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 680 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 711 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 680 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1364,12 +1364,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El día que el mundo se quedó sin colores",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "La verdad oculta detrás de las momias de Atacama",
       "format": "9:16"
     },
@@ -1389,6 +1383,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Por qué el tiempo pasa más rápido ahora",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El error de cálculo que costó millones",
       "format": "9:16"
     },
     {
