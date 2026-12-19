@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T22:51:30+00:00",
+  "generated_at": "2026-12-19T23:38:58+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 22205,
+    "views": 22220,
     "videos": 70,
     "best_tier1_pct": 11.6,
     "best_tier2_pct": 0.83,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 16425,
+      "views": 16438,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16425,
+      "shorts_views_90d": 16438,
       "watch_hours_est_365d": 0.0,
       "total_likes": 256,
       "total_comments": 0,
-      "avg_views_per_video": 657.0,
+      "avg_views_per_video": 657.5,
       "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,7 +58,7 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2339,
+      "views": 2340,
       "videos_count": 23,
       "shorts_count": 16,
       "long_count": 7,
@@ -68,7 +68,7 @@
       "total_likes": 42,
       "total_comments": 5,
       "avg_views_per_video": 101.7,
-      "like_rate_pct": 1.8,
+      "like_rate_pct": 1.79,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.85,
@@ -87,7 +87,7 @@
           "subs_target": 1000,
           "shorts_pct": 0.02,
           "shorts_target": 10000000,
-          "hours_pct": 0.03,
+          "hours_pct": 0.04,
           "hours_target": 4000
         }
       }
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1005,
+      "views": 1006,
       "videos_count": 13,
       "shorts_count": 13,
       "long_count": 0,
       "uploads_90d": 13,
-      "shorts_views_90d": 1005,
+      "shorts_views_90d": 1006,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 77.3,
-      "like_rate_pct": 0.9,
+      "avg_views_per_video": 77.4,
+      "like_rate_pct": 0.89,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.19,
@@ -180,7 +180,7 @@
       "channel_title": "Clipnova politic",
       "title": "EE. UU. supera los 40 billones en deuda: ¿impacto",
       "published_at": "2026-12-19T22:31:37Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 280,
@@ -199,7 +199,7 @@
       "channel_title": "NovaExplained",
       "title": "The Clock That Won't Lose A Second in 15B Years",
       "published_at": "2026-12-19T20:15:21Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -294,7 +294,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 514,
+      "views": 527,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T22:51:30+00:00",
+    "updated_at": "2026-12-19T23:38:58+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1648.0,
+      "views_per_day": 1649.7,
       "subs_per_week": 19.4,
       "history_tail": [
         {
@@ -1151,25 +1151,25 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T22:51:30+00:00",
+          "ts": "2026-12-19T23:38:58+00:00",
           "subscribers": 33,
-          "views": 22205,
+          "views": 22220,
           "videos": 70,
-          "shorts_views": 16425,
+          "shorts_views": 16438,
           "shorts_subs": 15,
-          "politic_views": 2339,
+          "politic_views": 2340,
           "politic_subs": 9,
           "imperios_views": 2436,
           "imperios_subs": 7,
-          "explained_en_views": 1005,
+          "explained_en_views": 1006,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 657.0,
+      "avg_curiosidades_short_views": 657.5,
       "avg_politic_short_views": 143.4,
-      "avg_politic_long_views": 6.3,
+      "avg_politic_long_views": 6.4,
       "videos_over_1k": 8,
       "pending_curiosidades": 10,
       "pending_politica": 6,
@@ -1218,14 +1218,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1005 v) e Imperios (2436 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1006 v) e Imperios (2436 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 658 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1263,14 +1263,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1005 v) e Imperios (2436 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1006 v) e Imperios (2436 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 658 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
