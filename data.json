@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-18T22:55:15+00:00",
+  "generated_at": "2026-12-19T00:46:01+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 21464,
+    "views": 21471,
     "videos": 63,
     "best_tier1_pct": 11.59,
     "best_tier2_pct": 0.83,
@@ -18,12 +18,12 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15757,
+      "views": 15758,
       "videos_count": 23,
       "shorts_count": 23,
       "long_count": 0,
       "uploads_90d": 23,
-      "shorts_views_90d": 15757,
+      "shorts_views_90d": 15758,
       "watch_hours_est_365d": 0.0,
       "total_likes": 246,
       "total_comments": 0,
@@ -58,7 +58,7 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2315,
+      "views": 2316,
       "videos_count": 21,
       "shorts_count": 15,
       "long_count": 6,
@@ -67,7 +67,7 @@
       "watch_hours_est_365d": 1.3,
       "total_likes": 42,
       "total_comments": 5,
-      "avg_views_per_video": 110.2,
+      "avg_views_per_video": 110.3,
       "like_rate_pct": 1.81,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 981,
+      "views": 986,
       "videos_count": 11,
       "shorts_count": 11,
       "long_count": 0,
       "uploads_90d": 11,
-      "shorts_views_90d": 981,
+      "shorts_views_90d": 986,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 89.2,
-      "like_rate_pct": 0.92,
+      "avg_views_per_video": 89.6,
+      "like_rate_pct": 0.91,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.19,
@@ -180,7 +180,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Cómo controla Nvidia y Jensen Huang el dinero?",
       "published_at": "2026-12-18T22:29:31Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 231,
@@ -256,7 +256,7 @@
       "channel_title": "NovaExplained",
       "title": "The 100KG Gold Coin Heist in 4 Minutes",
       "published_at": "2026-12-18T14:32:08Z",
-      "views": 29,
+      "views": 34,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
@@ -275,7 +275,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el cielo se apagó en 1950?",
       "published_at": "2026-12-18T12:26:12Z",
-      "views": 98,
+      "views": 99,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 54,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-18T22:55:15+00:00",
+    "updated_at": "2026-12-19T00:46:01+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,8 +1135,8 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1761.4,
-      "subs_per_week": 21.9,
+      "views_per_day": 1566.4,
+      "subs_per_week": 19.4,
       "history_tail": [
         {
           "date": "2026-12-10",
@@ -1150,18 +1150,18 @@
           "politic_subs": 3
         },
         {
-          "date": "2026-12-18",
-          "ts": "2026-12-18T22:55:15+00:00",
+          "date": "2026-12-19",
+          "ts": "2026-12-19T00:46:01+00:00",
           "subscribers": 33,
-          "views": 21464,
+          "views": 21471,
           "videos": 63,
-          "shorts_views": 15757,
+          "shorts_views": 15758,
           "shorts_subs": 15,
-          "politic_views": 2315,
+          "politic_views": 2316,
           "politic_subs": 9,
           "imperios_views": 2411,
           "imperios_subs": 7,
-          "explained_en_views": 981,
+          "explained_en_views": 986,
           "explained_en_subs": 2
         }
       ]
@@ -1169,7 +1169,7 @@
     "diagnostics": {
       "avg_curiosidades_short_views": 685.1,
       "avg_politic_short_views": 151.6,
-      "avg_politic_long_views": 6.8,
+      "avg_politic_long_views": 7.0,
       "videos_over_1k": 8,
       "pending_curiosidades": 12,
       "pending_politica": 9,
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (981 v) e Imperios (2411 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (986 v) e Imperios (2411 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (981 v) e Imperios (2411 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (986 v) e Imperios (2411 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
