@@ -1,14 +1,14 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T13:11:46+00:00",
+  "generated_at": "2026-12-19T14:13:19+00:00",
   "timezone": "America/Santiago",
   "totals": {
-    "subscribers": 33,
-    "views": 22041,
-    "videos": 65,
-    "best_tier1_pct": 11.59,
-    "best_tier2_pct": 0.83,
+    "subscribers": 35,
+    "views": 22090,
+    "videos": 66,
+    "best_tier1_pct": 11.77,
+    "best_tier2_pct": 0.93,
     "daily_quota": 7
   },
   "channels": [
@@ -17,22 +17,22 @@
       "connected": true,
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
-      "subscribers": 15,
-      "views": 16273,
+      "subscribers": 17,
+      "views": 16322,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16273,
+      "shorts_views_90d": 16322,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 250,
+      "total_likes": 255,
       "total_comments": 0,
-      "avg_views_per_video": 650.9,
-      "like_rate_pct": 1.54,
+      "avg_views_per_video": 652.9,
+      "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 11.59,
-          "subs_pct": 3.0,
+          "overall_pct": 11.77,
+          "subs_pct": 3.4,
           "subs_target": 500,
           "shorts_pct": 0.54,
           "shorts_target": 3000000,
@@ -42,8 +42,8 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 0.83,
-          "subs_pct": 1.5,
+          "overall_pct": 0.93,
+          "subs_pct": 1.7,
           "subs_target": 1000,
           "shorts_pct": 0.16,
           "shorts_target": 10000000,
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
       "views": 1004,
-      "videos_count": 11,
-      "shorts_count": 11,
+      "videos_count": 12,
+      "shorts_count": 12,
       "long_count": 0,
-      "uploads_90d": 11,
+      "uploads_90d": 12,
       "shorts_views_90d": 1004,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 91.3,
+      "avg_views_per_video": 83.7,
       "like_rate_pct": 0.9,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,17 +175,36 @@
   ],
   "videos": [
     {
+      "video_id": "sjcIpEot9yU",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Carrots Weren't Always Orange",
+      "published_at": "2026-12-19T14:13:18Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 47,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/sjcIpEot9yU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/sjcIpEot9yU",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_en_ava"
+    },
+    {
       "video_id": "C5X0IqG8F5w",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo duplicar tu memoria hoy?",
       "published_at": "2026-12-19T12:19:51Z",
-      "views": 7,
-      "likes": 0,
+      "views": 55,
+      "likes": 5,
       "comments": 0,
       "duration_seconds": 43,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 9.1,
       "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
       "audit_score": 100,
@@ -199,7 +218,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 495,
+      "views": 496,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "6K19BsgWPzo",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Cómo un chocolate derretido creó el microondas?",
-      "published_at": "2026-12-11T13:09:14Z",
-      "views": 806,
-      "likes": 13,
-      "comments": 0,
-      "duration_seconds": 38,
-      "format": "Short",
-      "like_rate_pct": 1.6,
-      "thumbnail": "https://i.ytimg.com/vi/6K19BsgWPzo/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/6K19BsgWPzo",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T13:11:46+00:00",
+    "updated_at": "2026-12-19T14:13:19+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,8 +1135,8 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1629.8,
-      "subs_per_week": 19.4,
+      "views_per_day": 1635.2,
+      "subs_per_week": 21.0,
       "history_tail": [
         {
           "date": "2026-12-10",
@@ -1151,12 +1151,12 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T13:11:46+00:00",
-          "subscribers": 33,
-          "views": 22041,
-          "videos": 65,
-          "shorts_views": 16273,
-          "shorts_subs": 15,
+          "ts": "2026-12-19T14:13:19+00:00",
+          "subscribers": 35,
+          "views": 22090,
+          "videos": 66,
+          "shorts_views": 16322,
+          "shorts_subs": 17,
           "politic_views": 2333,
           "politic_subs": 9,
           "imperios_views": 2431,
@@ -1167,14 +1167,14 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 650.9,
+      "avg_curiosidades_short_views": 652.9,
       "avg_politic_short_views": 152.7,
       "avg_politic_long_views": 7.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 10,
       "pending_politica": 9,
       "pending_imperios": 6,
-      "pending_english": 8,
+      "pending_english": 7,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 651 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 653 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 651 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 653 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1442,12 +1442,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why carrots used to be purple before politics turned them orange",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The atomic clock that will not lose a single second in 15 billion years",
       "format": "9:16"
     },
@@ -1461,6 +1455,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "Why listening to sad music actually makes your brain feel happier",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "The quietest room on Earth where nobody lasts more than 45 minutes",
       "format": "9:16"
     }
   ],
