@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T21:35:45+00:00",
+  "generated_at": "2026-12-19T22:31:33+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 22217,
-    "videos": 69,
+    "views": 22204,
+    "videos": 70,
     "best_tier1_pct": 11.6,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 16438,
+      "views": 16425,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16438,
+      "shorts_views_90d": 16425,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 255,
+      "total_likes": 256,
       "total_comments": 0,
-      "avg_views_per_video": 657.5,
-      "like_rate_pct": 1.55,
+      "avg_views_per_video": 657.0,
+      "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.6,
@@ -59,15 +59,15 @@
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
       "views": 2339,
-      "videos_count": 22,
+      "videos_count": 23,
       "shorts_count": 16,
-      "long_count": 6,
-      "uploads_90d": 22,
+      "long_count": 7,
+      "uploads_90d": 23,
       "shorts_views_90d": 2295,
       "watch_hours_est_365d": 1.4,
       "total_likes": 42,
       "total_comments": 5,
-      "avg_views_per_video": 106.3,
+      "avg_views_per_video": 101.7,
       "like_rate_pct": 1.8,
       "monetization": {
         "tier1_fan_funding": {
@@ -105,10 +105,10 @@
       "uploads_90d": 9,
       "shorts_views_90d": 2436,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 57,
+      "total_likes": 58,
       "total_comments": 0,
       "avg_views_per_video": 270.7,
-      "like_rate_pct": 2.34,
+      "like_rate_pct": 2.38,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.67,
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "zz4upDlhrGA",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "EE. UU. supera los 40 billones en deuda: ¿impacto",
+      "published_at": "2026-12-19T22:31:03Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 280,
+      "format": "16:9 Largo",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/zz4upDlhrGA/hqdefault.jpg",
+      "url": "https://youtu.be/zz4upDlhrGA",
+      "audit_score": 97,
+      "vision_score": null,
+      "visual_engine": "politic_cinema",
+      "voice": "hf_atlas_doc"
+    },
+    {
       "video_id": "SbWduDBmvaA",
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
@@ -200,11 +219,11 @@
       "title": "Blockbuster rechazó Netflix por 50 millones y quebró",
       "published_at": "2026-12-19T17:16:44Z",
       "views": 4,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 57,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 25.0,
       "thumbnail": "https://i.ytimg.com/vi/Mkc4j8TZk00/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Mkc4j8TZk00",
       "audit_score": 100,
@@ -256,12 +275,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo duplicar tu memoria hoy?",
       "published_at": "2026-12-19T12:19:51Z",
-      "views": 139,
-      "likes": 5,
+      "views": 137,
+      "likes": 6,
       "comments": 0,
       "duration_seconds": 43,
       "format": "Short",
-      "like_rate_pct": 3.6,
+      "like_rate_pct": 4.4,
       "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
       "audit_score": 100,
@@ -275,7 +294,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 525,
+      "views": 514,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "8m1bSWRM7pg",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Por qué las tapas de alcantarilla son redondas?",
-      "published_at": "2026-12-12T02:02:49Z",
-      "views": 878,
-      "likes": 11,
-      "comments": 0,
-      "duration_seconds": 41,
-      "format": "Short",
-      "like_rate_pct": 1.3,
-      "thumbnail": "https://i.ytimg.com/vi/8m1bSWRM7pg/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/8m1bSWRM7pg",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T21:35:45+00:00",
+    "updated_at": "2026-12-19T22:31:33+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1649.3,
+      "views_per_day": 1647.9,
       "subs_per_week": 19.4,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T21:35:45+00:00",
+          "ts": "2026-12-19T22:31:33+00:00",
           "subscribers": 33,
-          "views": 22217,
-          "videos": 69,
-          "shorts_views": 16438,
+          "views": 22204,
+          "videos": 70,
+          "shorts_views": 16425,
           "shorts_subs": 15,
           "politic_views": 2339,
           "politic_subs": 9,
@@ -1167,12 +1167,12 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 657.5,
+      "avg_curiosidades_short_views": 657.0,
       "avg_politic_short_views": 143.4,
-      "avg_politic_long_views": 7.3,
+      "avg_politic_long_views": 6.3,
       "videos_over_1k": 8,
       "pending_curiosidades": 10,
-      "pending_politica": 8,
+      "pending_politica": 6,
       "pending_imperios": 4,
       "pending_english": 6,
       "top_video_title": "¡Robaron Londres con un queso!",
@@ -1211,7 +1211,7 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (143 vs 7 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (143 vs 6 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 658 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1256,7 +1256,7 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (143 vs 7 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (143 vs 6 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 658 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1394,26 +1394,26 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Canal de Panamá y Megapuerto de Chancay: la batalla de China y EE.UU. por las rutas de América",
-      "format": "16:9"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
       "topic": "Europa en encrucijada energética: por qué las fábricas alemanas pierden competitividad global",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Crisis de deuda en Estados Unidos: cómo los 36 billones de dólares afectan la economía mundial",
+      "topic": "Estrecho de Taiwán: por qué una crisis allí paralizaría el 90% de los microchips del planeta",
+      "format": "9:16"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Petróleo, OPEP y transición energética: quién controla realmente el precio del combustible mundial",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Estrecho de Taiwán: por qué una crisis allí paralizaría el 90% de los microchips del planeta",
-      "format": "9:16"
+      "topic": "La guerra energética de la IA: por qué Microsoft, Google y Amazon buscan energía nuclear para sus modelos",
+      "format": "16:9"
     },
     {
       "channel": "ClipNova Imperios",
