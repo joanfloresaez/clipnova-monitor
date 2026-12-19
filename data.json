@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T15:49:28+00:00",
+  "generated_at": "2026-12-19T16:49:31+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22127,
+    "views": 22152,
     "videos": 67,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.88,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16357,
+      "views": 16382,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16357,
+      "shorts_views_90d": 16382,
       "watch_hours_est_365d": 0.0,
       "total_likes": 257,
       "total_comments": 0,
-      "avg_views_per_video": 654.3,
+      "avg_views_per_video": 655.3,
       "like_rate_pct": 1.57,
       "monetization": {
         "tier1_fan_funding": {
@@ -218,12 +218,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo duplicar tu memoria hoy?",
       "published_at": "2026-12-19T12:19:51Z",
-      "views": 86,
+      "views": 109,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 43,
       "format": "Short",
-      "like_rate_pct": 7.0,
+      "like_rate_pct": 5.5,
       "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
       "audit_score": 100,
@@ -237,7 +237,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 500,
+      "views": 502,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 50,
@@ -332,7 +332,7 @@
       "channel_title": "NovaExplained",
       "title": "The 100KG Gold Coin Heist in 4 Minutes",
       "published_at": "2026-12-18T14:32:08Z",
-      "views": 34,
+      "views": 32,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T15:49:28+00:00",
+    "updated_at": "2026-12-19T16:49:31+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1639.3,
+      "views_per_day": 1642.1,
       "subs_per_week": 20.2,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T15:49:28+00:00",
+          "ts": "2026-12-19T16:49:31+00:00",
           "subscribers": 34,
-          "views": 22127,
+          "views": 22152,
           "videos": 67,
-          "shorts_views": 16357,
+          "shorts_views": 16382,
           "shorts_subs": 16,
           "politic_views": 2335,
           "politic_subs": 9,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 654.3,
+      "avg_curiosidades_short_views": 655.3,
       "avg_politic_short_views": 143.2,
       "avg_politic_long_views": 7.3,
       "videos_over_1k": 8,
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 654 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 655 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 654 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 655 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
