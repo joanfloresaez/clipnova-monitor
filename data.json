@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T22:31:33+00:00",
+  "generated_at": "2026-12-19T22:51:30+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 22204,
+    "views": 22205,
     "videos": 70,
     "best_tier1_pct": 11.6,
     "best_tier2_pct": 0.83,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1004,
+      "views": 1005,
       "videos_count": 13,
       "shorts_count": 13,
       "long_count": 0,
       "uploads_90d": 13,
-      "shorts_views_90d": 1004,
+      "shorts_views_90d": 1005,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 77.2,
+      "avg_views_per_video": 77.3,
       "like_rate_pct": 0.9,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,7 +179,7 @@
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "EE. UU. supera los 40 billones en deuda: ¿impacto",
-      "published_at": "2026-12-19T22:31:03Z",
+      "published_at": "2026-12-19T22:31:37Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -199,7 +199,7 @@
       "channel_title": "NovaExplained",
       "title": "The Clock That Won't Lose A Second in 15B Years",
       "published_at": "2026-12-19T20:15:21Z",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -598,7 +598,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Supermarkets Put Fruit First",
       "published_at": "2026-12-16T20:22:34Z",
-      "views": 82,
+      "views": 85,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 56,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T22:31:33+00:00",
+    "updated_at": "2026-12-19T22:51:30+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1647.9,
+      "views_per_day": 1648.0,
       "subs_per_week": 19.4,
       "history_tail": [
         {
@@ -1151,9 +1151,9 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T22:31:33+00:00",
+          "ts": "2026-12-19T22:51:30+00:00",
           "subscribers": 33,
-          "views": 22204,
+          "views": 22205,
           "videos": 70,
           "shorts_views": 16425,
           "shorts_subs": 15,
@@ -1161,7 +1161,7 @@
           "politic_subs": 9,
           "imperios_views": 2436,
           "imperios_subs": 7,
-          "explained_en_views": 1004,
+          "explained_en_views": 1005,
           "explained_en_subs": 2
         }
       ]
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2436 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1005 v) e Imperios (2436 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2436 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1005 v) e Imperios (2436 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
