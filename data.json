@@ -1,14 +1,14 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T16:56:42+00:00",
+  "generated_at": "2026-12-19T17:16:45+00:00",
   "timezone": "America/Santiago",
   "totals": {
-    "subscribers": 34,
-    "views": 22151,
-    "videos": 67,
-    "best_tier1_pct": 11.69,
-    "best_tier2_pct": 0.88,
+    "subscribers": 35,
+    "views": 22157,
+    "videos": 68,
+    "best_tier1_pct": 11.78,
+    "best_tier2_pct": 0.93,
     "daily_quota": 7
   },
   "channels": [
@@ -17,22 +17,22 @@
       "connected": true,
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
-      "subscribers": 16,
-      "views": 16381,
+      "subscribers": 17,
+      "views": 16387,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16381,
+      "shorts_views_90d": 16387,
       "watch_hours_est_365d": 0.0,
       "total_likes": 256,
       "total_comments": 0,
-      "avg_views_per_video": 655.2,
+      "avg_views_per_video": 655.5,
       "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 11.69,
-          "subs_pct": 3.2,
+          "overall_pct": 11.78,
+          "subs_pct": 3.4,
           "subs_target": 500,
           "shorts_pct": 0.55,
           "shorts_target": 3000000,
@@ -42,8 +42,8 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 0.88,
-          "subs_pct": 1.6,
+          "overall_pct": 0.93,
+          "subs_pct": 1.7,
           "subs_target": 1000,
           "shorts_pct": 0.16,
           "shorts_target": 10000000,
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
       "views": 2431,
-      "videos_count": 8,
-      "shorts_count": 8,
+      "videos_count": 9,
+      "shorts_count": 9,
       "long_count": 0,
-      "uploads_90d": 8,
+      "uploads_90d": 9,
       "shorts_views_90d": 2431,
       "watch_hours_est_365d": 0.0,
       "total_likes": 57,
       "total_comments": 0,
-      "avg_views_per_video": 303.9,
+      "avg_views_per_video": 270.1,
       "like_rate_pct": 2.34,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "Mkc4j8TZk00",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "Blockbuster rechazó Netflix por 50 millones y quebró",
+      "published_at": "2026-12-19T17:16:17Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 57,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/Mkc4j8TZk00/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Mkc4j8TZk00",
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_atlas_doc"
+    },
+    {
       "video_id": "2o9VF8js8fY",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
@@ -237,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 500,
+      "views": 506,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "NE4N5nAdBNk",
-      "channel_key": "imperios",
-      "channel_title": "ClipNova Imperios",
-      "title": "Por qué te obsesionas con quien te ignora",
-      "published_at": "2026-12-11T18:13:02Z",
-      "views": 1052,
-      "likes": 17,
-      "comments": 0,
-      "duration_seconds": 51,
-      "format": "Short",
-      "like_rate_pct": 1.6,
-      "thumbnail": "https://i.ytimg.com/vi/NE4N5nAdBNk/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/NE4N5nAdBNk",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T16:56:42+00:00",
+    "updated_at": "2026-12-19T17:16:45+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,8 +1135,8 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1642.0,
-      "subs_per_week": 20.2,
+      "views_per_day": 1642.7,
+      "subs_per_week": 21.0,
       "history_tail": [
         {
           "date": "2026-12-10",
@@ -1151,12 +1151,12 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T16:56:41+00:00",
-          "subscribers": 34,
-          "views": 22151,
-          "videos": 67,
-          "shorts_views": 16381,
-          "shorts_subs": 16,
+          "ts": "2026-12-19T17:16:45+00:00",
+          "subscribers": 35,
+          "views": 22157,
+          "videos": 68,
+          "shorts_views": 16387,
+          "shorts_subs": 17,
           "politic_views": 2335,
           "politic_subs": 9,
           "imperios_views": 2431,
@@ -1167,13 +1167,13 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 655.2,
+      "avg_curiosidades_short_views": 655.5,
       "avg_politic_short_views": 143.2,
       "avg_politic_long_views": 7.3,
       "videos_over_1k": 8,
       "pending_curiosidades": 10,
       "pending_politica": 8,
-      "pending_imperios": 6,
+      "pending_imperios": 4,
       "pending_english": 7,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 655 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 656 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 655 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 656 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1418,12 +1418,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Por qué quebró Blockbuster tras rechazar comprar Netflix por US$50 millones",
-      "format": "16:9"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "Enron: el fraude contable más grande de la historia que hundió a Wall Street",
       "format": "16:9"
     },
@@ -1437,6 +1431,12 @@
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
       "topic": "Charles Ponzi: el estafador que inventó la pirámide financiera en 1920 con sellos postales",
+      "format": "16:9"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "Wirecard: el gigante alemán de pagos al que le faltaban 1.900 millones en efectivo",
       "format": "16:9"
     },
     {
