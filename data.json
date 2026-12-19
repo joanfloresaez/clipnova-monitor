@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T19:00:45+00:00",
+  "generated_at": "2026-12-19T20:15:18+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22172,
-    "videos": 68,
+    "views": 22166,
+    "videos": 69,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.88,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16397,
+      "views": 16390,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16397,
+      "shorts_views_90d": 16390,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 256,
+      "total_likes": 255,
       "total_comments": 0,
-      "avg_views_per_video": 655.9,
+      "avg_views_per_video": 655.6,
       "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2434,
+      "views": 2433,
       "videos_count": 9,
       "shorts_count": 9,
       "long_count": 0,
       "uploads_90d": 9,
-      "shorts_views_90d": 2434,
+      "shorts_views_90d": 2433,
       "watch_hours_est_365d": 0.0,
       "total_likes": 57,
       "total_comments": 0,
-      "avg_views_per_video": 270.4,
+      "avg_views_per_video": 270.3,
       "like_rate_pct": 2.34,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1002,
-      "videos_count": 12,
-      "shorts_count": 12,
+      "views": 1004,
+      "videos_count": 13,
+      "shorts_count": 13,
       "long_count": 0,
-      "uploads_90d": 12,
-      "shorts_views_90d": 1002,
+      "uploads_90d": 13,
+      "shorts_views_90d": 1004,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 83.5,
+      "avg_views_per_video": 77.2,
       "like_rate_pct": 0.9,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "SbWduDBmvaA",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "The Clock That Won't Lose A Second in 15B Years",
+      "published_at": "2026-12-19T20:14:48Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 45,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/SbWduDBmvaA/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/SbWduDBmvaA",
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_en_ryan"
+    },
+    {
       "video_id": "Mkc4j8TZk00",
       "channel_key": "imperios",
       "channel_title": "ClipNova Imperios",
       "title": "Blockbuster rechazó Netflix por 50 millones y quebró",
       "published_at": "2026-12-19T17:16:44Z",
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 57,
@@ -237,12 +256,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo duplicar tu memoria hoy?",
       "published_at": "2026-12-19T12:19:51Z",
-      "views": 119,
-      "likes": 6,
+      "views": 113,
+      "likes": 5,
       "comments": 0,
       "duration_seconds": 43,
       "format": "Short",
-      "like_rate_pct": 5.0,
+      "like_rate_pct": 4.4,
       "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
       "audit_score": 100,
@@ -256,7 +275,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 506,
+      "views": 503,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -370,7 +389,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el cielo se apagó en 1950?",
       "published_at": "2026-12-18T12:26:12Z",
-      "views": 103,
+      "views": 105,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 54,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "MIIViWOSqAc",
-      "channel_key": "explained_en",
-      "channel_title": "NovaExplained",
-      "title": "When Australia Lost A War To Birds",
-      "published_at": "2026-12-11T20:58:52Z",
-      "views": 103,
-      "likes": 1,
-      "comments": 0,
-      "duration_seconds": 54,
-      "format": "Short",
-      "like_rate_pct": 1.0,
-      "thumbnail": "https://i.ytimg.com/vi/MIIViWOSqAc/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/MIIViWOSqAc",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T19:00:45+00:00",
+    "updated_at": "2026-12-19T20:15:18+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1644.3,
+      "views_per_day": 1643.7,
       "subs_per_week": 20.2,
       "history_tail": [
         {
@@ -1151,30 +1151,30 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T19:00:45+00:00",
+          "ts": "2026-12-19T20:15:18+00:00",
           "subscribers": 34,
-          "views": 22172,
-          "videos": 68,
-          "shorts_views": 16397,
+          "views": 22166,
+          "videos": 69,
+          "shorts_views": 16390,
           "shorts_subs": 16,
           "politic_views": 2339,
           "politic_subs": 9,
-          "imperios_views": 2434,
+          "imperios_views": 2433,
           "imperios_subs": 7,
-          "explained_en_views": 1002,
+          "explained_en_views": 1004,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 655.9,
+      "avg_curiosidades_short_views": 655.6,
       "avg_politic_short_views": 143.4,
       "avg_politic_long_views": 7.3,
       "videos_over_1k": 8,
       "pending_curiosidades": 10,
       "pending_politica": 8,
       "pending_imperios": 4,
-      "pending_english": 7,
+      "pending_english": 6,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1002 v) e Imperios (2434 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2433 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1002 v) e Imperios (2434 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1004 v) e Imperios (2433 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1442,12 +1442,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The atomic clock that will not lose a single second in 15 billion years",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "How suspension bridges survive hurricane winds without collapsing",
       "format": "9:16"
     },
@@ -1461,6 +1455,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The quietest room on Earth where nobody lasts more than 45 minutes",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why you can never hear anyone scream in outer space",
       "format": "9:16"
     }
   ],
