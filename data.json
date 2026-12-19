@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T10:53:02+00:00",
+  "generated_at": "2026-12-19T12:19:47+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
     "views": 22029,
-    "videos": 64,
+    "videos": 65,
     "best_tier1_pct": 11.59,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -19,15 +19,15 @@
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
       "views": 16261,
-      "videos_count": 24,
-      "shorts_count": 24,
+      "videos_count": 25,
+      "shorts_count": 25,
       "long_count": 0,
-      "uploads_90d": 24,
+      "uploads_90d": 25,
       "shorts_views_90d": 16261,
       "watch_hours_est_365d": 0.0,
       "total_likes": 249,
       "total_comments": 0,
-      "avg_views_per_video": 677.5,
+      "avg_views_per_video": 650.4,
       "like_rate_pct": 1.53,
       "monetization": {
         "tier1_fan_funding": {
@@ -174,6 +174,25 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "C5X0IqG8F5w",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Cómo duplicar tu memoria hoy?",
+      "published_at": "2026-12-19T12:19:21Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 43,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
+      "audit_score": 100,
+      "vision_score": 84,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_lorenzo_chile"
+    },
     {
       "video_id": "wsB8auECn6g",
       "channel_key": "shorts",
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "lQ8aFaab2kc",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Qué pasa si pasas 72 horas sin dormir?",
-      "published_at": "2026-12-11T02:08:05Z",
-      "views": 1070,
-      "likes": 30,
-      "comments": 0,
-      "duration_seconds": 42,
-      "format": "Short",
-      "like_rate_pct": 2.8,
-      "thumbnail": "https://i.ytimg.com/vi/lQ8aFaab2kc/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/lQ8aFaab2kc",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T10:53:02+00:00",
+    "updated_at": "2026-12-19T12:19:47+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1151,10 +1151,10 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T10:53:02+00:00",
+          "ts": "2026-12-19T12:19:47+00:00",
           "subscribers": 33,
           "views": 22029,
-          "videos": 64,
+          "videos": 65,
           "shorts_views": 16261,
           "shorts_subs": 15,
           "politic_views": 2333,
@@ -1167,11 +1167,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 677.5,
+      "avg_curiosidades_short_views": 650.4,
       "avg_politic_short_views": 152.7,
       "avg_politic_long_views": 7.2,
       "videos_over_1k": 8,
-      "pending_curiosidades": 11,
+      "pending_curiosidades": 10,
       "pending_politica": 9,
       "pending_imperios": 6,
       "pending_english": 8,
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 678 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 650 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 678 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 650 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1364,12 +1364,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El truco mental para duplicar tu memoria hoy",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "El tesoro enterrado bajo las calles de Santiago",
       "format": "9:16"
     },
@@ -1389,6 +1383,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Laextraña conexión entre el sueño y el dinero",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El imperio que cayó por culpa de un hongo",
       "format": "9:16"
     },
     {
