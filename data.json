@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T16:49:31+00:00",
+  "generated_at": "2026-12-19T16:56:42+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22152,
+    "views": 22151,
     "videos": 67,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.88,
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16382,
+      "views": 16381,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16382,
+      "shorts_views_90d": 16381,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 257,
+      "total_likes": 256,
       "total_comments": 0,
-      "avg_views_per_video": 655.3,
-      "like_rate_pct": 1.57,
+      "avg_views_per_video": 655.2,
+      "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.69,
@@ -218,7 +218,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo duplicar tu memoria hoy?",
       "published_at": "2026-12-19T12:19:51Z",
-      "views": 109,
+      "views": 110,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 43,
@@ -237,12 +237,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 502,
-      "likes": 5,
+      "views": 500,
+      "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
       "format": "Short",
-      "like_rate_pct": 1.0,
+      "like_rate_pct": 0.8,
       "thumbnail": "https://i.ytimg.com/vi/wsB8auECn6g/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/wsB8auECn6g",
       "audit_score": 100,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T16:49:31+00:00",
+    "updated_at": "2026-12-19T16:56:42+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1642.1,
+      "views_per_day": 1642.0,
       "subs_per_week": 20.2,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T16:49:31+00:00",
+          "ts": "2026-12-19T16:56:41+00:00",
           "subscribers": 34,
-          "views": 22152,
+          "views": 22151,
           "videos": 67,
-          "shorts_views": 16382,
+          "shorts_views": 16381,
           "shorts_subs": 16,
           "politic_views": 2335,
           "politic_subs": 9,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 655.3,
+      "avg_curiosidades_short_views": 655.2,
       "avg_politic_short_views": 143.2,
       "avg_politic_long_views": 7.3,
       "videos_over_1k": 8,
