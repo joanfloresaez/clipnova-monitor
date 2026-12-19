@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T20:54:00+00:00",
+  "generated_at": "2026-12-19T21:35:45+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 22195,
+    "views": 22217,
     "videos": 69,
     "best_tier1_pct": 11.6,
     "best_tier2_pct": 0.83,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 16416,
+      "views": 16438,
       "videos_count": 25,
       "shorts_count": 25,
       "long_count": 0,
       "uploads_90d": 25,
-      "shorts_views_90d": 16416,
+      "shorts_views_90d": 16438,
       "watch_hours_est_365d": 0.0,
       "total_likes": 255,
       "total_comments": 0,
-      "avg_views_per_video": 656.6,
+      "avg_views_per_video": 657.5,
       "like_rate_pct": 1.55,
       "monetization": {
         "tier1_fan_funding": {
@@ -275,7 +275,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 503,
+      "views": 525,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T20:54:00+00:00",
+    "updated_at": "2026-12-19T21:35:45+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1646.9,
+      "views_per_day": 1649.3,
       "subs_per_week": 19.4,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T20:54:00+00:00",
+          "ts": "2026-12-19T21:35:45+00:00",
           "subscribers": 33,
-          "views": 22195,
+          "views": 22217,
           "videos": 69,
-          "shorts_views": 16416,
+          "shorts_views": 16438,
           "shorts_subs": 15,
           "politic_views": 2339,
           "politic_subs": 9,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 656.6,
+      "avg_curiosidades_short_views": 657.5,
       "avg_politic_short_views": 143.4,
       "avg_politic_long_views": 7.3,
       "videos_over_1k": 8,
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 658 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 658 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
