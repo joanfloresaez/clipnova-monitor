@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-19T01:25:39+00:00",
+  "generated_at": "2026-12-19T01:26:10+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 33,
-    "views": 21481,
-    "videos": 63,
+    "views": 21471,
+    "videos": 64,
     "best_tier1_pct": 11.59,
     "best_tier2_pct": 0.83,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 15,
-      "views": 15757,
-      "videos_count": 23,
-      "shorts_count": 23,
+      "views": 15758,
+      "videos_count": 24,
+      "shorts_count": 24,
       "long_count": 0,
-      "uploads_90d": 23,
-      "shorts_views_90d": 15757,
+      "uploads_90d": 24,
+      "shorts_views_90d": 15758,
       "watch_hours_est_365d": 0.0,
       "total_likes": 246,
       "total_comments": 0,
-      "avg_views_per_video": 685.1,
+      "avg_views_per_video": 656.6,
       "like_rate_pct": 1.56,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2321,
+      "views": 2316,
       "videos_count": 21,
       "shorts_count": 15,
       "long_count": 6,
       "uploads_90d": 21,
-      "shorts_views_90d": 2278,
+      "shorts_views_90d": 2274,
       "watch_hours_est_365d": 1.3,
       "total_likes": 42,
       "total_comments": 5,
-      "avg_views_per_video": 110.5,
+      "avg_views_per_video": 110.3,
       "like_rate_pct": 1.81,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2417,
+      "views": 2411,
       "videos_count": 8,
       "shorts_count": 8,
       "long_count": 0,
       "uploads_90d": 8,
-      "shorts_views_90d": 2417,
+      "shorts_views_90d": 2411,
       "watch_hours_est_365d": 0.0,
       "total_likes": 55,
       "total_comments": 0,
-      "avg_views_per_video": 302.1,
+      "avg_views_per_video": 301.4,
       "like_rate_pct": 2.28,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "wsB8auECn6g",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Eran momias de Atacama o un truco perfecto?",
+      "published_at": "2026-12-19T01:25:44Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 50,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/wsB8auECn6g/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/wsB8auECn6g",
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_atlas_doc"
+    },
+    {
       "video_id": "KwIWX9O-VG4",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
@@ -218,7 +237,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Sesgo de Costo Hundido: Por qué pierdes tanto dinero",
       "published_at": "2026-12-18T17:20:07Z",
-      "views": 8,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 60,
@@ -237,12 +256,12 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué los bancos centrales dividen al oro?",
       "published_at": "2026-12-18T16:00:24Z",
-      "views": 23,
+      "views": 19,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 73,
       "format": "Short",
-      "like_rate_pct": 4.3,
+      "like_rate_pct": 5.3,
       "thumbnail": "https://i.ytimg.com/vi/f9-RZqHrCq0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/f9-RZqHrCq0",
       "audit_score": 97,
@@ -275,7 +294,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el cielo se apagó en 1950?",
       "published_at": "2026-12-18T12:26:12Z",
-      "views": 98,
+      "views": 99,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 54,
@@ -674,12 +693,12 @@
       "channel_title": "Clipnova politic",
       "title": "¿Perú supera a Chile? El peligro económico oculto.",
       "published_at": "2026-12-14T23:11:32Z",
-      "views": 3,
+      "views": 2,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 217,
       "format": "16:9 Largo",
-      "like_rate_pct": 33.3,
+      "like_rate_pct": 50.0,
       "thumbnail": "https://i.ytimg.com/vi/LzoVhPdtpHk/hqdefault.jpg",
       "url": "https://youtu.be/LzoVhPdtpHk",
       "audit_score": 97,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "AhFo3Z5olYs",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "Chile y la guerra por el litio: ¿EE. UU. o China?",
-      "published_at": "2026-12-10T17:03:43Z",
-      "views": 262,
-      "likes": 2,
-      "comments": 2,
-      "duration_seconds": 91,
-      "format": "Short",
-      "like_rate_pct": 0.8,
-      "thumbnail": "https://i.ytimg.com/vi/AhFo3Z5olYs/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/AhFo3Z5olYs",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-19T01:25:39+00:00",
+    "updated_at": "2026-12-19T01:26:10+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1567.6,
+      "views_per_day": 1566.4,
       "subs_per_week": 19.4,
       "history_tail": [
         {
@@ -1151,15 +1151,15 @@
         },
         {
           "date": "2026-12-19",
-          "ts": "2026-12-19T01:25:39+00:00",
+          "ts": "2026-12-19T01:26:10+00:00",
           "subscribers": 33,
-          "views": 21481,
-          "videos": 63,
-          "shorts_views": 15757,
+          "views": 21471,
+          "videos": 64,
+          "shorts_views": 15758,
           "shorts_subs": 15,
-          "politic_views": 2321,
+          "politic_views": 2316,
           "politic_subs": 9,
-          "imperios_views": 2417,
+          "imperios_views": 2411,
           "imperios_subs": 7,
           "explained_en_views": 986,
           "explained_en_subs": 2
@@ -1167,11 +1167,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 685.1,
-      "avg_politic_short_views": 151.9,
-      "avg_politic_long_views": 7.2,
+      "avg_curiosidades_short_views": 656.6,
+      "avg_politic_short_views": 151.6,
+      "avg_politic_long_views": 7.0,
       "videos_over_1k": 8,
-      "pending_curiosidades": 12,
+      "pending_curiosidades": 11,
       "pending_politica": 9,
       "pending_imperios": 6,
       "pending_english": 8,
@@ -1218,14 +1218,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (986 v) e Imperios (2417 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (986 v) e Imperios (2411 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 685 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1263,14 +1263,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (986 v) e Imperios (2417 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (986 v) e Imperios (2411 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 685 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 657 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1364,12 +1364,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La verdad oculta detrás de las momias de Atacama",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "El truco mental para duplicar tu memoria hoy",
       "format": "9:16"
     },
@@ -1389,6 +1383,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "El error de cálculo que costó millones",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Laextraña conexión entre el sueño y el dinero",
       "format": "9:16"
     },
     {
