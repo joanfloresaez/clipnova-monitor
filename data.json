@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-20T07:22:05+00:00",
+  "generated_at": "2026-12-20T08:59:45+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22407,
+    "views": 22412,
     "videos": 71,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.89,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16619,
+      "views": 16623,
       "videos_count": 26,
       "shorts_count": 26,
       "long_count": 0,
       "uploads_90d": 26,
-      "shorts_views_90d": 16619,
+      "shorts_views_90d": 16623,
       "watch_hours_est_365d": 0.0,
       "total_likes": 257,
       "total_comments": 0,
-      "avg_views_per_video": 639.2,
+      "avg_views_per_video": 639.3,
       "like_rate_pct": 1.55,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,12 +138,12 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1007,
+      "views": 1008,
       "videos_count": 13,
       "shorts_count": 13,
       "long_count": 0,
       "uploads_90d": 13,
-      "shorts_views_90d": 1007,
+      "shorts_views_90d": 1008,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Santiago esconde un tesoro colonial bajo sus calles?",
       "published_at": "2026-12-20T01:21:46Z",
-      "views": 81,
+      "views": 86,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 45,
       "format": "Short",
-      "like_rate_pct": 2.5,
+      "like_rate_pct": 2.3,
       "thumbnail": "https://i.ytimg.com/vi/RviZrifbAI4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RviZrifbAI4",
       "audit_score": 100,
@@ -218,7 +218,7 @@
       "channel_title": "NovaExplained",
       "title": "The Clock That Won't Lose A Second in 15B Years",
       "published_at": "2026-12-19T20:15:21Z",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -313,7 +313,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 571,
+      "views": 570,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-20T07:22:05+00:00",
+    "updated_at": "2026-12-20T08:59:45+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1503.4,
+      "views_per_day": 1503.9,
       "subs_per_week": 18.2,
       "history_tail": [
         {
@@ -1151,23 +1151,23 @@
         },
         {
           "date": "2026-12-20",
-          "ts": "2026-12-20T07:22:05+00:00",
+          "ts": "2026-12-20T08:59:45+00:00",
           "subscribers": 34,
-          "views": 22407,
+          "views": 22412,
           "videos": 71,
-          "shorts_views": 16619,
+          "shorts_views": 16623,
           "shorts_subs": 16,
           "politic_views": 2342,
           "politic_subs": 9,
           "imperios_views": 2439,
           "imperios_subs": 7,
-          "explained_en_views": 1007,
+          "explained_en_views": 1008,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 639.2,
+      "avg_curiosidades_short_views": 639.3,
       "avg_politic_short_views": 143.6,
       "avg_politic_long_views": 6.4,
       "videos_over_1k": 8,
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1007 v) e Imperios (2439 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1008 v) e Imperios (2439 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1007 v) e Imperios (2439 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1008 v) e Imperios (2439 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
