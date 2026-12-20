@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-20T12:18:31+00:00",
+  "generated_at": "2026-12-20T13:15:22+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22443,
+    "views": 22455,
     "videos": 72,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.89,
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16653,
+      "views": 16665,
       "videos_count": 27,
       "shorts_count": 27,
       "long_count": 0,
       "uploads_90d": 27,
-      "shorts_views_90d": 16653,
+      "shorts_views_90d": 16665,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 257,
+      "total_likes": 258,
       "total_comments": 0,
-      "avg_views_per_video": 616.8,
-      "like_rate_pct": 1.54,
+      "avg_views_per_video": 617.2,
+      "like_rate_pct": 1.55,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.69,
@@ -179,13 +179,13 @@
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el tiempo vuela tan rápido hoy?",
-      "published_at": "2026-12-20T12:18:05Z",
-      "views": 0,
-      "likes": 0,
+      "published_at": "2026-12-20T12:18:35Z",
+      "views": 12,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 8.3,
       "thumbnail": "https://i.ytimg.com/vi/cOx9ecYRRuI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/cOx9ecYRRuI",
       "audit_score": 100,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-20T12:18:31+00:00",
+    "updated_at": "2026-12-20T13:15:22+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1507.0,
+      "views_per_day": 1508.2,
       "subs_per_week": 18.2,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-20",
-          "ts": "2026-12-20T12:18:31+00:00",
+          "ts": "2026-12-20T13:15:22+00:00",
           "subscribers": 34,
-          "views": 22443,
+          "views": 22455,
           "videos": 72,
-          "shorts_views": 16653,
+          "shorts_views": 16665,
           "shorts_subs": 16,
           "politic_views": 2342,
           "politic_subs": 9,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 616.8,
+      "avg_curiosidades_short_views": 617.2,
       "avg_politic_short_views": 143.6,
       "avg_politic_long_views": 6.4,
       "videos_over_1k": 8,
