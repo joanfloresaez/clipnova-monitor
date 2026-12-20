@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-20T17:20:49+00:00",
+  "generated_at": "2026-12-20T17:39:04+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22573,
-    "videos": 74,
+    "views": 22575,
+    "videos": 75,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.89,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16778,
+      "views": 16781,
       "videos_count": 27,
       "shorts_count": 27,
       "long_count": 0,
       "uploads_90d": 27,
-      "shorts_views_90d": 16778,
+      "shorts_views_90d": 16781,
       "watch_hours_est_365d": 0.0,
       "total_likes": 259,
       "total_comments": 0,
-      "avg_views_per_video": 621.4,
+      "avg_views_per_video": 621.5,
       "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
       "views": 2440,
-      "videos_count": 9,
-      "shorts_count": 9,
+      "videos_count": 10,
+      "shorts_count": 10,
       "long_count": 0,
-      "uploads_90d": 9,
+      "uploads_90d": 10,
       "shorts_views_90d": 2440,
       "watch_hours_est_365d": 0.0,
       "total_likes": 58,
       "total_comments": 0,
-      "avg_views_per_video": 271.1,
+      "avg_views_per_video": 244.0,
       "like_rate_pct": 2.38,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1011,
+      "views": 1010,
       "videos_count": 14,
       "shorts_count": 14,
       "long_count": 0,
       "uploads_90d": 14,
-      "shorts_views_90d": 1011,
+      "shorts_views_90d": 1010,
       "watch_hours_est_365d": 0.0,
       "total_likes": 9,
       "total_comments": 0,
-      "avg_views_per_video": 72.2,
+      "avg_views_per_video": 72.1,
       "like_rate_pct": 0.89,
       "monetization": {
         "tier1_fan_funding": {
@@ -174,6 +174,25 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "uoZlbRTc8j4",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "¡74.000 millones perdidos! El engaño de Enron",
+      "published_at": "2026-12-20T17:38:34Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 68,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/uoZlbRTc8j4/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/uoZlbRTc8j4",
+      "audit_score": 100,
+      "vision_score": 88,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_cronos_epic"
+    },
     {
       "video_id": "HBWAynrt_MM",
       "channel_key": "politics",
@@ -332,7 +351,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Carrots Weren't Always Orange",
       "published_at": "2026-12-19T14:13:18Z",
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 47,
@@ -351,12 +370,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo duplicar tu memoria hoy?",
       "published_at": "2026-12-19T12:19:51Z",
-      "views": 196,
+      "views": 199,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 43,
       "format": "Short",
-      "like_rate_pct": 2.6,
+      "like_rate_pct": 2.5,
       "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
       "audit_score": 100,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "xwi75YgBATI",
-      "channel_key": "explained_en",
-      "channel_title": "NovaExplained",
-      "title": "What Happens To Your Brain After 72 Hours?",
-      "published_at": "2026-12-12T20:50:51Z",
-      "views": 27,
-      "likes": 2,
-      "comments": 0,
-      "duration_seconds": 48,
-      "format": "Short",
-      "like_rate_pct": 7.4,
-      "thumbnail": "https://i.ytimg.com/vi/xwi75YgBATI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/xwi75YgBATI",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-20T17:20:49+00:00",
+    "updated_at": "2026-12-20T17:39:04+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1520.0,
+      "views_per_day": 1520.2,
       "subs_per_week": 18.2,
       "history_tail": [
         {
@@ -1151,29 +1151,29 @@
         },
         {
           "date": "2026-12-20",
-          "ts": "2026-12-20T17:20:49+00:00",
+          "ts": "2026-12-20T17:39:04+00:00",
           "subscribers": 34,
-          "views": 22573,
-          "videos": 74,
-          "shorts_views": 16778,
+          "views": 22575,
+          "videos": 75,
+          "shorts_views": 16781,
           "shorts_subs": 16,
           "politic_views": 2344,
           "politic_subs": 9,
           "imperios_views": 2440,
           "imperios_subs": 7,
-          "explained_en_views": 1011,
+          "explained_en_views": 1010,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 621.4,
+      "avg_curiosidades_short_views": 621.5,
       "avg_politic_short_views": 135.2,
       "avg_politic_long_views": 6.6,
       "videos_over_1k": 8,
       "pending_curiosidades": 8,
       "pending_politica": 5,
-      "pending_imperios": 4,
+      "pending_imperios": 3,
       "pending_english": 5,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
@@ -1218,14 +1218,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1011 v) e Imperios (2440 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1010 v) e Imperios (2440 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 621 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 622 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1263,14 +1263,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1011 v) e Imperios (2440 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1010 v) e Imperios (2440 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 621 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 622 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1414,12 +1414,6 @@
       "channel_key": "politics",
       "topic": "Robots humanoides con IA en fábricas reales: Tesla, Figure y China en la carrera por la automatización",
       "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
-      "topic": "Enron: el fraude contable más grande de la historia que hundió a Wall Street",
-      "format": "16:9"
     },
     {
       "channel": "ClipNova Imperios",
