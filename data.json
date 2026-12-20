@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-20T15:02:49+00:00",
+  "generated_at": "2026-12-20T15:54:43+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22532,
-    "videos": 73,
+    "views": 22554,
+    "videos": 74,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.89,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16740,
+      "views": 16761,
       "videos_count": 27,
       "shorts_count": 27,
       "long_count": 0,
       "uploads_90d": 27,
-      "shorts_views_90d": 16740,
+      "shorts_views_90d": 16761,
       "watch_hours_est_365d": 0.0,
       "total_likes": 258,
       "total_comments": 0,
-      "avg_views_per_video": 620.0,
+      "avg_views_per_video": 620.8,
       "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2342,
-      "videos_count": 23,
-      "shorts_count": 16,
+      "views": 2343,
+      "videos_count": 24,
+      "shorts_count": 17,
       "long_count": 7,
-      "uploads_90d": 23,
+      "uploads_90d": 24,
       "shorts_views_90d": 2297,
-      "watch_hours_est_365d": 1.4,
+      "watch_hours_est_365d": 1.5,
       "total_likes": 42,
       "total_comments": 5,
-      "avg_views_per_video": 101.8,
+      "avg_views_per_video": 97.6,
       "like_rate_pct": 1.79,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "HBWAynrt_MM",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "¿Por qué la industria alemana pierde competitividad?",
+      "published_at": "2026-12-20T15:54:15Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 59,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/HBWAynrt_MM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/HBWAynrt_MM",
+      "audit_score": 97,
+      "vision_score": null,
+      "visual_engine": "politic_cinema",
+      "voice": "hf_lorenzo_chile"
+    },
+    {
       "video_id": "ngVFTWoz9F4",
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
@@ -199,12 +218,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el tiempo vuela tan rápido hoy?",
       "published_at": "2026-12-20T12:18:35Z",
-      "views": 73,
+      "views": 95,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
-      "like_rate_pct": 1.4,
+      "like_rate_pct": 1.1,
       "thumbnail": "https://i.ytimg.com/vi/cOx9ecYRRuI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/cOx9ecYRRuI",
       "audit_score": 100,
@@ -218,12 +237,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Santiago esconde un tesoro colonial bajo sus calles?",
       "published_at": "2026-12-20T01:21:46Z",
-      "views": 109,
+      "views": 107,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 45,
       "format": "Short",
-      "like_rate_pct": 1.8,
+      "like_rate_pct": 1.9,
       "thumbnail": "https://i.ytimg.com/vi/RviZrifbAI4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RviZrifbAI4",
       "audit_score": 100,
@@ -237,7 +256,7 @@
       "channel_title": "Clipnova politic",
       "title": "EE. UU. supera los 40 billones en deuda: ¿impacto",
       "published_at": "2026-12-19T22:31:37Z",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 280,
@@ -351,7 +370,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Eran momias de Atacama o un truco perfecto?",
       "published_at": "2026-12-19T01:26:15Z",
-      "views": 578,
+      "views": 579,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 50,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "6S0RCy267V0",
-      "channel_key": "imperios",
-      "channel_title": "ClipNova Imperios",
-      "title": "¿Te manipulan fácil? Así funciona el pie en la puerta",
-      "published_at": "2026-12-12T17:46:01Z",
-      "views": 159,
-      "likes": 1,
-      "comments": 0,
-      "duration_seconds": 41,
-      "format": "Short",
-      "like_rate_pct": 0.6,
-      "thumbnail": "https://i.ytimg.com/vi/6S0RCy267V0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/6S0RCy267V0",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-20T15:02:49+00:00",
+    "updated_at": "2026-12-20T15:54:43+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1515.9,
+      "views_per_day": 1518.1,
       "subs_per_week": 18.2,
       "history_tail": [
         {
@@ -1151,13 +1151,13 @@
         },
         {
           "date": "2026-12-20",
-          "ts": "2026-12-20T15:02:49+00:00",
+          "ts": "2026-12-20T15:54:43+00:00",
           "subscribers": 34,
-          "views": 22532,
-          "videos": 73,
-          "shorts_views": 16740,
+          "views": 22554,
+          "videos": 74,
+          "shorts_views": 16761,
           "shorts_subs": 16,
-          "politic_views": 2342,
+          "politic_views": 2343,
           "politic_subs": 9,
           "imperios_views": 2440,
           "imperios_subs": 7,
@@ -1167,12 +1167,12 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 620.0,
-      "avg_politic_short_views": 143.6,
-      "avg_politic_long_views": 6.4,
+      "avg_curiosidades_short_views": 620.8,
+      "avg_politic_short_views": 135.1,
+      "avg_politic_long_views": 6.6,
       "videos_over_1k": 8,
       "pending_curiosidades": 8,
-      "pending_politica": 6,
+      "pending_politica": 5,
       "pending_imperios": 4,
       "pending_english": 5,
       "top_video_title": "¡Robaron Londres con un queso!",
@@ -1211,7 +1211,7 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (144 vs 6 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (135 vs 7 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 620 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 621 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1256,7 +1256,7 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (144 vs 6 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (135 vs 7 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 620 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 621 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1394,12 +1394,6 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Europa en encrucijada energética: por qué las fábricas alemanas pierden competitividad global",
-      "format": "9:16"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
       "topic": "Estrecho de Taiwán: por qué una crisis allí paralizaría el 90% de los microchips del planeta",
       "format": "9:16"
     },
@@ -1414,6 +1408,12 @@
       "channel_key": "politics",
       "topic": "La guerra energética de la IA: por qué Microsoft, Google y Amazon buscan energía nuclear para sus modelos",
       "format": "16:9"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "Robots humanoides con IA en fábricas reales: Tesla, Figure y China en la carrera por la automatización",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
