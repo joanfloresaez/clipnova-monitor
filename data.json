@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-20T22:36:08+00:00",
+  "generated_at": "2026-12-20T23:02:10+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22696,
+    "views": 22698,
     "videos": 77,
     "best_tier1_pct": 11.69,
     "best_tier2_pct": 0.89,
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2442,
+      "views": 2444,
       "videos_count": 10,
       "shorts_count": 10,
       "long_count": 0,
       "uploads_90d": 10,
-      "shorts_views_90d": 2442,
+      "shorts_views_90d": 2444,
       "watch_hours_est_365d": 0.0,
       "total_likes": 58,
       "total_comments": 0,
-      "avg_views_per_video": 244.2,
-      "like_rate_pct": 2.38,
+      "avg_views_per_video": 244.4,
+      "like_rate_pct": 2.37,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.67,
@@ -179,7 +179,7 @@
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "¿Por qué las tecnológicas buscan energía nuclear?",
-      "published_at": "2026-12-20T22:35:38Z",
+      "published_at": "2026-12-20T22:36:12Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -351,12 +351,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Blockbuster rechazó Netflix por 50 millones y quebró",
       "published_at": "2026-12-19T17:16:44Z",
-      "views": 8,
+      "views": 10,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 57,
       "format": "Short",
-      "like_rate_pct": 12.5,
+      "like_rate_pct": 10.0,
       "thumbnail": "https://i.ytimg.com/vi/Mkc4j8TZk00/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Mkc4j8TZk00",
       "audit_score": 100,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-20T22:36:08+00:00",
+    "updated_at": "2026-12-20T23:02:10+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1532.3,
+      "views_per_day": 1532.5,
       "subs_per_week": 18.2,
       "history_tail": [
         {
@@ -1151,15 +1151,15 @@
         },
         {
           "date": "2026-12-20",
-          "ts": "2026-12-20T22:36:08+00:00",
+          "ts": "2026-12-20T23:02:10+00:00",
           "subscribers": 34,
-          "views": 22696,
+          "views": 22698,
           "videos": 77,
           "shorts_views": 16878,
           "shorts_subs": 16,
           "politic_views": 2358,
           "politic_subs": 9,
-          "imperios_views": 2442,
+          "imperios_views": 2444,
           "imperios_subs": 7,
           "explained_en_views": 1018,
           "explained_en_subs": 2
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1018 v) e Imperios (2442 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1018 v) e Imperios (2444 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1018 v) e Imperios (2442 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1018 v) e Imperios (2444 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
