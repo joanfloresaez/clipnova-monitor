@@ -1,14 +1,14 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-20T01:21:29+00:00",
+  "generated_at": "2026-12-20T01:21:38+00:00",
   "timezone": "America/Santiago",
   "totals": {
-    "subscribers": 34,
+    "subscribers": 33,
     "views": 22242,
     "videos": 71,
-    "best_tier1_pct": 11.69,
-    "best_tier2_pct": 0.88,
+    "best_tier1_pct": 11.6,
+    "best_tier2_pct": 0.83,
     "daily_quota": 7
   },
   "channels": [
@@ -17,7 +17,7 @@
       "connected": true,
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
-      "subscribers": 16,
+      "subscribers": 15,
       "views": 16460,
       "videos_count": 26,
       "shorts_count": 26,
@@ -31,8 +31,8 @@
       "like_rate_pct": 1.55,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 11.69,
-          "subs_pct": 3.2,
+          "overall_pct": 11.6,
+          "subs_pct": 3.0,
           "subs_target": 500,
           "shorts_pct": 0.55,
           "shorts_target": 3000000,
@@ -42,8 +42,8 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 0.88,
-          "subs_pct": 1.6,
+          "overall_pct": 0.83,
+          "subs_pct": 1.5,
           "subs_target": 1000,
           "shorts_pct": 0.16,
           "shorts_target": 10000000,
@@ -183,15 +183,15 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration_seconds": 0,
+      "duration_seconds": 45,
       "format": "Short",
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/RviZrifbAI4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RviZrifbAI4",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_alex_tension"
     },
     {
       "video_id": "zz4upDlhrGA",
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-20T01:21:29+00:00",
+    "updated_at": "2026-12-20T01:21:38+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1136,7 +1136,7 @@
     "velocity": {
       "days_tracked": 2,
       "views_per_day": 1486.9,
-      "subs_per_week": 18.2,
+      "subs_per_week": 17.5,
       "history_tail": [
         {
           "date": "2026-12-10",
@@ -1151,12 +1151,12 @@
         },
         {
           "date": "2026-12-20",
-          "ts": "2026-12-20T01:21:29+00:00",
-          "subscribers": 34,
+          "ts": "2026-12-20T01:21:38+00:00",
+          "subscribers": 33,
           "views": 22242,
           "videos": 71,
           "shorts_views": 16460,
-          "shorts_subs": 16,
+          "shorts_subs": 15,
           "politic_views": 2340,
           "politic_subs": 9,
           "imperios_views": 2436,
@@ -1171,7 +1171,7 @@
       "avg_politic_short_views": 143.4,
       "avg_politic_long_views": 6.4,
       "videos_over_1k": 8,
-      "pending_curiosidades": 10,
+      "pending_curiosidades": 9,
       "pending_politica": 6,
       "pending_imperios": 4,
       "pending_english": 6,
@@ -1364,12 +1364,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El tesoro enterrado bajo las calles de Santiago",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué el tiempo pasa más rápido ahora",
       "format": "9:16"
     },
@@ -1389,6 +1383,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "El imperio que cayó por culpa de un hongo",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Lo que nadie te dice sobre el universo profundo",
       "format": "9:16"
     },
     {
