@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T01:51:50+00:00",
+  "generated_at": "2026-12-21T02:09:44+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22803,
+    "views": 22815,
     "videos": 78,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16974,
+      "views": 16982,
       "videos_count": 28,
       "shorts_count": 28,
       "long_count": 0,
       "uploads_90d": 28,
-      "shorts_views_90d": 16974,
+      "shorts_views_90d": 16982,
       "watch_hours_est_365d": 0.0,
       "total_likes": 260,
       "total_comments": 0,
-      "avg_views_per_video": 606.2,
+      "avg_views_per_video": 606.5,
       "like_rate_pct": 1.53,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2364,
+      "views": 2365,
       "videos_count": 25,
       "shorts_count": 17,
       "long_count": 8,
       "uploads_90d": 25,
-      "shorts_views_90d": 2306,
+      "shorts_views_90d": 2308,
       "watch_hours_est_365d": 1.8,
       "total_likes": 42,
       "total_comments": 5,
@@ -82,12 +82,12 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 0.48,
+          "overall_pct": 0.47,
           "subs_pct": 0.9,
           "subs_target": 1000,
           "shorts_pct": 0.02,
           "shorts_target": 10000000,
-          "hours_pct": 0.05,
+          "hours_pct": 0.04,
           "hours_target": 4000
         }
       }
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1021,
+      "views": 1024,
       "videos_count": 15,
       "shorts_count": 15,
       "long_count": 0,
       "uploads_90d": 15,
-      "shorts_views_90d": 1021,
+      "shorts_views_90d": 1024,
       "watch_hours_est_365d": 0.0,
       "total_likes": 10,
       "total_comments": 0,
-      "avg_views_per_video": 68.1,
+      "avg_views_per_video": 68.3,
       "like_rate_pct": 0.98,
       "monetization": {
         "tier1_fan_funding": {
@@ -188,10 +188,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/SoASVNFMUdo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/SoASVNFMUdo",
-      "audit_score": 100,
-      "vision_score": 89,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_jorge_tiktok"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "grv5c6QRlGc",
@@ -256,7 +256,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué la industria alemana pierde competitividad?",
       "published_at": "2026-12-20T15:54:43Z",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 59,
@@ -294,7 +294,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el tiempo vuela tan rápido hoy?",
       "published_at": "2026-12-20T12:18:35Z",
-      "views": 262,
+      "views": 270,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 38,
@@ -332,7 +332,7 @@
       "channel_title": "Clipnova politic",
       "title": "EE. UU. supera los 40 billones en deuda: ¿impacto",
       "published_at": "2026-12-19T22:31:37Z",
-      "views": 9,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 280,
@@ -351,7 +351,7 @@
       "channel_title": "NovaExplained",
       "title": "The Clock That Won't Lose A Second in 15B Years",
       "published_at": "2026-12-19T20:15:21Z",
-      "views": 12,
+      "views": 15,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T01:51:50+00:00",
+    "updated_at": "2026-12-21T02:09:44+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1402.7,
+      "views_per_day": 1403.8,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,27 +1151,27 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T01:51:50+00:00",
+          "ts": "2026-12-21T02:09:44+00:00",
           "subscribers": 34,
-          "views": 22803,
+          "views": 22815,
           "videos": 78,
-          "shorts_views": 16974,
+          "shorts_views": 16982,
           "shorts_subs": 16,
-          "politic_views": 2364,
+          "politic_views": 2365,
           "politic_subs": 9,
           "imperios_views": 2444,
           "imperios_subs": 7,
-          "explained_en_views": 1021,
+          "explained_en_views": 1024,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 606.2,
-      "avg_politic_short_views": 135.6,
-      "avg_politic_long_views": 7.2,
+      "avg_curiosidades_short_views": 606.5,
+      "avg_politic_short_views": 135.8,
+      "avg_politic_long_views": 7.1,
       "videos_over_1k": 8,
-      "pending_curiosidades": 7,
+      "pending_curiosidades": 8,
       "pending_politica": 4,
       "pending_imperios": 3,
       "pending_english": 4,
@@ -1218,7 +1218,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1021 v) e Imperios (2444 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1024 v) e Imperios (2444 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1263,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1021 v) e Imperios (2444 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1024 v) e Imperios (2444 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1364,6 +1364,12 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
+      "topic": "El error de cálculo que costó millones",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
       "topic": "Laextraña conexión entre el sueño y el dinero",
       "format": "9:16"
     },
@@ -1383,12 +1389,6 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "El secreto mejor guardado de la historia chilena",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
-      "topic": "La tecnología antigua que la ciencia no explica",
       "format": "9:16"
     },
     {
