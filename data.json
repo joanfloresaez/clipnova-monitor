@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T13:29:23+00:00",
+  "generated_at": "2026-12-21T14:33:09+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22986,
-    "videos": 79,
+    "views": 22991,
+    "videos": 80,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
     "daily_quota": 7
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 17141,
+      "views": 17146,
       "videos_count": 29,
       "shorts_count": 29,
       "long_count": 0,
       "uploads_90d": 29,
-      "shorts_views_90d": 17141,
+      "shorts_views_90d": 17146,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 263,
+      "total_likes": 264,
       "total_comments": 0,
-      "avg_views_per_video": 591.1,
-      "like_rate_pct": 1.53,
+      "avg_views_per_video": 591.2,
+      "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.7,
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
       "views": 1028,
-      "videos_count": 15,
-      "shorts_count": 15,
+      "videos_count": 16,
+      "shorts_count": 16,
       "long_count": 0,
-      "uploads_90d": 15,
+      "uploads_90d": 16,
       "shorts_views_90d": 1028,
       "watch_hours_est_365d": 0.0,
       "total_likes": 10,
       "total_comments": 0,
-      "avg_views_per_video": 68.5,
+      "avg_views_per_video": 64.2,
       "like_rate_pct": 0.97,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "Tmzeo85LKzU",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Are Airplane Seats Always Blue?",
+      "published_at": "2026-12-21T14:33:04Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 51,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/Tmzeo85LKzU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Tmzeo85LKzU",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_en_andrew"
+    },
+    {
       "video_id": "QmOYqdFHUgM",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
@@ -199,7 +218,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Un error de cálculo destruyó una sonda espacial?",
       "published_at": "2026-12-21T01:51:21Z",
-      "views": 119,
+      "views": 120,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 42,
@@ -314,11 +333,11 @@
       "title": "¿Por qué el tiempo vuela tan rápido hoy?",
       "published_at": "2026-12-20T12:18:35Z",
       "views": 298,
-      "likes": 3,
+      "likes": 4,
       "comments": 0,
       "duration_seconds": 38,
       "format": "Short",
-      "like_rate_pct": 1.0,
+      "like_rate_pct": 1.3,
       "thumbnail": "https://i.ytimg.com/vi/cOx9ecYRRuI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/cOx9ecYRRuI",
       "audit_score": null,
@@ -332,12 +351,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Santiago esconde un tesoro colonial bajo sus calles?",
       "published_at": "2026-12-20T01:21:46Z",
-      "views": 146,
+      "views": 150,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 45,
       "format": "Short",
-      "like_rate_pct": 2.1,
+      "like_rate_pct": 2.0,
       "thumbnail": "https://i.ytimg.com/vi/RviZrifbAI4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RviZrifbAI4",
       "audit_score": null,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "MWJsO70ijgg",
-      "channel_key": "imperios",
-      "channel_title": "ClipNova Imperios",
-      "title": "Jefes Tóxicos: 3 Señales del Perfil Manipulador",
-      "published_at": "2026-12-13T17:45:52Z",
-      "views": 75,
-      "likes": 3,
-      "comments": 0,
-      "duration_seconds": 50,
-      "format": "Short",
-      "like_rate_pct": 4.0,
-      "thumbnail": "https://i.ytimg.com/vi/MWJsO70ijgg/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/MWJsO70ijgg",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T13:29:23+00:00",
+    "updated_at": "2026-12-21T14:33:09+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1419.4,
+      "views_per_day": 1419.8,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T13:29:23+00:00",
+          "ts": "2026-12-21T14:33:09+00:00",
           "subscribers": 34,
-          "views": 22986,
-          "videos": 79,
-          "shorts_views": 17141,
+          "views": 22991,
+          "videos": 80,
+          "shorts_views": 17146,
           "shorts_subs": 16,
           "politic_views": 2368,
           "politic_subs": 9,
@@ -1167,14 +1167,14 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 591.1,
+      "avg_curiosidades_short_views": 591.2,
       "avg_politic_short_views": 135.9,
       "avg_politic_long_views": 7.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 20,
       "pending_politica": 14,
       "pending_imperios": 14,
-      "pending_english": 21,
+      "pending_english": 20,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1443,12 +1443,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why airplane seats are almost always painted blue",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "Why elevators have mirrors inside almost every tall building",
       "format": "9:16"
     },
@@ -1462,6 +1456,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "Why fast food logos are almost always red and yellow",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why microwave doors have a black dotted metal mesh inside the glass",
       "format": "9:16"
     }
   ],
