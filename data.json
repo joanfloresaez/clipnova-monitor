@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T12:40:43+00:00",
+  "generated_at": "2026-12-21T12:42:38+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22988,
+    "views": 22986,
     "videos": 79,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1030,
+      "views": 1028,
       "videos_count": 15,
       "shorts_count": 15,
       "long_count": 0,
       "uploads_90d": 15,
-      "shorts_views_90d": 1030,
+      "shorts_views_90d": 1028,
       "watch_hours_est_365d": 0.0,
       "total_likes": 10,
       "total_comments": 0,
-      "avg_views_per_video": 68.7,
+      "avg_views_per_video": 68.5,
       "like_rate_pct": 0.97,
       "monetization": {
         "tier1_fan_funding": {
@@ -560,7 +560,7 @@
       "channel_title": "NovaExplained",
       "title": "The 100KG Gold Coin Heist in 4 Minutes",
       "published_at": "2026-12-18T14:32:08Z",
-      "views": 34,
+      "views": 32,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 50,
@@ -1126,16 +1126,16 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T12:40:43+00:00",
+    "updated_at": "2026-12-21T12:42:38+00:00",
     "phase": {
       "id": "fase_1_traccion",
-      "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
+      "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
       "budget_now": "$0 USD/mes (100% gratis en nube 4 canales)",
       "next_milestone": "Primer hito: 100 suscriptores y 50.000 vistas/mes"
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1419.5,
+      "views_per_day": 1419.4,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,9 +1151,9 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T12:40:43+00:00",
+          "ts": "2026-12-21T12:42:38+00:00",
           "subscribers": 34,
-          "views": 22988,
+          "views": 22986,
           "videos": 79,
           "shorts_views": 17141,
           "shorts_subs": 16,
@@ -1161,7 +1161,7 @@
           "politic_subs": 9,
           "imperios_views": 2449,
           "imperios_subs": 7,
-          "explained_en_views": 1030,
+          "explained_en_views": 1028,
           "explained_en_subs": 2
         }
       ]
@@ -1172,13 +1172,14 @@
       "avg_politic_long_views": 7.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 20,
-      "pending_politica": 12,
+      "pending_politica": 14,
       "pending_imperios": 14,
       "pending_english": 21,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
     "applied_upgrades": [
+      "Optimización Semanal v8.3: Radar IA viral en vivo (modelos nuevos Helium/GPT-6.3/DeepSeek-V4.1), fuentes limpias SOLO en Política/Geopolítica, Shorts calibrados a 45-50s y foco ganadores Imperios/NovaExplained",
       "Blindaje Anti-Repetición Permanente v8.1: historial inmutable en Git + chequeo título/descripción YouTube + filtro conceptual y semántico IA",
       "Clipnova Politic v8.0: 50% Geopolítica/Economía Mundial + 50% Avance IA intercalado diario, Dossiers 4-5 min, Portada con foto REAL (cajas negro/rojo/amarillo) y Bienvenida Opción 1",
       "Cierres CTA Híbridos v7.6 con avatar oficial + Me Gusta / Comparte / Suscríbete (9:16 y 16:9) y Shorts 52–56s",
@@ -1218,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1030 v) e Imperios (2449 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1028 v) e Imperios (2449 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1263,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1030 v) e Imperios (2449 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1028 v) e Imperios (2449 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1400,67 +1401,67 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "La ruta del litio en Argentina: el rol clave de lithium américa y la tensión geopolítica con Europa",
-      "format": "9:16"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
-      "topic": "La dependencia energética de Alemania: por qué el gas natural licuado de Estados Unidos encarece la industria europea",
+      "topic": "Google Gemini Helium vs Gemini 4 Hydrogen: por qué ahorra 40% de tokens y duplica la velocidad en agentes",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "El impacto de DeepSeek en el mercado global: cómo los modelos de bajo costo desafían la hegemonía de Silicon Valley",
+      "topic": "Canal de Panamá bajo presión: la disputa logística entre Estados Unidos y China por el comercio marítimo",
+      "format": "9:16"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "OpenAI GPT-6.3 Astra: cómo funcionan sus agentes autónomos de 24 horas y su precio de US$40 por millón",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "WeWork: el colapso millonario de Adam Neumann y cómo evaporó 47.000 millones en oficinas",
+      "topic": "Efecto Dunning-Kruger: por qué las personas que menos saben hablan con mayor seguridad",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "El sesgo de confirmación: la trampa mental por la que ignoras las señales de quiebra financiera",
+      "topic": "Efecto Zeigarnik: por qué tu mente no puede olvidar a alguien que te dejó una historia sin cerrar",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "El ocaso del imperio otomano: cómo la deuda externa y la pérdida de rutas comerciales destruyeron una superpotencia",
+      "topic": "Efecto Pratfall: por qué cometer un pequeño error a propósito hace que confíen más en ti",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Wirecard: el mayor escándalo de fraude corporativo que sacudió los cimientos de la bolsa alemana",
+      "topic": "Wirecard: el escándalo contable de 1.900 millones que sacudió la bolsa alemana",
       "format": "16:9"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why deep-sea hydrothermal vents defy all known laws of marine biology",
+      "topic": "Why airplane seats are almost always painted blue",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "How structural engineers protect skyscrapers from catastrophic wind resonance",
+      "topic": "Why elevators have mirrors inside almost every tall building",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The atomic isotope experiment that redefined our measurement of time",
+      "topic": "The real reason jeans have that tiny pocket above the main pocket",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why historic European maps depicted mythical sea monsters in the oceans",
+      "topic": "Why fast food logos are almost always red and yellow",
       "format": "9:16"
     }
   ],
