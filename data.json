@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T20:25:18+00:00",
+  "generated_at": "2026-12-21T21:00:35+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 23165,
+    "views": 23220,
     "videos": 83,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -18,12 +18,12 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 17157,
+      "views": 17155,
       "videos_count": 29,
       "shorts_count": 29,
       "long_count": 0,
       "uploads_90d": 29,
-      "shorts_views_90d": 17157,
+      "shorts_views_90d": 17155,
       "watch_hours_est_365d": 0.0,
       "total_likes": 264,
       "total_comments": 0,
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1185,
+      "views": 1242,
       "videos_count": 17,
       "shorts_count": 17,
       "long_count": 0,
       "uploads_90d": 17,
-      "shorts_views_90d": 1185,
+      "shorts_views_90d": 1242,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 12,
+      "total_likes": 13,
       "total_comments": 0,
-      "avg_views_per_video": 69.7,
-      "like_rate_pct": 1.01,
+      "avg_views_per_video": 73.1,
+      "like_rate_pct": 1.05,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.2,
@@ -179,13 +179,13 @@
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
       "title": "Why Are There ALWAYS Mirrors in Elevators?",
-      "published_at": "2026-12-21T20:24:48Z",
-      "views": 0,
-      "likes": 0,
+      "published_at": "2026-12-21T20:25:21Z",
+      "views": 57,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 52,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 1.8,
       "thumbnail": "https://i.ytimg.com/vi/tOl-betKTqE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/tOl-betKTqE",
       "audit_score": 100,
@@ -256,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué dice el misterioso Manuscrito Voynich?",
       "published_at": "2026-12-21T12:34:04Z",
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 40,
@@ -408,7 +408,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Santiago esconde un tesoro colonial bajo sus calles?",
       "published_at": "2026-12-20T01:21:46Z",
-      "views": 152,
+      "views": 151,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 45,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T20:25:18+00:00",
+    "updated_at": "2026-12-21T21:00:35+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1435.6,
+      "views_per_day": 1440.6,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,17 +1151,17 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T20:25:18+00:00",
+          "ts": "2026-12-21T21:00:35+00:00",
           "subscribers": 34,
-          "views": 23165,
+          "views": 23220,
           "videos": 83,
-          "shorts_views": 17157,
+          "shorts_views": 17155,
           "shorts_subs": 16,
           "politic_views": 2372,
           "politic_subs": 9,
           "imperios_views": 2451,
           "imperios_subs": 7,
-          "explained_en_views": 1185,
+          "explained_en_views": 1242,
           "explained_en_subs": 2
         }
       ]
@@ -1219,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1185 v) e Imperios (2451 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1242 v) e Imperios (2451 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1264,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1185 v) e Imperios (2451 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1242 v) e Imperios (2451 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
