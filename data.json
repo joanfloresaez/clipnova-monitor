@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T19:13:47+00:00",
+  "generated_at": "2026-12-21T20:25:18+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 23161,
-    "videos": 82,
+    "views": 23165,
+    "videos": 83,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 17152,
+      "views": 17157,
       "videos_count": 29,
       "shorts_count": 29,
       "long_count": 0,
       "uploads_90d": 29,
-      "shorts_views_90d": 17152,
+      "shorts_views_90d": 17157,
       "watch_hours_est_365d": 0.0,
       "total_likes": 264,
       "total_comments": 0,
-      "avg_views_per_video": 591.4,
+      "avg_views_per_video": 591.6,
       "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1186,
-      "videos_count": 16,
-      "shorts_count": 16,
+      "views": 1185,
+      "videos_count": 17,
+      "shorts_count": 17,
       "long_count": 0,
-      "uploads_90d": 16,
-      "shorts_views_90d": 1186,
+      "uploads_90d": 17,
+      "shorts_views_90d": 1185,
       "watch_hours_est_365d": 0.0,
       "total_likes": 12,
       "total_comments": 0,
-      "avg_views_per_video": 74.1,
+      "avg_views_per_video": 69.7,
       "like_rate_pct": 1.01,
       "monetization": {
         "tier1_fan_funding": {
@@ -174,6 +174,25 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "tOl-betKTqE",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Are There ALWAYS Mirrors in Elevators?",
+      "published_at": "2026-12-21T20:24:48Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 52,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/tOl-betKTqE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/tOl-betKTqE",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "toon_ink",
+      "voice": "hf_en_ava"
+    },
     {
       "video_id": "gD3TRbqvlxk",
       "channel_key": "imperios",
@@ -218,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Are Airplane Seats Always Blue?",
       "published_at": "2026-12-21T14:33:04Z",
-      "views": 154,
+      "views": 153,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
@@ -237,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Qué dice el misterioso Manuscrito Voynich?",
       "published_at": "2026-12-21T12:34:04Z",
-      "views": 1,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 40,
@@ -256,7 +275,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Un error de cálculo destruyó una sonda espacial?",
       "published_at": "2026-12-21T01:51:21Z",
-      "views": 120,
+      "views": 121,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 42,
@@ -370,7 +389,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el tiempo vuela tan rápido hoy?",
       "published_at": "2026-12-20T12:18:35Z",
-      "views": 302,
+      "views": 301,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 38,
@@ -389,7 +408,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Santiago esconde un tesoro colonial bajo sus calles?",
       "published_at": "2026-12-20T01:21:46Z",
-      "views": 150,
+      "views": 152,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 45,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "_hh7onhMO74",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¡El error histórico que empobreció a Chile!",
-      "published_at": "2026-12-14T13:30:10Z",
-      "views": 607,
-      "likes": 3,
-      "comments": 0,
-      "duration_seconds": 28,
-      "format": "Short",
-      "like_rate_pct": 0.5,
-      "thumbnail": "https://i.ytimg.com/vi/_hh7onhMO74/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/_hh7onhMO74",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T19:13:47+00:00",
+    "updated_at": "2026-12-21T20:25:18+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1435.3,
+      "views_per_day": 1435.6,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,30 +1151,30 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T19:13:47+00:00",
+          "ts": "2026-12-21T20:25:18+00:00",
           "subscribers": 34,
-          "views": 23161,
-          "videos": 82,
-          "shorts_views": 17152,
+          "views": 23165,
+          "videos": 83,
+          "shorts_views": 17157,
           "shorts_subs": 16,
           "politic_views": 2372,
           "politic_subs": 9,
           "imperios_views": 2451,
           "imperios_subs": 7,
-          "explained_en_views": 1186,
+          "explained_en_views": 1185,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 591.4,
+      "avg_curiosidades_short_views": 591.6,
       "avg_politic_short_views": 128.6,
       "avg_politic_long_views": 7.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 20,
       "pending_politica": 13,
       "pending_imperios": 13,
-      "pending_english": 20,
+      "pending_english": 19,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1219,14 +1219,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1186 v) e Imperios (2451 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1185 v) e Imperios (2451 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 591 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 592 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1264,14 +1264,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1186 v) e Imperios (2451 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1185 v) e Imperios (2451 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 591 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 592 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1443,12 +1443,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why elevators have mirrors inside almost every tall building",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The real reason jeans have that tiny pocket above the main pocket",
       "format": "9:16"
     },
@@ -1462,6 +1456,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "Why microwave doors have a black dotted metal mesh inside the glass",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why escalators have soft brushes running along the sides",
       "format": "9:16"
     }
   ],
