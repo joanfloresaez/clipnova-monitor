@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T02:09:44+00:00",
+  "generated_at": "2026-12-21T03:11:46+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22815,
+    "views": 22855,
     "videos": 78,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 16982,
+      "views": 17022,
       "videos_count": 28,
       "shorts_count": 28,
       "long_count": 0,
       "uploads_90d": 28,
-      "shorts_views_90d": 16982,
+      "shorts_views_90d": 17022,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 260,
+      "total_likes": 262,
       "total_comments": 0,
-      "avg_views_per_video": 606.5,
-      "like_rate_pct": 1.53,
+      "avg_views_per_video": 607.9,
+      "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.7,
@@ -180,18 +180,18 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Un error de cálculo destruyó una sonda espacial?",
       "published_at": "2026-12-21T01:51:21Z",
-      "views": 0,
-      "likes": 0,
+      "views": 40,
+      "likes": 2,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 5.0,
       "thumbnail": "https://i.ytimg.com/vi/SoASVNFMUdo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/SoASVNFMUdo",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
+      "audit_score": 100,
+      "vision_score": 89,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_jorge_tiktok"
     },
     {
       "video_id": "grv5c6QRlGc",
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T02:09:44+00:00",
+    "updated_at": "2026-12-21T03:11:46+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1403.8,
+      "views_per_day": 1407.5,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T02:09:44+00:00",
+          "ts": "2026-12-21T03:11:46+00:00",
           "subscribers": 34,
-          "views": 22815,
+          "views": 22855,
           "videos": 78,
-          "shorts_views": 16982,
+          "shorts_views": 17022,
           "shorts_subs": 16,
           "politic_views": 2365,
           "politic_subs": 9,
@@ -1167,11 +1167,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 606.5,
+      "avg_curiosidades_short_views": 607.9,
       "avg_politic_short_views": 135.8,
       "avg_politic_long_views": 7.1,
       "videos_over_1k": 8,
-      "pending_curiosidades": 8,
+      "pending_curiosidades": 7,
       "pending_politica": 4,
       "pending_imperios": 3,
       "pending_english": 4,
@@ -1225,7 +1225,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 606 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 608 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1270,7 +1270,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 606 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 608 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1364,12 +1364,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El error de cálculo que costó millones",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Laextraña conexión entre el sueño y el dinero",
       "format": "9:16"
     },
@@ -1389,6 +1383,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "El secreto mejor guardado de la historia chilena",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "La tecnología antigua que la ciencia no explica",
       "format": "9:16"
     },
     {
