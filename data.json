@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T11:09:33+00:00",
+  "generated_at": "2026-12-21T11:28:48+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22987,
+    "views": 22986,
     "videos": 78,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -18,12 +18,12 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 17142,
+      "views": 17141,
       "videos_count": 28,
       "shorts_count": 28,
       "long_count": 0,
       "uploads_90d": 28,
-      "shorts_views_90d": 17142,
+      "shorts_views_90d": 17141,
       "watch_hours_est_365d": 0.0,
       "total_likes": 263,
       "total_comments": 0,
@@ -188,10 +188,10 @@
       "like_rate_pct": 1.7,
       "thumbnail": "https://i.ytimg.com/vi/SoASVNFMUdo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/SoASVNFMUdo",
-      "audit_score": 100,
-      "vision_score": 89,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_jorge_tiktok"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "grv5c6QRlGc",
@@ -207,10 +207,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/grv5c6QRlGc/hqdefault.jpg",
       "url": "https://youtu.be/grv5c6QRlGc",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_ai_tech",
-      "voice": "hf_elena_periodismo"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "JM8tvnXgKp4",
@@ -226,10 +226,10 @@
       "like_rate_pct": 25.0,
       "thumbnail": "https://i.ytimg.com/vi/JM8tvnXgKp4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JM8tvnXgKp4",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_en_ava"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "uoZlbRTc8j4",
@@ -245,10 +245,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/uoZlbRTc8j4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/uoZlbRTc8j4",
-      "audit_score": 100,
-      "vision_score": 88,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_cronos_epic"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "HBWAynrt_MM",
@@ -264,10 +264,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/HBWAynrt_MM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/HBWAynrt_MM",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_lorenzo_chile"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "ngVFTWoz9F4",
@@ -283,10 +283,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/ngVFTWoz9F4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ngVFTWoz9F4",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_en_andrew"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "cOx9ecYRRuI",
@@ -302,10 +302,10 @@
       "like_rate_pct": 1.0,
       "thumbnail": "https://i.ytimg.com/vi/cOx9ecYRRuI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/cOx9ecYRRuI",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_nova_explainer"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "RviZrifbAI4",
@@ -313,18 +313,18 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Santiago esconde un tesoro colonial bajo sus calles?",
       "published_at": "2026-12-20T01:21:46Z",
-      "views": 147,
+      "views": 146,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 45,
       "format": "Short",
-      "like_rate_pct": 2.0,
+      "like_rate_pct": 2.1,
       "thumbnail": "https://i.ytimg.com/vi/RviZrifbAI4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/RviZrifbAI4",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_alex_tension"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "zz4upDlhrGA",
@@ -340,10 +340,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/zz4upDlhrGA/hqdefault.jpg",
       "url": "https://youtu.be/zz4upDlhrGA",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_atlas_doc"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "SbWduDBmvaA",
@@ -359,10 +359,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/SbWduDBmvaA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/SbWduDBmvaA",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_en_ryan"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "Mkc4j8TZk00",
@@ -378,10 +378,10 @@
       "like_rate_pct": 9.1,
       "thumbnail": "https://i.ytimg.com/vi/Mkc4j8TZk00/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Mkc4j8TZk00",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_atlas_doc"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "2o9VF8js8fY",
@@ -397,10 +397,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/2o9VF8js8fY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/2o9VF8js8fY",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_ai_tech",
-      "voice": "hf_tomas_investigacion"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "sjcIpEot9yU",
@@ -416,10 +416,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/sjcIpEot9yU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/sjcIpEot9yU",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_en_ava"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "C5X0IqG8F5w",
@@ -435,10 +435,10 @@
       "like_rate_pct": 2.4,
       "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
-      "audit_score": 100,
-      "vision_score": 84,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_lorenzo_chile"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "wsB8auECn6g",
@@ -454,10 +454,10 @@
       "like_rate_pct": 0.7,
       "thumbnail": "https://i.ytimg.com/vi/wsB8auECn6g/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/wsB8auECn6g",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_atlas_doc"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "KwIWX9O-VG4",
@@ -473,10 +473,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/KwIWX9O-VG4/hqdefault.jpg",
       "url": "https://youtu.be/KwIWX9O-VG4",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_ai_tech",
-      "voice": "hf_lorenzo_chile"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "Imk2ZPLOcZo",
@@ -492,10 +492,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/Imk2ZPLOcZo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Imk2ZPLOcZo",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "toon_ink",
-      "voice": "hf_en_andrew"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "qjP89XwClSw",
@@ -511,10 +511,10 @@
       "like_rate_pct": 5.0,
       "thumbnail": "https://i.ytimg.com/vi/qjP89XwClSw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/qjP89XwClSw",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_alex_tension"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "f9-RZqHrCq0",
@@ -530,10 +530,10 @@
       "like_rate_pct": 3.0,
       "thumbnail": "https://i.ytimg.com/vi/f9-RZqHrCq0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/f9-RZqHrCq0",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_cronos_epic"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "LSnHwlJ4xyI",
@@ -549,10 +549,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/LSnHwlJ4xyI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/LSnHwlJ4xyI",
-      "audit_score": 100,
-      "vision_score": 84,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_en_brian"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "f1c3kUrxKOo",
@@ -568,10 +568,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/f1c3kUrxKOo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/f1c3kUrxKOo",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "toon_ink",
-      "voice": "hf_alvaro_mystery"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "XwaS6fzESdc",
@@ -587,10 +587,10 @@
       "like_rate_pct": 3.7,
       "thumbnail": "https://i.ytimg.com/vi/XwaS6fzESdc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/XwaS6fzESdc",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_jorge_tiktok"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "st9qXYhufv0",
@@ -606,10 +606,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/st9qXYhufv0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/st9qXYhufv0",
-      "audit_score": 100,
-      "vision_score": 88,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_cronos_epic"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "LkeVJxwnchc",
@@ -625,10 +625,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/LkeVJxwnchc/hqdefault.jpg",
       "url": "https://youtu.be/LkeVJxwnchc",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_atlas_doc"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "F38aYEACNng",
@@ -644,10 +644,10 @@
       "like_rate_pct": 0.6,
       "thumbnail": "https://i.ytimg.com/vi/F38aYEACNng/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/F38aYEACNng",
-      "audit_score": 100,
-      "vision_score": 90,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_en_ryan"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "Ji3BrZzucoM",
@@ -663,10 +663,10 @@
       "like_rate_pct": 2.2,
       "thumbnail": "https://i.ytimg.com/vi/Ji3BrZzucoM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Ji3BrZzucoM",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_ai_tech",
-      "voice": "hf_lorenzo_chile"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "x1gvITqvnuM",
@@ -682,10 +682,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/x1gvITqvnuM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/x1gvITqvnuM",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_en_ava"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "c8QTXoZKZl4",
@@ -701,10 +701,10 @@
       "like_rate_pct": 1.2,
       "thumbnail": "https://i.ytimg.com/vi/c8QTXoZKZl4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/c8QTXoZKZl4",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_nova_explainer"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "VHZOQFhYuM4",
@@ -720,10 +720,10 @@
       "like_rate_pct": 1.4,
       "thumbnail": "https://i.ytimg.com/vi/VHZOQFhYuM4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/VHZOQFhYuM4",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_alex_tension"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "8xs65t-A2AU",
@@ -739,10 +739,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/8xs65t-A2AU/hqdefault.jpg",
       "url": "https://youtu.be/8xs65t-A2AU",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_ai_tech",
-      "voice": "hf_cronos_epic"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "GZNuRqmT-7Q",
@@ -758,10 +758,10 @@
       "like_rate_pct": 2.4,
       "thumbnail": "https://i.ytimg.com/vi/GZNuRqmT-7Q/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/GZNuRqmT-7Q",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "toon_ink",
-      "voice": "hf_en_andrew"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "-_4DQSFDHOo",
@@ -777,10 +777,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/-_4DQSFDHOo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/-_4DQSFDHOo",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_tomas_investigacion"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "VbTRux0zcbY",
@@ -796,10 +796,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/VbTRux0zcbY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/VbTRux0zcbY",
-      "audit_score": 100,
-      "vision_score": 85,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_en_ava"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "A0P6PLi5-u0",
@@ -815,10 +815,10 @@
       "like_rate_pct": 1.0,
       "thumbnail": "https://i.ytimg.com/vi/A0P6PLi5-u0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/A0P6PLi5-u0",
-      "audit_score": 100,
-      "vision_score": 84,
-      "visual_engine": "toon_ink",
-      "voice": "hf_lorenzo_chile"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "ZdkSd1EPK48",
@@ -834,10 +834,10 @@
       "like_rate_pct": 3.8,
       "thumbnail": "https://i.ytimg.com/vi/ZdkSd1EPK48/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ZdkSd1EPK48",
-      "audit_score": 100,
-      "vision_score": 90,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_atlas_doc"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "1EhGI6OXhwU",
@@ -853,10 +853,10 @@
       "like_rate_pct": 100.0,
       "thumbnail": "https://i.ytimg.com/vi/1EhGI6OXhwU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/1EhGI6OXhwU",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_atlas_doc"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "Un8iI8HFg9Y",
@@ -872,10 +872,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/Un8iI8HFg9Y/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Un8iI8HFg9Y",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_elena_periodismo"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "2FlEoHlf2rk",
@@ -891,10 +891,10 @@
       "like_rate_pct": 2.9,
       "thumbnail": "https://i.ytimg.com/vi/2FlEoHlf2rk/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/2FlEoHlf2rk",
-      "audit_score": 100,
-      "vision_score": 89,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_alvaro_mystery"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "vCP55z7-UM4",
@@ -910,10 +910,10 @@
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/vCP55z7-UM4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/vCP55z7-UM4",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_lorenzo_chile"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "KoUj5vproxo",
@@ -929,10 +929,10 @@
       "like_rate_pct": 2.0,
       "thumbnail": "https://i.ytimg.com/vi/KoUj5vproxo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/KoUj5vproxo",
-      "audit_score": 100,
-      "vision_score": 83,
-      "visual_engine": "macro_chiaroscuro",
-      "voice": "hf_alvaro_mystery"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "hYYi_C5fTcg",
@@ -948,10 +948,10 @@
       "like_rate_pct": 1.2,
       "thumbnail": "https://i.ytimg.com/vi/hYYi_C5fTcg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/hYYi_C5fTcg",
-      "audit_score": 100,
-      "vision_score": 87,
-      "visual_engine": "hybrid_v6",
-      "voice": "hf_jorge_tiktok"
+      "audit_score": null,
+      "vision_score": null,
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "LzoVhPdtpHk",
@@ -967,10 +967,10 @@
       "like_rate_pct": 33.3,
       "thumbnail": "https://i.ytimg.com/vi/LzoVhPdtpHk/hqdefault.jpg",
       "url": "https://youtu.be/LzoVhPdtpHk",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
-      "visual_engine": "politic_cinema",
-      "voice": "hf_cronos_epic"
+      "visual_engine": "",
+      "voice": ""
     },
     {
       "video_id": "unfqSmEPdt4",
@@ -986,10 +986,10 @@
       "like_rate_pct": 4.9,
       "thumbnail": "https://i.ytimg.com/vi/unfqSmEPdt4/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/unfqSmEPdt4",
-      "audit_score": 100,
-      "vision_score": 87,
+      "audit_score": null,
+      "vision_score": null,
       "visual_engine": "",
-      "voice": "hf_alonso_noir"
+      "voice": ""
     },
     {
       "video_id": "JTrbXUUDFqE",
@@ -1005,10 +1005,10 @@
       "like_rate_pct": 0.8,
       "thumbnail": "https://i.ytimg.com/vi/JTrbXUUDFqE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/JTrbXUUDFqE",
-      "audit_score": 97,
+      "audit_score": null,
       "vision_score": null,
       "visual_engine": "",
-      "voice": "hf_atlas_doc"
+      "voice": ""
     },
     {
       "video_id": "PLAVtriXo2I",
@@ -1024,10 +1024,10 @@
       "like_rate_pct": 1.7,
       "thumbnail": "https://i.ytimg.com/vi/PLAVtriXo2I/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/PLAVtriXo2I",
-      "audit_score": 100,
-      "vision_score": 87,
+      "audit_score": null,
+      "vision_score": null,
       "visual_engine": "",
-      "voice": "hf_en_andrew"
+      "voice": ""
     },
     {
       "video_id": "_hh7onhMO74",
@@ -1043,10 +1043,10 @@
       "like_rate_pct": 0.5,
       "thumbnail": "https://i.ytimg.com/vi/_hh7onhMO74/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_hh7onhMO74",
-      "audit_score": 100,
-      "vision_score": 87,
+      "audit_score": null,
+      "vision_score": null,
       "visual_engine": "",
-      "voice": "hf_nova_explainer"
+      "voice": ""
     },
     {
       "video_id": "Bx_dxOvvXog",
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T11:09:33+00:00",
+    "updated_at": "2026-12-21T11:28:48+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1419.5,
+      "views_per_day": 1419.4,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T11:09:33+00:00",
+          "ts": "2026-12-21T11:28:48+00:00",
           "subscribers": 34,
-          "views": 22987,
+          "views": 22986,
           "videos": 78,
-          "shorts_views": 17142,
+          "shorts_views": 17141,
           "shorts_subs": 16,
           "politic_views": 2368,
           "politic_subs": 9,
@@ -1171,10 +1171,10 @@
       "avg_politic_short_views": 135.9,
       "avg_politic_long_views": 7.2,
       "videos_over_1k": 8,
-      "pending_curiosidades": 7,
-      "pending_politica": 4,
-      "pending_imperios": 3,
-      "pending_english": 4,
+      "pending_curiosidades": 21,
+      "pending_politica": 12,
+      "pending_imperios": 14,
+      "pending_english": 21,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1364,97 +1364,103 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Laextraña conexión entre el sueño y el dinero",
+      "topic": "El misterio del idioma que nadie en la Tierra puede descifrar hoy",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El imperio que cayó por culpa de un hongo",
+      "topic": "Por qué las abejas construyen celdas perfectamente hexagonales en la colmena",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Lo que nadie te dice sobre el universo profundo",
+      "topic": "El día que llovieron peces del cielo en un pueblo remoto de Honduras",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El secreto mejor guardado de la historia chilena",
+      "topic": "Por qué el monte Everest sigue creciendo unos milímetros cada año",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La tecnología antigua que la ciencia no explica",
+      "topic": "La verdadera razón por la que los flamencos rosados duermen en una sola pata",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Estrecho de Taiwán: por qué una crisis allí paralizaría el 90% de los microchips del planeta",
-      "format": "9:16"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
-      "topic": "Petróleo, OPEP y transición energética: quién controla realmente el precio del combustible mundial",
+      "topic": "La crisis de semiconductores en Taiwán: cómo TSMC sostiene la economía de Estados Unidos y China",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Robots humanoides con IA en fábricas reales: Tesla, Figure y China en la carrera por la automatización",
+      "topic": "La ruta del litio en Argentina: el rol clave de lithium américa y la tensión geopolítica con Europa",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "¿Burbuja o revolución? La inversión récord de 500 mil millones en centros de datos de inteligencia artificial",
+      "topic": "La dependencia energética de Alemania: por qué el gas natural licuado de Estados Unidos encarece la industria europea",
       "format": "16:9"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "El impacto de DeepSeek en el mercado global: cómo los modelos de bajo costo desafían la hegemonía de Silicon Valley",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "WeWork: cómo vendieron oficinas vacías como empresa tecnológica de US$47.000 millones",
-      "format": "16:9"
+      "topic": "WeWork: el colapso millonario de Adam Neumann y cómo evaporó 47.000 millones en oficinas",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Charles Ponzi: el estafador que inventó la pirámide financiera en 1920 con sellos postales",
-      "format": "16:9"
+      "topic": "El sesgo de confirmación: la trampa mental por la que ignoras las señales de quiebra financiera",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Wirecard: el gigante alemán de pagos al que le faltaban 1.900 millones en efectivo",
+      "topic": "El ocaso del imperio otomano: cómo la deuda externa y la pérdida de rutas comerciales destruyeron una superpotencia",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "Wirecard: el mayor escándalo de fraude corporativo que sacudió los cimientos de la bolsa alemana",
       "format": "16:9"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The quietest room on Earth where nobody lasts more than 45 minutes",
+      "topic": "Why deep-sea hydrothermal vents defy all known laws of marine biology",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why you can never hear anyone scream in outer space",
+      "topic": "How structural engineers protect skyscrapers from catastrophic wind resonance",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "The accidental sticky glue mistake that created Post-it notes",
+      "topic": "The atomic isotope experiment that redefined our measurement of time",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "How tiny dimples on a golf ball make it fly twice as far",
+      "topic": "Why historic European maps depicted mythical sea monsters in the oceans",
       "format": "9:16"
     }
   ],
