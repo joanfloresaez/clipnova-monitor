@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-21T01:51:30+00:00",
+  "generated_at": "2026-12-21T01:51:50+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 22804,
+    "views": 22803,
     "videos": 78,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2365,
+      "views": 2364,
       "videos_count": 25,
       "shorts_count": 17,
       "long_count": 8,
       "uploads_90d": 25,
-      "shorts_views_90d": 2308,
+      "shorts_views_90d": 2306,
       "watch_hours_est_365d": 1.8,
       "total_likes": 42,
       "total_comments": 5,
@@ -82,12 +82,12 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 0.47,
+          "overall_pct": 0.48,
           "subs_pct": 0.9,
           "subs_target": 1000,
           "shorts_pct": 0.02,
           "shorts_target": 10000000,
-          "hours_pct": 0.04,
+          "hours_pct": 0.05,
           "hours_target": 4000
         }
       }
@@ -256,7 +256,7 @@
       "channel_title": "Clipnova politic",
       "title": "¿Por qué la industria alemana pierde competitividad?",
       "published_at": "2026-12-20T15:54:43Z",
-      "views": 3,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 59,
@@ -332,7 +332,7 @@
       "channel_title": "Clipnova politic",
       "title": "EE. UU. supera los 40 billones en deuda: ¿impacto",
       "published_at": "2026-12-19T22:31:37Z",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 280,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-21T01:51:30+00:00",
+    "updated_at": "2026-12-21T01:51:50+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.1 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1402.8,
+      "views_per_day": 1402.7,
       "subs_per_week": 16.5,
       "history_tail": [
         {
@@ -1151,13 +1151,13 @@
         },
         {
           "date": "2026-12-21",
-          "ts": "2026-12-21T01:51:30+00:00",
+          "ts": "2026-12-21T01:51:50+00:00",
           "subscribers": 34,
-          "views": 22804,
+          "views": 22803,
           "videos": 78,
           "shorts_views": 16974,
           "shorts_subs": 16,
-          "politic_views": 2365,
+          "politic_views": 2364,
           "politic_subs": 9,
           "imperios_views": 2444,
           "imperios_subs": 7,
@@ -1168,8 +1168,8 @@
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 606.2,
-      "avg_politic_short_views": 135.8,
-      "avg_politic_long_views": 7.1,
+      "avg_politic_short_views": 135.6,
+      "avg_politic_long_views": 7.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 7,
       "pending_politica": 4,
