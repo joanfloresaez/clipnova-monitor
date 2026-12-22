@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-22T22:55:18+00:00",
+  "generated_at": "2026-12-22T23:48:03+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 23879,
-    "videos": 91,
+    "views": 23881,
+    "videos": 92,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
     "daily_quota": 7
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2465,
+      "views": 2464,
       "videos_count": 29,
       "shorts_count": 19,
       "long_count": 10,
       "uploads_90d": 29,
-      "shorts_views_90d": 2404,
-      "watch_hours_est_365d": 1.9,
-      "total_likes": 43,
+      "shorts_views_90d": 2402,
+      "watch_hours_est_365d": 2.0,
+      "total_likes": 44,
       "total_comments": 5,
       "avg_views_per_video": 85.0,
-      "like_rate_pct": 1.74,
+      "like_rate_pct": 1.79,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.85,
@@ -76,7 +76,7 @@
           "subs_target": 500,
           "shorts_pct": 0.08,
           "shorts_target": 3000000,
-          "hours_pct": 0.06,
+          "hours_pct": 0.07,
           "hours_target": 3000,
           "uploads_pct": 100.0,
           "uploads_target": 3
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2476,
-      "videos_count": 12,
-      "shorts_count": 12,
+      "views": 2479,
+      "videos_count": 13,
+      "shorts_count": 13,
       "long_count": 0,
-      "uploads_90d": 12,
-      "shorts_views_90d": 2476,
+      "uploads_90d": 13,
+      "shorts_views_90d": 2479,
       "watch_hours_est_365d": 0.0,
       "total_likes": 59,
       "total_comments": 0,
-      "avg_views_per_video": 206.3,
+      "avg_views_per_video": 190.7,
       "like_rate_pct": 2.38,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,17 +175,36 @@
   ],
   "videos": [
     {
+      "video_id": "Q0g3vK4Jitk",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "El fraude de 1.900 millones que burló a Alemania",
+      "published_at": "2026-12-22T23:47:35Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 136,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/Q0g3vK4Jitk/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Q0g3vK4Jitk",
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_atlas_doc"
+    },
+    {
       "video_id": "FqdrZ3xEX3s",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "Google releva Gemini 4 Hydrogen por Helium con 40% menos tokens",
       "published_at": "2026-12-22T22:39:25Z",
-      "views": 0,
-      "likes": 0,
+      "views": 1,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 295,
       "format": "16:9 Largo",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 100.0,
       "thumbnail": "https://i.ytimg.com/vi/FqdrZ3xEX3s/hqdefault.jpg",
       "url": "https://youtu.be/FqdrZ3xEX3s",
       "audit_score": 97,
@@ -237,7 +256,7 @@
       "channel_title": "Clipnova politic",
       "title": "Claves verificadas: Canal de Panamá bajo presión: la disputa logística",
       "published_at": "2026-12-22T16:10:14Z",
-      "views": 82,
+      "views": 80,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 57,
@@ -351,7 +370,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Efecto Dunning-Kruger: por qué las personas que menos saben habl",
       "published_at": "2026-12-21T17:28:16Z",
-      "views": 4,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 57,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "Un8iI8HFg9Y",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "¿Por qué los precios no dejan de subir en Chile?",
-      "published_at": "2026-12-15T23:07:09Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 169,
-      "format": "Short",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/Un8iI8HFg9Y/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/Un8iI8HFg9Y",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-22T22:55:18+00:00",
+    "updated_at": "2026-12-22T23:48:03+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1375.5,
+      "views_per_day": 1375.7,
       "subs_per_week": 15.2,
       "history_tail": [
         {
@@ -1151,15 +1151,15 @@
         },
         {
           "date": "2026-12-22",
-          "ts": "2026-12-22T22:55:18+00:00",
+          "ts": "2026-12-22T23:48:03+00:00",
           "subscribers": 34,
-          "views": 23879,
-          "videos": 91,
+          "views": 23881,
+          "videos": 92,
           "shorts_views": 17461,
           "shorts_subs": 16,
-          "politic_views": 2465,
+          "politic_views": 2464,
           "politic_subs": 9,
-          "imperios_views": 2476,
+          "imperios_views": 2479,
           "imperios_subs": 7,
           "explained_en_views": 1477,
           "explained_en_subs": 2
@@ -1168,12 +1168,12 @@
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 563.3,
-      "avg_politic_short_views": 126.5,
-      "avg_politic_long_views": 6.1,
+      "avg_politic_short_views": 126.4,
+      "avg_politic_long_views": 6.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 18,
       "pending_politica": 8,
-      "pending_imperios": 12,
+      "pending_imperios": 11,
       "pending_english": 17,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
@@ -1219,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1477 v) e Imperios (2476 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1477 v) e Imperios (2479 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1264,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1477 v) e Imperios (2476 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1477 v) e Imperios (2479 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1425,12 +1425,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Wirecard: el escándalo contable de 1.900 millones que sacudió la bolsa alemana",
-      "format": "16:9"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "Efecto Halo: cómo el cerebro juzga toda tu personalidad en los primeros 3 segundos",
       "format": "9:16"
     },
@@ -1438,6 +1432,12 @@
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
       "topic": "Efecto Spotlight: por qué crees que todos te están mirando cuando nadie nota tus errores",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "Sesgo de confirmación: la trampa mental que te hace ignorar todas las señales de alerta",
       "format": "9:16"
     },
     {
