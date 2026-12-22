@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-22T01:31:11+00:00",
+  "generated_at": "2026-12-22T03:11:58+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 23275,
+    "views": 23319,
     "videos": 85,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 17179,
+      "views": 17216,
       "videos_count": 30,
       "shorts_count": 30,
       "long_count": 0,
       "uploads_90d": 30,
-      "shorts_views_90d": 17179,
+      "shorts_views_90d": 17216,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 264,
+      "total_likes": 265,
       "total_comments": 0,
-      "avg_views_per_video": 572.6,
+      "avg_views_per_video": 573.9,
       "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2377,
+      "views": 2378,
       "videos_count": 27,
       "shorts_count": 18,
       "long_count": 9,
       "uploads_90d": 27,
-      "shorts_views_90d": 2318,
+      "shorts_views_90d": 2319,
       "watch_hours_est_365d": 1.9,
       "total_likes": 42,
       "total_comments": 5,
-      "avg_views_per_video": 88.0,
+      "avg_views_per_video": 88.1,
       "like_rate_pct": 1.77,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1265,
+      "views": 1271,
       "videos_count": 17,
       "shorts_count": 17,
       "long_count": 0,
       "uploads_90d": 17,
-      "shorts_views_90d": 1265,
+      "shorts_views_90d": 1271,
       "watch_hours_est_365d": 0.0,
       "total_likes": 13,
       "total_comments": 0,
-      "avg_views_per_video": 74.4,
-      "like_rate_pct": 1.03,
+      "avg_views_per_video": 74.8,
+      "like_rate_pct": 1.02,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.2,
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las abejas construyen celdas hexagonales?",
       "published_at": "2026-12-22T01:31:07Z",
-      "views": 0,
-      "likes": 0,
+      "views": 37,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 44,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 2.7,
       "thumbnail": "https://i.ytimg.com/vi/vdPq6D3jrwc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/vdPq6D3jrwc",
       "audit_score": 100,
@@ -275,7 +275,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Are Airplane Seats Always Blue?",
       "published_at": "2026-12-21T14:33:04Z",
-      "views": 164,
+      "views": 170,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-22T01:31:11+00:00",
+    "updated_at": "2026-12-22T03:11:58+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1325.2,
+      "views_per_day": 1328.8,
       "subs_per_week": 15.2,
       "history_tail": [
         {
@@ -1151,23 +1151,23 @@
         },
         {
           "date": "2026-12-22",
-          "ts": "2026-12-22T01:31:11+00:00",
+          "ts": "2026-12-22T03:11:58+00:00",
           "subscribers": 34,
-          "views": 23275,
+          "views": 23319,
           "videos": 85,
-          "shorts_views": 17179,
+          "shorts_views": 17216,
           "shorts_subs": 16,
-          "politic_views": 2377,
+          "politic_views": 2378,
           "politic_subs": 9,
           "imperios_views": 2454,
           "imperios_subs": 7,
-          "explained_en_views": 1265,
+          "explained_en_views": 1271,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 572.6,
+      "avg_curiosidades_short_views": 573.9,
       "avg_politic_short_views": 128.8,
       "avg_politic_long_views": 6.6,
       "videos_over_1k": 8,
@@ -1219,14 +1219,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1265 v) e Imperios (2454 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1271 v) e Imperios (2454 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 573 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 574 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1264,14 +1264,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1265 v) e Imperios (2454 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1271 v) e Imperios (2454 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 573 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 574 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
