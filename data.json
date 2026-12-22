@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-22T07:36:16+00:00",
+  "generated_at": "2026-12-22T09:09:51+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 23345,
+    "views": 23355,
     "videos": 85,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
@@ -18,23 +18,23 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 17241,
+      "views": 17251,
       "videos_count": 30,
       "shorts_count": 30,
       "long_count": 0,
       "uploads_90d": 30,
-      "shorts_views_90d": 17241,
+      "shorts_views_90d": 17251,
       "watch_hours_est_365d": 0.0,
       "total_likes": 266,
       "total_comments": 0,
-      "avg_views_per_video": 574.7,
+      "avg_views_per_video": 575.0,
       "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.7,
           "subs_pct": 3.2,
           "subs_target": 500,
-          "shorts_pct": 0.57,
+          "shorts_pct": 0.58,
           "shorts_target": 3000000,
           "hours_pct": 0.0,
           "hours_target": 3000,
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las abejas construyen celdas hexagonales?",
       "published_at": "2026-12-22T01:31:07Z",
-      "views": 45,
+      "views": 55,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 44,
       "format": "Short",
-      "like_rate_pct": 4.4,
+      "like_rate_pct": 3.6,
       "thumbnail": "https://i.ytimg.com/vi/vdPq6D3jrwc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/vdPq6D3jrwc",
       "audit_score": 100,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-22T07:36:16+00:00",
+    "updated_at": "2026-12-22T09:09:51+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1331.0,
+      "views_per_day": 1331.8,
       "subs_per_week": 15.2,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-22",
-          "ts": "2026-12-22T07:36:16+00:00",
+          "ts": "2026-12-22T09:09:51+00:00",
           "subscribers": 34,
-          "views": 23345,
+          "views": 23355,
           "videos": 85,
-          "shorts_views": 17241,
+          "shorts_views": 17251,
           "shorts_subs": 16,
           "politic_views": 2379,
           "politic_subs": 9,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 574.7,
+      "avg_curiosidades_short_views": 575.0,
       "avg_politic_short_views": 128.8,
       "avg_politic_long_views": 6.7,
       "videos_over_1k": 8,
