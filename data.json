@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-22T19:18:10+00:00",
+  "generated_at": "2026-12-22T20:32:15+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 23613,
-    "videos": 89,
+    "views": 23614,
+    "videos": 90,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
     "daily_quota": 7
@@ -98,12 +98,12 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2469,
+      "views": 2470,
       "videos_count": 12,
       "shorts_count": 12,
       "long_count": 0,
       "uploads_90d": 12,
-      "shorts_views_90d": 2469,
+      "shorts_views_90d": 2470,
       "watch_hours_est_365d": 0.0,
       "total_likes": 59,
       "total_comments": 0,
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
       "views": 1296,
-      "videos_count": 18,
-      "shorts_count": 18,
+      "videos_count": 19,
+      "shorts_count": 19,
       "long_count": 0,
-      "uploads_90d": 18,
+      "uploads_90d": 19,
       "shorts_views_90d": 1296,
       "watch_hours_est_365d": 0.0,
       "total_likes": 15,
       "total_comments": 0,
-      "avg_views_per_video": 72.0,
+      "avg_views_per_video": 68.2,
       "like_rate_pct": 1.16,
       "monetization": {
         "tier1_fan_funding": {
@@ -174,6 +174,25 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "CeYv6fwLnX0",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Fast Food Logos Are Always Red and Yellow",
+      "published_at": "2026-12-22T20:32:13Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 51,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/CeYv6fwLnX0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/CeYv6fwLnX0",
+      "audit_score": 100,
+      "vision_score": 88,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_en_ryan"
+    },
     {
       "video_id": "DR081eMee5w",
       "channel_key": "imperios",
@@ -313,7 +332,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Efecto Dunning-Kruger: por qué las personas que menos saben habl",
       "published_at": "2026-12-21T17:28:16Z",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 57,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "vCP55z7-UM4",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "¿Pagas impuestos sin darte cuenta en cada compra?",
-      "published_at": "2026-12-15T17:04:19Z",
-      "views": 11,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 66,
-      "format": "Short",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/vCP55z7-UM4/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/vCP55z7-UM4",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-22T19:18:10+00:00",
+    "updated_at": "2026-12-22T20:32:15+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1353.3,
+      "views_per_day": 1353.4,
       "subs_per_week": 15.2,
       "history_tail": [
         {
@@ -1151,15 +1151,15 @@
         },
         {
           "date": "2026-12-22",
-          "ts": "2026-12-22T19:18:10+00:00",
+          "ts": "2026-12-22T20:32:15+00:00",
           "subscribers": 34,
-          "views": 23613,
-          "videos": 89,
+          "views": 23614,
+          "videos": 90,
           "shorts_views": 17408,
           "shorts_subs": 16,
           "politic_views": 2440,
           "politic_subs": 9,
-          "imperios_views": 2469,
+          "imperios_views": 2470,
           "imperios_subs": 7,
           "explained_en_views": 1296,
           "explained_en_subs": 2
@@ -1174,7 +1174,7 @@
       "pending_curiosidades": 18,
       "pending_politica": 9,
       "pending_imperios": 12,
-      "pending_english": 18,
+      "pending_english": 17,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1219,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1296 v) e Imperios (2469 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1296 v) e Imperios (2470 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1264,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1296 v) e Imperios (2469 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1296 v) e Imperios (2470 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1443,12 +1443,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why fast food logos are almost always red and yellow",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "Why microwave doors have a black dotted metal mesh inside the glass",
       "format": "9:16"
     },
@@ -1462,6 +1456,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "Why school buses are painted that exact shade of yellow",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why toothpaste stripes never mix inside the tube",
       "format": "9:16"
     }
   ],
