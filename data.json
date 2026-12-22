@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-22T01:30:33+00:00",
+  "generated_at": "2026-12-22T01:31:11+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 34,
-    "views": 23265,
-    "videos": 84,
+    "views": 23275,
+    "videos": 85,
     "best_tier1_pct": 11.7,
     "best_tier2_pct": 0.89,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 16,
-      "views": 17169,
-      "videos_count": 29,
-      "shorts_count": 29,
+      "views": 17179,
+      "videos_count": 30,
+      "shorts_count": 30,
       "long_count": 0,
-      "uploads_90d": 29,
-      "shorts_views_90d": 17169,
+      "uploads_90d": 30,
+      "shorts_views_90d": 17179,
       "watch_hours_est_365d": 0.0,
       "total_likes": 264,
       "total_comments": 0,
-      "avg_views_per_video": 592.0,
+      "avg_views_per_video": 572.6,
       "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "vdPq6D3jrwc",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Por qué las abejas construyen celdas hexagonales?",
+      "published_at": "2026-12-22T01:31:07Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 44,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/vdPq6D3jrwc/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/vdPq6D3jrwc",
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_jorge_tiktok"
+    },
+    {
       "video_id": "Q5J21ILUbk8",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
@@ -294,12 +313,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Un error de cálculo destruyó una sonda espacial?",
       "published_at": "2026-12-21T01:51:21Z",
-      "views": 124,
+      "views": 132,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
-      "like_rate_pct": 1.6,
+      "like_rate_pct": 1.5,
       "thumbnail": "https://i.ytimg.com/vi/SoASVNFMUdo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/SoASVNFMUdo",
       "audit_score": null,
@@ -541,7 +560,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo duplicar tu memoria hoy?",
       "published_at": "2026-12-19T12:19:51Z",
-      "views": 208,
+      "views": 210,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 43,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "JTrbXUUDFqE",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "¿Por qué tu sueldo rinde cada vez menos en Chile?",
-      "published_at": "2026-12-14T17:05:44Z",
-      "views": 121,
-      "likes": 1,
-      "comments": 0,
-      "duration_seconds": 78,
-      "format": "Short",
-      "like_rate_pct": 0.8,
-      "thumbnail": "https://i.ytimg.com/vi/JTrbXUUDFqE/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/JTrbXUUDFqE",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-22T01:30:33+00:00",
+    "updated_at": "2026-12-22T01:31:11+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1324.3,
+      "views_per_day": 1325.2,
       "subs_per_week": 15.2,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-22",
-          "ts": "2026-12-22T01:30:33+00:00",
+          "ts": "2026-12-22T01:31:11+00:00",
           "subscribers": 34,
-          "views": 23265,
-          "videos": 84,
-          "shorts_views": 17169,
+          "views": 23275,
+          "videos": 85,
+          "shorts_views": 17179,
           "shorts_subs": 16,
           "politic_views": 2377,
           "politic_subs": 9,
@@ -1167,11 +1167,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 592.0,
+      "avg_curiosidades_short_views": 572.6,
       "avg_politic_short_views": 128.8,
       "avg_politic_long_views": 6.6,
       "videos_over_1k": 8,
-      "pending_curiosidades": 20,
+      "pending_curiosidades": 19,
       "pending_politica": 10,
       "pending_imperios": 13,
       "pending_english": 19,
@@ -1226,7 +1226,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 592 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 573 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1271,7 +1271,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 592 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 573 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1365,12 +1365,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué las abejas construyen celdas perfectamente hexagonales en la colmena",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "El día que llovieron peces del cielo en un pueblo remoto de Honduras",
       "format": "9:16"
     },
@@ -1390,6 +1384,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Por qué el océano Pacífico esconde una zona donde la vida marina desaparece",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El peligro oculto detrás de la arena de playa que usamos para construir edificios",
       "format": "9:16"
     },
     {
