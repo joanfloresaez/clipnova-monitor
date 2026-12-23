@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-23T12:29:02+00:00",
+  "generated_at": "2026-12-23T13:27:38+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 36,
-    "views": 24532,
+    "views": 24561,
     "videos": 94,
     "best_tier1_pct": 11.89,
     "best_tier2_pct": 0.99,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 18,
-      "views": 18013,
+      "views": 18040,
       "videos_count": 33,
       "shorts_count": 33,
       "long_count": 0,
       "uploads_90d": 33,
-      "shorts_views_90d": 18013,
+      "shorts_views_90d": 18040,
       "watch_hours_est_365d": 0.0,
-      "total_likes": 275,
+      "total_likes": 276,
       "total_comments": 0,
-      "avg_views_per_video": 545.8,
+      "avg_views_per_video": 546.7,
       "like_rate_pct": 1.53,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1533,
+      "views": 1535,
       "videos_count": 19,
       "shorts_count": 19,
       "long_count": 0,
       "uploads_90d": 19,
-      "shorts_views_90d": 1533,
+      "shorts_views_90d": 1535,
       "watch_hours_est_365d": 0.0,
       "total_likes": 17,
       "total_comments": 0,
-      "avg_views_per_video": 80.7,
+      "avg_views_per_video": 80.8,
       "like_rate_pct": 1.11,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,13 +179,13 @@
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los flamencos duermen en una sola pata?",
-      "published_at": "2026-12-23T12:28:35Z",
-      "views": 0,
-      "likes": 0,
+      "published_at": "2026-12-23T12:29:10Z",
+      "views": 20,
+      "likes": 1,
       "comments": 0,
       "duration_seconds": 40,
       "format": "Short",
-      "like_rate_pct": 0.0,
+      "like_rate_pct": 5.0,
       "thumbnail": "https://i.ytimg.com/vi/23bgGD-OE_s/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/23bgGD-OE_s",
       "audit_score": 100,
@@ -199,7 +199,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el Everest crece cada año? ¡Increíble!",
       "published_at": "2026-12-23T01:32:30Z",
-      "views": 466,
+      "views": 472,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 44,
@@ -313,12 +313,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Do Jeans Have That Tiny Pocket?",
       "published_at": "2026-12-22T14:33:25Z",
-      "views": 55,
+      "views": 57,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
       "format": "Short",
-      "like_rate_pct": 3.6,
+      "like_rate_pct": 3.5,
       "thumbnail": "https://i.ytimg.com/vi/YFJEXmw8yfM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/YFJEXmw8yfM",
       "audit_score": 100,
@@ -351,7 +351,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las abejas construyen celdas hexagonales?",
       "published_at": "2026-12-22T01:31:07Z",
-      "views": 132,
+      "views": 133,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 44,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-23T12:29:02+00:00",
+    "updated_at": "2026-12-23T13:27:38+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1319.9,
+      "views_per_day": 1322.2,
       "subs_per_week": 15.1,
       "history_tail": [
         {
@@ -1151,23 +1151,23 @@
         },
         {
           "date": "2026-12-23",
-          "ts": "2026-12-23T12:29:02+00:00",
+          "ts": "2026-12-23T13:27:38+00:00",
           "subscribers": 36,
-          "views": 24532,
+          "views": 24561,
           "videos": 94,
-          "shorts_views": 18013,
+          "shorts_views": 18040,
           "shorts_subs": 18,
           "politic_views": 2499,
           "politic_subs": 9,
           "imperios_views": 2487,
           "imperios_subs": 7,
-          "explained_en_views": 1533,
+          "explained_en_views": 1535,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 545.8,
+      "avg_curiosidades_short_views": 546.7,
       "avg_politic_short_views": 127.9,
       "avg_politic_long_views": 6.8,
       "videos_over_1k": 8,
@@ -1219,14 +1219,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1533 v) e Imperios (2487 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1535 v) e Imperios (2487 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 546 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 547 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1264,14 +1264,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1533 v) e Imperios (2487 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1535 v) e Imperios (2487 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 546 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 547 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
