@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-23T11:05:37+00:00",
+  "generated_at": "2026-12-23T12:29:02+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 36,
-    "views": 24511,
-    "videos": 93,
+    "views": 24532,
+    "videos": 94,
     "best_tier1_pct": 11.89,
     "best_tier2_pct": 0.99,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 18,
-      "views": 17997,
-      "videos_count": 32,
-      "shorts_count": 32,
+      "views": 18013,
+      "videos_count": 33,
+      "shorts_count": 33,
       "long_count": 0,
-      "uploads_90d": 32,
-      "shorts_views_90d": 17997,
+      "uploads_90d": 33,
+      "shorts_views_90d": 18013,
       "watch_hours_est_365d": 0.0,
       "total_likes": 275,
       "total_comments": 0,
-      "avg_views_per_video": 562.4,
+      "avg_views_per_video": 545.8,
       "like_rate_pct": 1.53,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2497,
+      "views": 2499,
       "videos_count": 29,
       "shorts_count": 19,
       "long_count": 10,
       "uploads_90d": 29,
-      "shorts_views_90d": 2429,
+      "shorts_views_90d": 2431,
       "watch_hours_est_365d": 2.2,
       "total_likes": 45,
       "total_comments": 5,
-      "avg_views_per_video": 86.1,
+      "avg_views_per_video": 86.2,
       "like_rate_pct": 1.8,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1530,
+      "views": 1533,
       "videos_count": 19,
       "shorts_count": 19,
       "long_count": 0,
       "uploads_90d": 19,
-      "shorts_views_90d": 1530,
+      "shorts_views_90d": 1533,
       "watch_hours_est_365d": 0.0,
       "total_likes": 17,
       "total_comments": 0,
-      "avg_views_per_video": 80.5,
+      "avg_views_per_video": 80.7,
       "like_rate_pct": 1.11,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "23bgGD-OE_s",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Por qué los flamencos duermen en una sola pata?",
+      "published_at": "2026-12-23T12:28:35Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 40,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/23bgGD-OE_s/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/23bgGD-OE_s",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "toon_ink",
+      "voice": "hf_lorenzo_chile"
+    },
+    {
       "video_id": "y6qfZoBJTpM",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el Everest crece cada año? ¡Increíble!",
       "published_at": "2026-12-23T01:32:30Z",
-      "views": 450,
+      "views": 466,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 44,
@@ -237,7 +256,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Fast Food Logos Are Always Red and Yellow",
       "published_at": "2026-12-22T20:32:13Z",
-      "views": 199,
+      "views": 201,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
@@ -275,7 +294,7 @@
       "channel_title": "Clipnova politic",
       "title": "Claves verificadas: Canal de Panamá bajo presión: la disputa logística",
       "published_at": "2026-12-22T16:10:14Z",
-      "views": 103,
+      "views": 105,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 57,
@@ -294,12 +313,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Do Jeans Have That Tiny Pocket?",
       "published_at": "2026-12-22T14:33:25Z",
-      "views": 54,
+      "views": 55,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
       "format": "Short",
-      "like_rate_pct": 3.7,
+      "like_rate_pct": 3.6,
       "thumbnail": "https://i.ytimg.com/vi/YFJEXmw8yfM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/YFJEXmw8yfM",
       "audit_score": 100,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "ZdkSd1EPK48",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Por qué este veneno vale millones más que el oro?",
-      "published_at": "2026-12-16T01:33:53Z",
-      "views": 499,
-      "likes": 19,
-      "comments": 0,
-      "duration_seconds": 34,
-      "format": "Short",
-      "like_rate_pct": 3.8,
-      "thumbnail": "https://i.ytimg.com/vi/ZdkSd1EPK48/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/ZdkSd1EPK48",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-23T11:05:37+00:00",
+    "updated_at": "2026-12-23T12:29:02+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1318.3,
+      "views_per_day": 1319.9,
       "subs_per_week": 15.1,
       "history_tail": [
         {
@@ -1151,27 +1151,27 @@
         },
         {
           "date": "2026-12-23",
-          "ts": "2026-12-23T11:05:37+00:00",
+          "ts": "2026-12-23T12:29:02+00:00",
           "subscribers": 36,
-          "views": 24511,
-          "videos": 93,
-          "shorts_views": 17997,
+          "views": 24532,
+          "videos": 94,
+          "shorts_views": 18013,
           "shorts_subs": 18,
-          "politic_views": 2497,
+          "politic_views": 2499,
           "politic_subs": 9,
           "imperios_views": 2487,
           "imperios_subs": 7,
-          "explained_en_views": 1530,
+          "explained_en_views": 1533,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 562.4,
-      "avg_politic_short_views": 127.8,
+      "avg_curiosidades_short_views": 545.8,
+      "avg_politic_short_views": 127.9,
       "avg_politic_long_views": 6.8,
       "videos_over_1k": 8,
-      "pending_curiosidades": 17,
+      "pending_curiosidades": 16,
       "pending_politica": 8,
       "pending_imperios": 11,
       "pending_english": 17,
@@ -1219,14 +1219,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1530 v) e Imperios (2487 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1533 v) e Imperios (2487 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 562 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 546 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1264,14 +1264,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1530 v) e Imperios (2487 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1533 v) e Imperios (2487 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 562 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 546 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1365,12 +1365,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La verdadera razón por la que los flamencos rosados duermen en una sola pata",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué el océano Pacífico esconde una zona donde la vida marina desaparece",
       "format": "9:16"
     },
@@ -1390,6 +1384,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "El fascinante mecanismo biológico que permite a los geckos caminar por paredes de vidrio",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Por qué el cuerpo humano emite una luz bioluminiscente invisible a simple vista",
       "format": "9:16"
     },
     {
