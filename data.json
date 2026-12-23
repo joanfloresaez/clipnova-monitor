@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-23T09:10:45+00:00",
+  "generated_at": "2026-12-23T11:05:37+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 36,
-    "views": 24504,
+    "views": 24511,
     "videos": 93,
     "best_tier1_pct": 11.89,
     "best_tier2_pct": 0.99,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 18,
-      "views": 17994,
+      "views": 17997,
       "videos_count": 32,
       "shorts_count": 32,
       "long_count": 0,
       "uploads_90d": 32,
-      "shorts_views_90d": 17994,
+      "shorts_views_90d": 17997,
       "watch_hours_est_365d": 0.0,
       "total_likes": 275,
       "total_comments": 0,
-      "avg_views_per_video": 562.3,
+      "avg_views_per_video": 562.4,
       "like_rate_pct": 1.53,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 1526,
+      "views": 1530,
       "videos_count": 19,
       "shorts_count": 19,
       "long_count": 0,
       "uploads_90d": 19,
-      "shorts_views_90d": 1526,
+      "shorts_views_90d": 1530,
       "watch_hours_est_365d": 0.0,
       "total_likes": 17,
       "total_comments": 0,
-      "avg_views_per_video": 80.3,
+      "avg_views_per_video": 80.5,
       "like_rate_pct": 1.11,
       "monetization": {
         "tier1_fan_funding": {
@@ -237,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Fast Food Logos Are Always Red and Yellow",
       "published_at": "2026-12-22T20:32:13Z",
-      "views": 198,
+      "views": 199,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
@@ -294,12 +294,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Do Jeans Have That Tiny Pocket?",
       "published_at": "2026-12-22T14:33:25Z",
-      "views": 51,
+      "views": 54,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 51,
       "format": "Short",
-      "like_rate_pct": 3.9,
+      "like_rate_pct": 3.7,
       "thumbnail": "https://i.ytimg.com/vi/YFJEXmw8yfM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/YFJEXmw8yfM",
       "audit_score": 100,
@@ -313,7 +313,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Lluvia de peces vivos en Honduras? Descubre",
       "published_at": "2026-12-22T12:31:34Z",
-      "views": 201,
+      "views": 203,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 48,
@@ -332,7 +332,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las abejas construyen celdas hexagonales?",
       "published_at": "2026-12-22T01:31:07Z",
-      "views": 131,
+      "views": 132,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 44,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-23T09:10:45+00:00",
+    "updated_at": "2026-12-23T11:05:37+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1317.8,
+      "views_per_day": 1318.3,
       "subs_per_week": 15.1,
       "history_tail": [
         {
@@ -1151,23 +1151,23 @@
         },
         {
           "date": "2026-12-23",
-          "ts": "2026-12-23T09:10:44+00:00",
+          "ts": "2026-12-23T11:05:37+00:00",
           "subscribers": 36,
-          "views": 24504,
+          "views": 24511,
           "videos": 93,
-          "shorts_views": 17994,
+          "shorts_views": 17997,
           "shorts_subs": 18,
           "politic_views": 2497,
           "politic_subs": 9,
           "imperios_views": 2487,
           "imperios_subs": 7,
-          "explained_en_views": 1526,
+          "explained_en_views": 1530,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 562.3,
+      "avg_curiosidades_short_views": 562.4,
       "avg_politic_short_views": 127.8,
       "avg_politic_long_views": 6.8,
       "videos_over_1k": 8,
@@ -1219,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (1526 v) e Imperios (2487 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (1530 v) e Imperios (2487 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1264,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (1526 v) e Imperios (2487 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (1530 v) e Imperios (2487 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
