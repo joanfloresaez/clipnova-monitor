@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-24T01:30:18+00:00",
+  "generated_at": "2026-12-24T01:30:48+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 36,
-    "views": 25635,
-    "videos": 99,
+    "views": 25654,
+    "videos": 100,
     "best_tier1_pct": 11.9,
     "best_tier2_pct": 0.99,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 18,
-      "views": 18899,
-      "videos_count": 33,
-      "shorts_count": 33,
+      "views": 18918,
+      "videos_count": 34,
+      "shorts_count": 34,
       "long_count": 0,
-      "uploads_90d": 33,
-      "shorts_views_90d": 18899,
+      "uploads_90d": 34,
+      "shorts_views_90d": 18918,
       "watch_hours_est_365d": 0.0,
       "total_likes": 287,
       "total_comments": 0,
-      "avg_views_per_video": 572.7,
+      "avg_views_per_video": 556.4,
       "like_rate_pct": 1.52,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,6 +175,25 @@
   ],
   "videos": [
     {
+      "video_id": "XJX6Kj4NzCg",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Dónde desaparece la vida en el Pacífico?",
+      "published_at": "2026-12-24T01:30:42Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 52,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/XJX6Kj4NzCg/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/XJX6Kj4NzCg",
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_alex_tension"
+    },
+    {
       "video_id": "wP9Jji9pWdI",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
@@ -294,7 +313,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el Everest crece cada año? ¡Increíble!",
       "published_at": "2026-12-23T01:32:30Z",
-      "views": 527,
+      "views": 547,
       "likes": 6,
       "comments": 0,
       "duration_seconds": 44,
@@ -446,7 +465,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las abejas construyen celdas hexagonales?",
       "published_at": "2026-12-22T01:31:07Z",
-      "views": 140,
+      "views": 139,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 44,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "VHZOQFhYuM4",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Aislar bebés destruyó mentes humanas?",
-      "published_at": "2026-12-17T01:28:14Z",
-      "views": 148,
-      "likes": 2,
-      "comments": 0,
-      "duration_seconds": 52,
-      "format": "Short",
-      "like_rate_pct": 1.4,
-      "thumbnail": "https://i.ytimg.com/vi/VHZOQFhYuM4/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/VHZOQFhYuM4",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-24T01:30:18+00:00",
+    "updated_at": "2026-12-24T01:30:48+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1304.4,
+      "views_per_day": 1305.8,
       "subs_per_week": 14.0,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-24",
-          "ts": "2026-12-24T01:30:18+00:00",
+          "ts": "2026-12-24T01:30:48+00:00",
           "subscribers": 36,
-          "views": 25635,
-          "videos": 99,
-          "shorts_views": 18899,
+          "views": 25654,
+          "videos": 100,
+          "shorts_views": 18918,
           "shorts_subs": 18,
           "politic_views": 2532,
           "politic_subs": 9,
@@ -1167,11 +1167,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 572.7,
+      "avg_curiosidades_short_views": 556.4,
       "avg_politic_short_views": 123.0,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
-      "pending_curiosidades": 16,
+      "pending_curiosidades": 15,
       "pending_politica": 6,
       "pending_imperios": 10,
       "pending_english": 15,
@@ -1226,7 +1226,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 573 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 556 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1271,7 +1271,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 573 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 556 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1365,12 +1365,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué el océano Pacífico esconde una zona donde la vida marina desaparece",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "El peligro oculto detrás de la arena de playa que usamos para construir edificios",
       "format": "9:16"
     },
@@ -1390,6 +1384,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Por qué el cuerpo humano emite una luz bioluminiscente invisible a simple vista",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El misterio geológico de las piedras que se deslizan solas en el Valle de la Muerte",
       "format": "9:16"
     },
     {
