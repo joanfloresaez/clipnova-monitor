@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-25T07:35:58+00:00",
+  "generated_at": "2026-12-25T09:08:05+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 36,
-    "views": 26915,
+    "views": 26921,
     "videos": 108,
     "best_tier1_pct": 11.92,
     "best_tier2_pct": 1.0,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 18,
-      "views": 19670,
+      "views": 19676,
       "videos_count": 36,
       "shorts_count": 36,
       "long_count": 0,
       "uploads_90d": 36,
-      "shorts_views_90d": 19670,
+      "shorts_views_90d": 19676,
       "watch_hours_est_365d": 0.0,
       "total_likes": 294,
       "total_comments": 0,
-      "avg_views_per_video": 546.4,
+      "avg_views_per_video": 546.6,
       "like_rate_pct": 1.49,
       "monetization": {
         "tier1_fan_funding": {
@@ -332,7 +332,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Dónde desaparece la vida en el Pacífico?",
       "published_at": "2026-12-24T01:30:42Z",
-      "views": 297,
+      "views": 303,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 52,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-25T07:35:58+00:00",
+    "updated_at": "2026-12-25T09:08:05+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1302.8,
+      "views_per_day": 1303.2,
       "subs_per_week": 13.1,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-25",
-          "ts": "2026-12-25T07:35:58+00:00",
+          "ts": "2026-12-25T09:08:05+00:00",
           "subscribers": 36,
-          "views": 26915,
+          "views": 26921,
           "videos": 108,
-          "shorts_views": 19670,
+          "shorts_views": 19676,
           "shorts_subs": 18,
           "politic_views": 2632,
           "politic_subs": 9,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 546.4,
+      "avg_curiosidades_short_views": 546.6,
       "avg_politic_short_views": 121.8,
       "avg_politic_long_views": 6.2,
       "videos_over_1k": 8,
@@ -1226,7 +1226,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 546 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 547 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1271,7 +1271,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 546 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 547 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
