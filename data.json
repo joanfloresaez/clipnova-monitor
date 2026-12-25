@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-25T17:00:03+00:00",
+  "generated_at": "2026-12-25T17:25:22+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 36,
-    "views": 27171,
-    "videos": 110,
+    "views": 27160,
+    "videos": 111,
     "best_tier1_pct": 11.92,
     "best_tier2_pct": 1.0,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 18,
-      "views": 19858,
+      "views": 19860,
       "videos_count": 37,
       "shorts_count": 37,
       "long_count": 0,
       "uploads_90d": 37,
-      "shorts_views_90d": 19858,
+      "shorts_views_90d": 19860,
       "watch_hours_est_365d": 0.0,
       "total_likes": 297,
       "total_comments": 0,
-      "avg_views_per_video": 536.7,
+      "avg_views_per_video": 536.8,
       "like_rate_pct": 1.5,
       "monetization": {
         "tier1_fan_funding": {
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
       "views": 2583,
-      "videos_count": 16,
-      "shorts_count": 16,
+      "videos_count": 17,
+      "shorts_count": 17,
       "long_count": 0,
-      "uploads_90d": 16,
+      "uploads_90d": 17,
       "shorts_views_90d": 2583,
       "watch_hours_est_365d": 0.0,
       "total_likes": 61,
       "total_comments": 0,
-      "avg_views_per_video": 161.4,
+      "avg_views_per_video": 151.9,
       "like_rate_pct": 2.36,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2088,
+      "views": 2075,
       "videos_count": 23,
       "shorts_count": 23,
       "long_count": 0,
       "uploads_90d": 23,
-      "shorts_views_90d": 2088,
+      "shorts_views_90d": 2075,
       "watch_hours_est_365d": 0.0,
       "total_likes": 32,
       "total_comments": 1,
-      "avg_views_per_video": 90.8,
-      "like_rate_pct": 1.53,
+      "avg_views_per_video": 90.2,
+      "like_rate_pct": 1.54,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.21,
@@ -174,6 +174,25 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "UcnuL6NCvoM",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "Por qué crees que todos te miran y es mentira",
+      "published_at": "2026-12-25T17:25:19Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 60,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/UcnuL6NCvoM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/UcnuL6NCvoM",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_tomas_investigacion"
+    },
     {
       "video_id": "u2uj8c2eB98",
       "channel_key": "politics",
@@ -275,12 +294,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Don't Toothpaste Stripes Mix?",
       "published_at": "2026-12-24T20:33:16Z",
-      "views": 171,
+      "views": 158,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 52,
       "format": "Short",
-      "like_rate_pct": 1.8,
+      "like_rate_pct": 1.9,
       "thumbnail": "https://i.ytimg.com/vi/W2JjGr-o5cw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/W2JjGr-o5cw",
       "audit_score": 100,
@@ -332,12 +351,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Are School Buses This Exact Yellow?",
       "published_at": "2026-12-24T14:32:13Z",
-      "views": 110,
+      "views": 111,
       "likes": 7,
       "comments": 0,
       "duration_seconds": 53,
       "format": "Short",
-      "like_rate_pct": 6.4,
+      "like_rate_pct": 6.3,
       "thumbnail": "https://i.ytimg.com/vi/pMoPLPsJQTI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/pMoPLPsJQTI",
       "audit_score": 100,
@@ -351,7 +370,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿La arena de las playas sirve para construir edificios?",
       "published_at": "2026-12-24T12:31:36Z",
-      "views": 283,
+      "views": 284,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 46,
@@ -370,7 +389,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Dónde desaparece la vida en el Pacífico?",
       "published_at": "2026-12-24T01:30:42Z",
-      "views": 306,
+      "views": 305,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 52,
@@ -408,7 +427,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Escalators Have Those Creepy Brushes",
       "published_at": "2026-12-23T20:24:35Z",
-      "views": 223,
+      "views": 222,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 46,
@@ -503,7 +522,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el Everest crece cada año? ¡Increíble!",
       "published_at": "2026-12-23T01:32:30Z",
-      "views": 621,
+      "views": 623,
       "likes": 7,
       "comments": 0,
       "duration_seconds": 44,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "qjP89XwClSw",
-      "channel_key": "imperios",
-      "channel_title": "ClipNova Imperios",
-      "title": "Sesgo de Costo Hundido: Por qué pierdes tanto dinero",
-      "published_at": "2026-12-18T17:20:07Z",
-      "views": 20,
-      "likes": 1,
-      "comments": 0,
-      "duration_seconds": 60,
-      "format": "Short",
-      "like_rate_pct": 5.0,
-      "thumbnail": "https://i.ytimg.com/vi/qjP89XwClSw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/qjP89XwClSw",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-25T17:00:03+00:00",
+    "updated_at": "2026-12-25T17:25:22+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1319.9,
+      "views_per_day": 1319.1,
       "subs_per_week": 13.1,
       "history_tail": [
         {
@@ -1151,29 +1151,29 @@
         },
         {
           "date": "2026-12-25",
-          "ts": "2026-12-25T17:00:03+00:00",
+          "ts": "2026-12-25T17:25:22+00:00",
           "subscribers": 36,
-          "views": 27171,
-          "videos": 110,
-          "shorts_views": 19858,
+          "views": 27160,
+          "videos": 111,
+          "shorts_views": 19860,
           "shorts_subs": 18,
           "politic_views": 2642,
           "politic_subs": 9,
           "imperios_views": 2583,
           "imperios_subs": 7,
-          "explained_en_views": 2088,
+          "explained_en_views": 2075,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 536.7,
+      "avg_curiosidades_short_views": 536.8,
       "avg_politic_short_views": 116.5,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
       "pending_curiosidades": 12,
       "pending_politica": 2,
-      "pending_imperios": 8,
+      "pending_imperios": 7,
       "pending_english": 13,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
@@ -1219,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2088 v) e Imperios (2583 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2075 v) e Imperios (2583 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1264,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2088 v) e Imperios (2583 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2075 v) e Imperios (2583 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1407,12 +1407,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Efecto Spotlight: por qué crees que todos te están mirando cuando nadie nota tus errores",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "Sesgo de confirmación: la trampa mental que te hace ignorar todas las señales de alerta",
       "format": "9:16"
     },
@@ -1426,6 +1420,12 @@
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
       "topic": "La paradoja de la elección: por qué tener demasiadas opciones paraliza tu cerebro al comprar",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "La falacia de planeación: por qué tu cerebro siempre subestima cuánto te costará un proyecto",
       "format": "9:16"
     },
     {
