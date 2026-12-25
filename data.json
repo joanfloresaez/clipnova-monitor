@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-25T20:57:42+00:00",
+  "generated_at": "2026-12-25T22:33:02+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 36,
-    "views": 27313,
-    "videos": 112,
+    "views": 27328,
+    "videos": 113,
     "best_tier1_pct": 11.92,
     "best_tier2_pct": 1.0,
     "daily_quota": 7
@@ -59,15 +59,15 @@
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
       "views": 2668,
-      "videos_count": 34,
+      "videos_count": 35,
       "shorts_count": 22,
-      "long_count": 12,
-      "uploads_90d": 34,
+      "long_count": 13,
+      "uploads_90d": 35,
       "shorts_views_90d": 2588,
       "watch_hours_est_365d": 2.6,
       "total_likes": 48,
       "total_comments": 5,
-      "avg_views_per_video": 78.5,
+      "avg_views_per_video": 76.2,
       "like_rate_pct": 1.8,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2600,
+      "views": 2605,
       "videos_count": 17,
       "shorts_count": 17,
       "long_count": 0,
       "uploads_90d": 17,
-      "shorts_views_90d": 2600,
+      "shorts_views_90d": 2605,
       "watch_hours_est_365d": 0.0,
       "total_likes": 61,
       "total_comments": 0,
-      "avg_views_per_video": 152.9,
-      "like_rate_pct": 2.35,
+      "avg_views_per_video": 153.2,
+      "like_rate_pct": 2.34,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.67,
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2121,
+      "views": 2131,
       "videos_count": 24,
       "shorts_count": 24,
       "long_count": 0,
       "uploads_90d": 24,
-      "shorts_views_90d": 2121,
+      "shorts_views_90d": 2131,
       "watch_hours_est_365d": 0.0,
       "total_likes": 33,
       "total_comments": 1,
-      "avg_views_per_video": 88.4,
-      "like_rate_pct": 1.56,
+      "avg_views_per_video": 88.8,
+      "like_rate_pct": 1.55,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.21,
@@ -175,17 +175,36 @@
   ],
   "videos": [
     {
+      "video_id": "JupdU2cZ0j4",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "El dilema de Malaca: la vulnerabilidad comercial de China frente a EE.UU",
+      "published_at": "2026-12-25T22:32:59Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 227,
+      "format": "16:9 Largo",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/JupdU2cZ0j4/hqdefault.jpg",
+      "url": "https://youtu.be/JupdU2cZ0j4",
+      "audit_score": 97,
+      "vision_score": null,
+      "visual_engine": "politic_cinema",
+      "voice": "hf_gonzalo_podcast"
+    },
+    {
       "video_id": "madURXRc9TU",
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
       "title": "Why Do Clocks Move Clockwise?",
       "published_at": "2026-12-25T20:24:47Z",
-      "views": 7,
+      "views": 9,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 53,
       "format": "Short",
-      "like_rate_pct": 14.3,
+      "like_rate_pct": 11.1,
       "thumbnail": "https://i.ytimg.com/vi/madURXRc9TU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/madURXRc9TU",
       "audit_score": 100,
@@ -199,7 +218,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué crees que todos te miran y es mentira",
       "published_at": "2026-12-25T17:25:19Z",
-      "views": 16,
+      "views": 21,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 60,
@@ -313,7 +332,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Don't Toothpaste Stripes Mix?",
       "published_at": "2026-12-24T20:33:16Z",
-      "views": 174,
+      "views": 179,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 52,
@@ -446,7 +465,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Escalators Have Those Creepy Brushes",
       "published_at": "2026-12-23T20:24:35Z",
-      "views": 246,
+      "views": 249,
       "likes": 4,
       "comments": 0,
       "duration_seconds": 46,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "KwIWX9O-VG4",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "¿Cómo controla Nvidia y Jensen Huang el dinero?",
-      "published_at": "2026-12-18T22:29:31Z",
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 231,
-      "format": "16:9 Largo",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/KwIWX9O-VG4/hqdefault.jpg",
-      "url": "https://youtu.be/KwIWX9O-VG4",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-25T20:57:42+00:00",
+    "updated_at": "2026-12-25T22:33:02+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1329.3,
+      "views_per_day": 1330.3,
       "subs_per_week": 13.1,
       "history_tail": [
         {
@@ -1151,17 +1151,17 @@
         },
         {
           "date": "2026-12-25",
-          "ts": "2026-12-25T20:57:42+00:00",
+          "ts": "2026-12-25T22:33:02+00:00",
           "subscribers": 36,
-          "views": 27313,
-          "videos": 112,
+          "views": 27328,
+          "videos": 113,
           "shorts_views": 19924,
           "shorts_subs": 18,
           "politic_views": 2668,
           "politic_subs": 9,
-          "imperios_views": 2600,
+          "imperios_views": 2605,
           "imperios_subs": 7,
-          "explained_en_views": 2121,
+          "explained_en_views": 2131,
           "explained_en_subs": 2
         }
       ]
@@ -1169,10 +1169,10 @@
     "diagnostics": {
       "avg_curiosidades_short_views": 538.5,
       "avg_politic_short_views": 117.6,
-      "avg_politic_long_views": 6.7,
+      "avg_politic_long_views": 6.2,
       "videos_over_1k": 8,
       "pending_curiosidades": 12,
-      "pending_politica": 2,
+      "pending_politica": 1,
       "pending_imperios": 7,
       "pending_english": 12,
       "top_video_title": "¡Robaron Londres con un queso!",
@@ -1212,14 +1212,14 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (118 vs 7 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (118 vs 6 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2121 v) e Imperios (2600 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2131 v) e Imperios (2605 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1257,14 +1257,14 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (118 vs 7 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (118 vs 6 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2121 v) e Imperios (2600 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2131 v) e Imperios (2605 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1390,12 +1390,6 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Por qué las nubes pueden llegar a pesar miles de toneladas sin caerse de golpe",
-      "format": "9:16"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
-      "topic": "El control del estrecho de Malaca: el punto más vulnerable del comercio de China frente a EE.UU.",
       "format": "9:16"
     },
     {
