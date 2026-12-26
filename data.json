@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-26T07:26:14+00:00",
+  "generated_at": "2026-12-26T09:00:22+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 37,
-    "views": 27850,
+    "views": 27866,
     "videos": 114,
     "best_tier1_pct": 12.02,
     "best_tier2_pct": 1.05,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 19,
-      "views": 20370,
+      "views": 20380,
       "videos_count": 38,
       "shorts_count": 38,
       "long_count": 0,
       "uploads_90d": 38,
-      "shorts_views_90d": 20370,
+      "shorts_views_90d": 20380,
       "watch_hours_est_365d": 0.0,
       "total_likes": 304,
       "total_comments": 0,
-      "avg_views_per_video": 536.1,
+      "avg_views_per_video": 536.3,
       "like_rate_pct": 1.49,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2634,
+      "views": 2640,
       "videos_count": 17,
       "shorts_count": 17,
       "long_count": 0,
       "uploads_90d": 17,
-      "shorts_views_90d": 2634,
+      "shorts_views_90d": 2640,
       "watch_hours_est_365d": 0.0,
       "total_likes": 63,
       "total_comments": 0,
-      "avg_views_per_video": 154.9,
+      "avg_views_per_video": 155.3,
       "like_rate_pct": 2.39,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Brillas en la oscuridad? El secreto de tu cuerpo",
       "published_at": "2026-12-26T01:27:49Z",
-      "views": 174,
+      "views": 178,
       "likes": 7,
       "comments": 0,
       "duration_seconds": 37,
       "format": "Short",
-      "like_rate_pct": 4.0,
+      "like_rate_pct": 3.9,
       "thumbnail": "https://i.ytimg.com/vi/dKiM6xJAvFA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/dKiM6xJAvFA",
       "audit_score": 100,
@@ -237,12 +237,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué crees que todos te miran y es mentira",
       "published_at": "2026-12-25T17:25:19Z",
-      "views": 47,
+      "views": 53,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 60,
       "format": "Short",
-      "like_rate_pct": 4.3,
+      "like_rate_pct": 3.8,
       "thumbnail": "https://i.ytimg.com/vi/UcnuL6NCvoM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/UcnuL6NCvoM",
       "audit_score": 100,
@@ -275,12 +275,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¡¿Cómo los geckos caminan por el vidrio?! 🦎",
       "published_at": "2026-12-25T12:24:57Z",
-      "views": 397,
+      "views": 403,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 45,
       "format": "Short",
-      "like_rate_pct": 0.3,
+      "like_rate_pct": 0.2,
       "thumbnail": "https://i.ytimg.com/vi/7Tn2jsfK5eU/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/7Tn2jsfK5eU",
       "audit_score": 100,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-26T07:26:14+00:00",
+    "updated_at": "2026-12-26T09:00:22+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1279.8,
+      "views_per_day": 1280.8,
       "subs_per_week": 12.7,
       "history_tail": [
         {
@@ -1151,15 +1151,15 @@
         },
         {
           "date": "2026-12-26",
-          "ts": "2026-12-26T07:26:14+00:00",
+          "ts": "2026-12-26T09:00:22+00:00",
           "subscribers": 37,
-          "views": 27850,
+          "views": 27866,
           "videos": 114,
-          "shorts_views": 20370,
+          "shorts_views": 20380,
           "shorts_subs": 19,
           "politic_views": 2696,
           "politic_subs": 9,
-          "imperios_views": 2634,
+          "imperios_views": 2640,
           "imperios_subs": 7,
           "explained_en_views": 2150,
           "explained_en_subs": 2
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 536.1,
+      "avg_curiosidades_short_views": 536.3,
       "avg_politic_short_views": 118.7,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
@@ -1219,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2150 v) e Imperios (2634 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2150 v) e Imperios (2640 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1264,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2150 v) e Imperios (2634 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2150 v) e Imperios (2640 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
