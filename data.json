@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-26T09:00:22+00:00",
+  "generated_at": "2026-12-26T10:54:36+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 37,
-    "views": 27866,
+    "views": 27859,
     "videos": 114,
     "best_tier1_pct": 12.02,
     "best_tier2_pct": 1.05,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 19,
-      "views": 20380,
+      "views": 20372,
       "videos_count": 38,
       "shorts_count": 38,
       "long_count": 0,
       "uploads_90d": 38,
-      "shorts_views_90d": 20380,
+      "shorts_views_90d": 20372,
       "watch_hours_est_365d": 0.0,
       "total_likes": 304,
       "total_comments": 0,
-      "avg_views_per_video": 536.3,
+      "avg_views_per_video": 536.1,
       "like_rate_pct": 1.49,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2696,
+      "views": 2697,
       "videos_count": 35,
       "shorts_count": 22,
       "long_count": 13,
       "uploads_90d": 35,
-      "shorts_views_90d": 2611,
+      "shorts_views_90d": 2612,
       "watch_hours_est_365d": 2.7,
       "total_likes": 48,
       "total_comments": 5,
-      "avg_views_per_video": 77.0,
+      "avg_views_per_video": 77.1,
       "like_rate_pct": 1.78,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Brillas en la oscuridad? El secreto de tu cuerpo",
       "published_at": "2026-12-26T01:27:49Z",
-      "views": 178,
+      "views": 170,
       "likes": 7,
       "comments": 0,
       "duration_seconds": 37,
       "format": "Short",
-      "like_rate_pct": 3.9,
+      "like_rate_pct": 4.1,
       "thumbnail": "https://i.ytimg.com/vi/dKiM6xJAvFA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/dKiM6xJAvFA",
       "audit_score": 100,
@@ -256,7 +256,7 @@
       "channel_title": "Clipnova politic",
       "title": "Meta lanza Muse Ember 1.1 y Glimmer 1.5 desafiando a OpenAI",
       "published_at": "2026-12-25T15:59:05Z",
-      "views": 46,
+      "views": 47,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 46,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-26T09:00:22+00:00",
+    "updated_at": "2026-12-26T10:54:36+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1280.8,
+      "views_per_day": 1280.4,
       "subs_per_week": 12.7,
       "history_tail": [
         {
@@ -1151,13 +1151,13 @@
         },
         {
           "date": "2026-12-26",
-          "ts": "2026-12-26T09:00:22+00:00",
+          "ts": "2026-12-26T10:54:36+00:00",
           "subscribers": 37,
-          "views": 27866,
+          "views": 27859,
           "videos": 114,
-          "shorts_views": 20380,
+          "shorts_views": 20372,
           "shorts_subs": 19,
-          "politic_views": 2696,
+          "politic_views": 2697,
           "politic_subs": 9,
           "imperios_views": 2640,
           "imperios_subs": 7,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 536.3,
+      "avg_curiosidades_short_views": 536.1,
       "avg_politic_short_views": 118.7,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
