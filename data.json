@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-26T10:54:36+00:00",
+  "generated_at": "2026-12-26T12:21:50+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 37,
-    "views": 27859,
-    "videos": 114,
+    "views": 27890,
+    "videos": 115,
     "best_tier1_pct": 12.02,
     "best_tier2_pct": 1.05,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 19,
-      "views": 20372,
-      "videos_count": 38,
-      "shorts_count": 38,
+      "views": 20398,
+      "videos_count": 39,
+      "shorts_count": 39,
       "long_count": 0,
-      "uploads_90d": 38,
-      "shorts_views_90d": 20372,
+      "uploads_90d": 39,
+      "shorts_views_90d": 20398,
       "watch_hours_est_365d": 0.0,
       "total_likes": 304,
       "total_comments": 0,
-      "avg_views_per_video": 536.1,
+      "avg_views_per_video": 523.0,
       "like_rate_pct": 1.49,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2640,
+      "views": 2644,
       "videos_count": 17,
       "shorts_count": 17,
       "long_count": 0,
       "uploads_90d": 17,
-      "shorts_views_90d": 2640,
+      "shorts_views_90d": 2644,
       "watch_hours_est_365d": 0.0,
       "total_likes": 63,
       "total_comments": 0,
-      "avg_views_per_video": 155.3,
-      "like_rate_pct": 2.39,
+      "avg_views_per_video": 155.5,
+      "like_rate_pct": 2.38,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.67,
@@ -138,12 +138,12 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2150,
+      "views": 2151,
       "videos_count": 24,
       "shorts_count": 24,
       "long_count": 0,
       "uploads_90d": 24,
-      "shorts_views_90d": 2150,
+      "shorts_views_90d": 2151,
       "watch_hours_est_365d": 0.0,
       "total_likes": 33,
       "total_comments": 1,
@@ -175,17 +175,36 @@
   ],
   "videos": [
     {
+      "video_id": "fBZKseFyfqo",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Cómo se mueven solas las rocas del Valle de la Muerte?",
+      "published_at": "2026-12-26T12:21:24Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 46,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/fBZKseFyfqo/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/fBZKseFyfqo",
+      "audit_score": 96,
+      "vision_score": 84,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_jorge_tiktok"
+    },
+    {
       "video_id": "dKiM6xJAvFA",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Brillas en la oscuridad? El secreto de tu cuerpo",
       "published_at": "2026-12-26T01:27:49Z",
-      "views": 170,
+      "views": 195,
       "likes": 7,
       "comments": 0,
       "duration_seconds": 37,
       "format": "Short",
-      "like_rate_pct": 4.1,
+      "like_rate_pct": 3.6,
       "thumbnail": "https://i.ytimg.com/vi/dKiM6xJAvFA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/dKiM6xJAvFA",
       "audit_score": 100,
@@ -237,12 +256,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué crees que todos te miran y es mentira",
       "published_at": "2026-12-25T17:25:19Z",
-      "views": 53,
+      "views": 57,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 60,
       "format": "Short",
-      "like_rate_pct": 3.8,
+      "like_rate_pct": 3.5,
       "thumbnail": "https://i.ytimg.com/vi/UcnuL6NCvoM/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/UcnuL6NCvoM",
       "audit_score": 100,
@@ -351,7 +370,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Don't Toothpaste Stripes Mix?",
       "published_at": "2026-12-24T20:33:16Z",
-      "views": 183,
+      "views": 184,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 52,
@@ -427,7 +446,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿La arena de las playas sirve para construir edificios?",
       "published_at": "2026-12-24T12:31:36Z",
-      "views": 317,
+      "views": 318,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 46,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "C5X0IqG8F5w",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Cómo duplicar tu memoria hoy?",
-      "published_at": "2026-12-19T12:19:51Z",
-      "views": 210,
-      "likes": 5,
-      "comments": 0,
-      "duration_seconds": 43,
-      "format": "Short",
-      "like_rate_pct": 2.4,
-      "thumbnail": "https://i.ytimg.com/vi/C5X0IqG8F5w/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/C5X0IqG8F5w",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-26T10:54:36+00:00",
+    "updated_at": "2026-12-26T12:21:50+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1280.4,
+      "views_per_day": 1282.3,
       "subs_per_week": 12.7,
       "history_tail": [
         {
@@ -1151,27 +1151,27 @@
         },
         {
           "date": "2026-12-26",
-          "ts": "2026-12-26T10:54:36+00:00",
+          "ts": "2026-12-26T12:21:50+00:00",
           "subscribers": 37,
-          "views": 27859,
-          "videos": 114,
-          "shorts_views": 20372,
+          "views": 27890,
+          "videos": 115,
+          "shorts_views": 20398,
           "shorts_subs": 19,
           "politic_views": 2697,
           "politic_subs": 9,
-          "imperios_views": 2640,
+          "imperios_views": 2644,
           "imperios_subs": 7,
-          "explained_en_views": 2150,
+          "explained_en_views": 2151,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 536.1,
+      "avg_curiosidades_short_views": 523.0,
       "avg_politic_short_views": 118.7,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
-      "pending_curiosidades": 11,
+      "pending_curiosidades": 10,
       "pending_politica": 1,
       "pending_imperios": 7,
       "pending_english": 12,
@@ -1219,14 +1219,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2150 v) e Imperios (2640 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2151 v) e Imperios (2644 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 536 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 523 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1264,14 +1264,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2150 v) e Imperios (2640 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2151 v) e Imperios (2644 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 536 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 523 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1365,12 +1365,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El misterio geológico de las piedras que se deslizan solas en el Valle de la Muerte",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué los pulpos tienen tres corazones y sangre de un sorprendente color azul",
       "format": "9:16"
     },
@@ -1390,6 +1384,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "El fenómeno físico que hace que las pompas de jabón formen figuras geométricas",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Por qué el sentido del olfato está conectado directamente a nuestros recuerdos más antiguos",
       "format": "9:16"
     },
     {
