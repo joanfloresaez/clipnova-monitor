@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-27T14:19:48+00:00",
+  "generated_at": "2026-12-27T14:54:51+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28385,
+    "views": 28392,
     "videos": 123,
     "best_tier1_pct": 12.11,
     "best_tier2_pct": 1.1,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 20773,
+      "views": 20777,
       "videos_count": 41,
       "shorts_count": 41,
       "long_count": 0,
       "uploads_90d": 41,
-      "shorts_views_90d": 20773,
+      "shorts_views_90d": 20777,
       "watch_hours_est_365d": 0.0,
       "total_likes": 307,
       "total_comments": 0,
-      "avg_views_per_video": 506.7,
+      "avg_views_per_video": 506.8,
       "like_rate_pct": 1.48,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2237,
+      "views": 2240,
       "videos_count": 27,
       "shorts_count": 27,
       "long_count": 0,
       "uploads_90d": 27,
-      "shorts_views_90d": 2237,
+      "shorts_views_90d": 2240,
       "watch_hours_est_365d": 0.0,
       "total_likes": 33,
       "total_comments": 1,
-      "avg_views_per_video": 82.9,
-      "like_rate_pct": 1.48,
+      "avg_views_per_video": 83.0,
+      "like_rate_pct": 1.47,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.21,
@@ -180,7 +180,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Restaurant Menus Trick You!",
       "published_at": "2026-12-27T14:19:47Z",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -199,7 +199,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las nubes no se caen si pesan millones?",
       "published_at": "2026-12-27T12:20:02Z",
-      "views": 8,
+      "views": 11,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 53,
@@ -218,7 +218,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las estatuas cambian de color?",
       "published_at": "2026-12-27T01:30:47Z",
-      "views": 187,
+      "views": 188,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 37,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-27T14:19:48+00:00",
+    "updated_at": "2026-12-27T14:54:51+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1236.0,
+      "views_per_day": 1236.4,
       "subs_per_week": 12.4,
       "history_tail": [
         {
@@ -1151,23 +1151,23 @@
         },
         {
           "date": "2026-12-27",
-          "ts": "2026-12-27T14:19:48+00:00",
+          "ts": "2026-12-27T14:54:51+00:00",
           "subscribers": 38,
-          "views": 28385,
+          "views": 28392,
           "videos": 123,
-          "shorts_views": 20773,
+          "shorts_views": 20777,
           "shorts_subs": 20,
           "politic_views": 2716,
           "politic_subs": 9,
           "imperios_views": 2659,
           "imperios_subs": 7,
-          "explained_en_views": 2237,
+          "explained_en_views": 2240,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 506.7,
+      "avg_curiosidades_short_views": 506.8,
       "avg_politic_short_views": 114.1,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
@@ -1219,7 +1219,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2237 v) e Imperios (2659 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2240 v) e Imperios (2659 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1264,7 +1264,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2237 v) e Imperios (2659 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2240 v) e Imperios (2659 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
