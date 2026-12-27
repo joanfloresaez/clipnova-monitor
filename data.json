@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-27T10:54:26+00:00",
+  "generated_at": "2026-12-27T12:19:59+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28327,
-    "videos": 121,
+    "views": 28365,
+    "videos": 122,
     "best_tier1_pct": 12.11,
     "best_tier2_pct": 1.1,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 20719,
-      "videos_count": 40,
-      "shorts_count": 40,
+      "views": 20756,
+      "videos_count": 41,
+      "shorts_count": 41,
       "long_count": 0,
-      "uploads_90d": 40,
-      "shorts_views_90d": 20719,
+      "uploads_90d": 41,
+      "shorts_views_90d": 20756,
       "watch_hours_est_365d": 0.0,
       "total_likes": 307,
       "total_comments": 0,
-      "avg_views_per_video": 518.0,
+      "avg_views_per_video": 506.2,
       "like_rate_pct": 1.48,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,12 +98,12 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2658,
+      "views": 2659,
       "videos_count": 18,
       "shorts_count": 18,
       "long_count": 0,
       "uploads_90d": 18,
-      "shorts_views_90d": 2658,
+      "shorts_views_90d": 2659,
       "watch_hours_est_365d": 0.0,
       "total_likes": 63,
       "total_comments": 0,
@@ -175,17 +175,36 @@
   ],
   "videos": [
     {
+      "video_id": "MhRLoeLNrEY",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Por qué las nubes no se caen si pesan millones?",
+      "published_at": "2026-12-27T12:19:33Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 53,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/MhRLoeLNrEY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/MhRLoeLNrEY",
+      "audit_score": 96,
+      "vision_score": 85,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_alvaro_mystery"
+    },
+    {
       "video_id": "tA7NtwiCgdc",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las estatuas cambian de color?",
       "published_at": "2026-12-27T01:30:47Z",
-      "views": 141,
+      "views": 178,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 37,
       "format": "Short",
-      "like_rate_pct": 1.4,
+      "like_rate_pct": 1.1,
       "thumbnail": "https://i.ytimg.com/vi/tA7NtwiCgdc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/tA7NtwiCgdc",
       "audit_score": 100,
@@ -237,7 +256,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "La trampa mental que te hace ignorar las alertas",
       "published_at": "2026-12-26T17:18:07Z",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 55,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "cOx9ecYRRuI",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Por qué el tiempo vuela tan rápido hoy?",
-      "published_at": "2026-12-20T12:18:35Z",
-      "views": 321,
-      "likes": 4,
-      "comments": 0,
-      "duration_seconds": 38,
-      "format": "Short",
-      "like_rate_pct": 1.2,
-      "thumbnail": "https://i.ytimg.com/vi/cOx9ecYRRuI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/cOx9ecYRRuI",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-27T10:54:26+00:00",
+    "updated_at": "2026-12-27T12:19:59+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1232.6,
+      "views_per_day": 1234.8,
       "subs_per_week": 12.4,
       "history_tail": [
         {
@@ -1151,15 +1151,15 @@
         },
         {
           "date": "2026-12-27",
-          "ts": "2026-12-27T10:54:26+00:00",
+          "ts": "2026-12-27T12:19:59+00:00",
           "subscribers": 38,
-          "views": 28327,
-          "videos": 121,
-          "shorts_views": 20719,
+          "views": 28365,
+          "videos": 122,
+          "shorts_views": 20756,
           "shorts_subs": 20,
           "politic_views": 2716,
           "politic_subs": 9,
-          "imperios_views": 2658,
+          "imperios_views": 2659,
           "imperios_subs": 7,
           "explained_en_views": 2234,
           "explained_en_subs": 2
@@ -1167,11 +1167,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 518.0,
+      "avg_curiosidades_short_views": 506.2,
       "avg_politic_short_views": 114.1,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
-      "pending_curiosidades": 19,
+      "pending_curiosidades": 17,
       "pending_politica": 13,
       "pending_imperios": 13,
       "pending_english": 20,
@@ -1219,14 +1219,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2234 v) e Imperios (2658 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2234 v) e Imperios (2659 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 518 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 506 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1264,14 +1264,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2234 v) e Imperios (2658 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2234 v) e Imperios (2659 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 518 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 506 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1365,18 +1365,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El curioso motivo por el cual los flamencos no se congelan en el agua fría",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
-      "topic": "Por qué las nubes parecen flotar a pesar de pesar millones de toneladas",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "La razón científica por la que el café caliente sabe diferente según la taza",
       "format": "9:16"
     },
@@ -1390,6 +1378,18 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "Por qué los gatos caen siempre de pie gracias a la física de rotación",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "El fenómeno físico que hace que las pompas de jabón formen colores arcoíris",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Por qué las papas fritas crujen y qué determina su textura perfecta",
       "format": "9:16"
     },
     {
