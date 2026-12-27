@@ -1,7 +1,7 @@
 {
   "name": "ClipNova Monitor · YouTube 24/7",
   "short_name": "ClipNova",
-  "description": "Monitorea tus canales ClipNova Shorts y Clipnova politic, videos publicados, progreso a monetización YouTube y mejoras IA.",
+  "description": "Monitorea tus 4 canales (ClipNova Shorts, Clipnova politic, ClipNova Imperios y NovaExplained), videos publicados, progreso YPP y mejoras IA.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
