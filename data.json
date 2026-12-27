@@ -1,6 +1,6 @@
 {
   "app_name": "ClipNova Monitor",
-  "version": "7.4.0",
+  "version": "8.4.0",
   "generated_at": "2026-12-27T17:18:13+00:00",
   "timezone": "America/Santiago",
   "totals": {
@@ -100,11 +100,11 @@
       "subscribers": 7,
       "views": 2659,
       "videos_count": 19,
-      "shorts_count": 19,
-      "long_count": 0,
+      "shorts_count": 17,
+      "long_count": 2,
       "uploads_90d": 19,
       "shorts_views_90d": 2659,
-      "watch_hours_est_365d": 0.0,
+      "watch_hours_est_365d": 0.02,
       "total_likes": 63,
       "total_comments": 0,
       "avg_views_per_video": 139.9,
@@ -526,10 +526,10 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 160,
-      "format": "Short",
+      "format": "16:9 Largo",
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/X6UEpG4P9JM/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/X6UEpG4P9JM",
+      "url": "https://youtu.be/X6UEpG4P9JM",
       "audit_score": null,
       "vision_score": null,
       "visual_engine": "",
@@ -811,10 +811,10 @@
       "likes": 0,
       "comments": 0,
       "duration_seconds": 136,
-      "format": "Short",
+      "format": "16:9 Largo",
       "like_rate_pct": 0.0,
       "thumbnail": "https://i.ytimg.com/vi/Q0g3vK4Jitk/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/Q0g3vK4Jitk",
+      "url": "https://youtu.be/Q0g3vK4Jitk",
       "audit_score": null,
       "vision_score": null,
       "visual_engine": "",
@@ -1300,65 +1300,125 @@
     {
       "slot": "curiosidades_1",
       "hour": "09:00",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "channel": "ClipNova Shorts",
       "aspect_ratio": "9:16",
       "label": "Short Curiosidades Mañana (Ciencia / Ingeniería)"
     },
     {
-      "slot": "politica_1",
-      "hour": "12:30",
-      "channel": "Clipnova politic",
-      "aspect_ratio": "9:16",
-      "label": "Short Geopolítica / IA Mediodía (9:16 · Intercalado 50/50)"
-    },
-    {
-      "slot": "curiosidades_2",
-      "hour": "15:30",
-      "channel": "ClipNova Shorts",
-      "aspect_ratio": "9:16",
-      "label": "Short Curiosidades Tarde (Historia / Misterios)"
-    },
-    {
-      "slot": "politica_2",
-      "hour": "19:00",
-      "channel": "Clipnova politic",
-      "aspect_ratio": "16:9",
-      "label": "Dossier Global 16:9 (4-5 min · Intercalado Geopolítica / Avance IA)"
-    },
-    {
-      "slot": "curiosidades_3",
-      "hour": "21:30",
-      "channel": "ClipNova Shorts",
-      "aspect_ratio": "9:16",
-      "label": "Short Curiosidades Noche (Psicología / Datos Virales)"
-    },
-    {
       "slot": "english_1",
       "hour": "11:00",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "channel": "ClipNova Explained",
       "aspect_ratio": "9:16",
       "label": "English Short #1 (USA/UK High RPM · Science & Engineering)"
     },
     {
-      "slot": "english_2",
-      "hour": "17:00",
-      "channel": "ClipNova Explained",
+      "slot": "politica_1",
+      "hour": "12:30",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "channel": "Clipnova politic",
       "aspect_ratio": "9:16",
-      "label": "English Short #2 (USA/UK High RPM · Mysteries & History)"
+      "label": "Short Geopolítica / IA Mediodía (9:16 · Intercalado 50/50)"
     },
     {
       "slot": "imperios_short",
       "hour": "14:00",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "channel": "ClipNova Imperios",
       "aspect_ratio": "9:16",
       "label": "Imperios Short (Psicología Oscura, Fraudes y Dinero)"
     },
     {
+      "slot": "english_2",
+      "hour": "17:00",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "channel": "ClipNova Explained",
+      "aspect_ratio": "9:16",
+      "label": "English Short #2 (USA/UK High RPM · Mysteries & History)"
+    },
+    {
+      "slot": "politica_2",
+      "hour": "19:00",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "channel": "Clipnova politic",
+      "aspect_ratio": "16:9",
+      "label": "Dossier Global 16:9 (4-5 min · Intercalado Geopolítica / Avance IA)"
+    },
+    {
       "slot": "imperios_doc",
       "hour": "20:15",
+      "weekdays": [
+        1,
+        3
+      ],
       "channel": "ClipNova Imperios",
       "aspect_ratio": "16:9",
-      "label": "Documental Imperios 16:9 (Caída de Imperios y Fraudes Millonarios)"
+      "label": "Documental Imperios 16:9 (Mar/Jue · Fraudes y Caída de Imperios)"
+    },
+    {
+      "slot": "curiosidades_3",
+      "hour": "21:30",
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "channel": "ClipNova Shorts",
+      "aspect_ratio": "9:16",
+      "label": "Short Curiosidades Noche (Psicología / Datos Virales)"
     }
   ],
   "upcoming_ideas": [

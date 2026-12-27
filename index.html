@@ -2,7 +2,7 @@
 <html lang="es-CL">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#0b1120" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -278,7 +278,7 @@
         <div>
           <span class="pill gold">⚡ FÁBRICA 24/7 EN LA NUBE</span>
           <div style="font-size:14.5px;font-weight:800;margin-top:6px;" id="nextSlotTitle">Calculando próximo envío...</div>
-          <div class="muted-note" id="nextSlotSub">5 videos diarios automáticos (PC apagado)</div>
+          <div class="muted-note" id="nextSlotSub">7-8 videos/día automáticos en 4 canales (PC apagado)</div>
         </div>
         <div style="text-align:right;flex-shrink:0;">
           <div style="font-size:20px;font-weight:900;color:var(--lime);" id="nextCountdown">--:--</div>
@@ -289,7 +289,7 @@
       <div class="card">
         <div class="card-title">
           <span>Tus Canales Conectados</span>
-          <span class="pill">v6.0 Vision QA</span>
+          <span class="pill">v8.4 Motion 2.5D</span>
         </div>
         <div id="channelsSummary"></div>
       </div>
@@ -444,23 +444,56 @@
       `;
     }
 
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (m) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+    }[m]));
+    const safeUrl = (u) => {
+      const s = String(u ?? "").trim();
+      return /^https:\/\//i.test(s) ? esc(s) : "#";
+    };
+    const fmtDur = (sec) => {
+      const n = Math.max(0, Math.round(Number(sec || 0)));
+      if (!n) return "";
+      if (n < 60) return `${n}s`;
+      const m = Math.floor(n / 60);
+      const r = n % 60;
+      return `${m}:${String(r).padStart(2, "0")}`;
+    };
+
     const CH_ICONS = { shorts: "✨", politics: "🏛️", imperios: "💼", explained_en: "🌍" };
     const CH_SHORT_LBL = { shorts: "✨ Curiosidades", politics: "🏛️ Política", imperios: "💼 Imperios", explained_en: "🌍 English" };
+    const ENGINE_LBL = {
+      toon_ink: "Toon-Ink",
+      macro_chiaroscuro: "Macro Doc",
+      hybrid_v6: "Clásico 2.5D",
+      politic_cinema: "Politic Cinema",
+      politic_editorial: "Politic Doc",
+      politic_news_flash: "News Flash",
+      politic_geopolitics: "Geo Map",
+      politic_ai_tech: "Politic IA",
+    };
 
     function videoCardHtml(v) {
       const badge = CH_SHORT_LBL[v.channel_key] || "✨ ClipNova";
-      const auditTxt = v.audit_score ? ` · IA ${v.audit_score}/100` : "";
+      const fmtTxt = v.format === "16:9 Largo" ? "16:9" : "Short";
+      const durTxt = fmtDur(v.duration_seconds);
+      const metaFmt = durTxt ? `${fmtTxt} · ${durTxt}` : fmtTxt;
+      const engLbl = v.visual_engine ? (ENGINE_LBL[v.visual_engine] || v.visual_engine) : "";
+      const auditTxt = v.audit_score != null ? ` · IA ${Number(v.audit_score)}/100` : "";
+      const visTxt = v.vision_score != null ? ` · 👁️ ${Number(v.vision_score)}` : "";
       const dt = v.published_at ? new Date(v.published_at).toLocaleDateString("es-CL", { day: "2-digit", month: "short" }) : "";
       return `
-        <a class="video-item" href="${v.url}" target="_blank" rel="noopener">
-          <img class="video-thumb" src="${v.thumbnail}" alt="" loading="lazy" />
+        <a class="video-item" href="${safeUrl(v.url)}" target="_blank" rel="noopener">
+          <img class="video-thumb" src="${safeUrl(v.thumbnail)}" alt="" loading="lazy" />
           <div class="video-meta">
-            <div class="video-title">${v.title}</div>
+            <div class="video-title">${esc(v.title)}</div>
             <div class="video-sub">
-              <span>${badge}</span>
+              <span>${esc(badge)}</span>
+              <span>${esc(metaFmt)}</span>
+              ${engLbl ? `<span class="pill" style="padding:2px 7px;font-size:10px;">${esc(engLbl)}</span>` : ""}
               <span>👁️ ${fmt(v.views)}</span>
               <span>👍 ${fmt(v.likes)}</span>
-              <span>${dt}${auditTxt}</span>
+              <span>${esc(dt)}${esc(auditTxt)}${esc(visTxt)}</span>
             </div>
           </div>
         </a>
@@ -475,20 +508,41 @@
         : `<div class="card muted-note">Aún no hay videos en este filtro.</div>`;
     }
 
-    function updateCountdown() {
-      if (!appData || !appData.schedule) return;
-      // Hora actual en America/Santiago
+    function chileWeekdayAndSeconds() {
       const now = new Date();
+      const wdShort = new Intl.DateTimeFormat("en-US", { timeZone: "America/Santiago", weekday: "short" }).format(now);
+      const wdMap = { Mon: 0, Tue: 1, Wed: 2, Thu: 3, Fri: 4, Sat: 5, Sun: 6 };
+      const curWd = wdMap[wdShort] ?? ((now.getDay() + 6) % 7);
       const clStr = now.toLocaleTimeString("en-GB", { timeZone: "America/Santiago", hour12: false });
       const [hh, mm, ss] = clStr.split(":").map(Number);
-      const curSec = hh * 3600 + mm * 60 + ss;
+      return { curWd, curSec: hh * 3600 + mm * 60 + ss };
+    }
+
+    function formatWeekdaysEs(wds) {
+      if (!Array.isArray(wds) || wds.length === 0 || wds.length >= 7) return "Diario";
+      const names = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
+      return wds.map((d) => names[d] || "").filter(Boolean).join(" · ");
+    }
+
+    function updateCountdown() {
+      if (!appData || !appData.schedule) return;
+      const { curWd, curSec } = chileWeekdayAndSeconds();
 
       let best = null, bestDiff = Infinity;
       for (const s of appData.schedule) {
-        const [sh, sm] = s.hour.split(":").map(Number);
-        let diff = (sh * 3600 + sm * 60) - curSec;
-        if (diff <= 0) diff += 86400;
-        if (diff < bestDiff) { bestDiff = diff; best = s; }
+        const [sh, sm] = String(s.hour || "00:00").split(":").map(Number);
+        const slotSec = sh * 3600 + sm * 60;
+        const wds = Array.isArray(s.weekdays) && s.weekdays.length ? s.weekdays : [0, 1, 2, 3, 4, 5, 6];
+        for (let dayOffset = 0; dayOffset <= 7; dayOffset++) {
+          const wd = (curWd + dayOffset) % 7;
+          if (!wds.includes(wd)) continue;
+          const diff = dayOffset * 86400 + slotSec - curSec;
+          if (diff > 0 && diff < bestDiff) {
+            bestDiff = diff;
+            best = s;
+            break;
+          }
+        }
       }
       if (best) {
         const dh = Math.floor(bestDiff / 3600);
@@ -519,7 +573,7 @@
         return `
           <div class="channel-row">
             <div class="channel-head">
-              <span class="channel-name">${ico} ${c.title}</span>
+              <span class="channel-name">${ico} ${esc(c.title)}</span>
               <span class="pill ${c.connected ? "" : "gold"}">${c.connected ? "Conectado" : "Pendiente OAuth"}</span>
             </div>
             <div class="mini-stats">
@@ -528,12 +582,12 @@
               <div><strong>${fmt(c.videos_count)}</strong><span>Videos</span></div>
             </div>
             <div class="progress-wrap">
-              <div class="progress-head"><span>Avance Nivel 1 (500 subs)</span><strong style="color:var(--lime)">${t1.overall_pct.toFixed(1)}%</strong></div>
-              <div class="bar"><i style="width:${Math.max(2, t1.overall_pct)}%;background:linear-gradient(90deg,#c6f94d,#34d399)"></i></div>
+              <div class="progress-head"><span>Avance Nivel 1 (500 subs)</span><strong style="color:var(--lime)">${Number(t1.overall_pct || 0).toFixed(1)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, Number(t1.overall_pct || 0))}%;background:linear-gradient(90deg,#c6f94d,#34d399)"></i></div>
             </div>
             <div class="progress-wrap">
-              <div class="progress-head"><span>Avance AdSense (1.000 subs)</span><strong style="color:var(--gold)">${t2.overall_pct.toFixed(2)}%</strong></div>
-              <div class="bar"><i style="width:${Math.max(2, t2.overall_pct)}%;background:linear-gradient(90deg,#f2b705,#fb923c)"></i></div>
+              <div class="progress-head"><span>Avance AdSense (1.000 subs)</span><strong style="color:var(--gold)">${Number(t2.overall_pct || 0).toFixed(2)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, Number(t2.overall_pct || 0))}%;background:linear-gradient(90deg,#f2b705,#fb923c)"></i></div>
             </div>
           </div>
         `;
@@ -541,7 +595,7 @@
 
       // Recientes en Resumen
       const recents = (data.videos || []).slice(0, 4);
-      document.getElementById("homeVidCount").textContent = `${(data.videos || []).length} total`;
+      document.getElementById("homeVidCount").textContent = `Últimos ${(data.videos || []).length} de ${fmt(t.videos)}`;
       document.getElementById("homeRecentVideos").innerHTML = recents.map(videoCardHtml).join("");
 
       // Tab Monetización detallado (4 canales)
@@ -552,7 +606,7 @@
         return `
           <div class="channel-row" style="margin-top:12px;">
             <div class="channel-head">
-              <span class="channel-name">${ico} ${c.title}</span>
+              <span class="channel-name">${ico} ${esc(c.title)}</span>
               <span class="pill sky">Prom. ${fmt(c.avg_views_per_video)} vistas/vid</span>
             </div>
             <div class="ring-grid">
@@ -569,20 +623,20 @@
             </div>
 
             <div class="progress-wrap">
-              <div class="progress-head"><span>Suscriptores (${fmt(c.subscribers)} / 1.000)</span><strong>${t2.subs_pct.toFixed(1)}%</strong></div>
-              <div class="bar"><i style="width:${Math.max(2, t2.subs_pct)}%;background:var(--sky)"></i></div>
+              <div class="progress-head"><span>Suscriptores (${fmt(c.subscribers)} / 1.000)</span><strong>${Number(t2.subs_pct || 0).toFixed(1)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, Number(t2.subs_pct || 0))}%;background:var(--sky)"></i></div>
             </div>
             <div class="progress-wrap">
-              <div class="progress-head"><span>Vistas Shorts 90d (${fmt(c.shorts_views_90d)} / 3M)</span><strong>${t1.shorts_pct.toFixed(2)}%</strong></div>
-              <div class="bar"><i style="width:${Math.max(2, t1.shorts_pct)}%;background:var(--lime)"></i></div>
+              <div class="progress-head"><span>Vistas Shorts 90d (${fmt(c.shorts_views_90d)} / 3M)</span><strong>${Number(t1.shorts_pct || 0).toFixed(2)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, Number(t1.shorts_pct || 0))}%;background:var(--lime)"></i></div>
             </div>
             <div class="progress-wrap">
-              <div class="progress-head"><span>Horas Videos Largos est. (${c.watch_hours_est_365d}h / 4.000h)</span><strong>${t2.hours_pct.toFixed(2)}%</strong></div>
-              <div class="bar"><i style="width:${Math.max(2, t2.hours_pct)}%;background:var(--gold)"></i></div>
+              <div class="progress-head"><span>Horas Videos Largos est. (${esc(c.watch_hours_est_365d)}h / 4.000h)</span><strong>${Number(t2.hours_pct || 0).toFixed(2)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, Number(t2.hours_pct || 0))}%;background:var(--gold)"></i></div>
             </div>
             <div class="progress-wrap">
-              <div class="progress-head"><span>Videos públicos últimos 90d (${c.uploads_90d} / 3)</span><strong>${t1.uploads_pct.toFixed(0)}%</strong></div>
-              <div class="bar"><i style="width:${Math.max(2, t1.uploads_pct)}%;background:var(--emerald)"></i></div>
+              <div class="progress-head"><span>Videos públicos últimos 90d (${fmt(c.uploads_90d)} / 3)</span><strong>${Number(t1.uploads_pct || 0).toFixed(0)}%</strong></div>
+              <div class="bar"><i style="width:${Math.max(2, Number(t1.uploads_pct || 0))}%;background:var(--emerald)"></i></div>
             </div>
           </div>
         `;
@@ -594,22 +648,26 @@
       document.getElementById("upcomingList").innerHTML = (data.upcoming_ideas || []).map((u) => `
         <div class="schedule-row">
           <div style="padding-right:8px;">
-            <div style="font-weight:700;">${u.topic}</div>
-            <div class="muted-note">${u.channel} · ${u.format}</div>
+            <div style="font-weight:700;">${esc(u.topic)}</div>
+            <div class="muted-note">${esc(u.channel)} · ${esc(u.format)}</div>
           </div>
-          <span class="pill ${u.channel_key === "politics" ? "sky" : ""}">${u.format}</span>
+          <span class="pill ${u.channel_key === "politics" ? "sky" : ""}">${esc(u.format)}</span>
         </div>
       `).join("");
 
-      // Horarios
-      document.getElementById("scheduleList").innerHTML = (data.schedule || []).map((s) => `
-        <div class="schedule-row">
-          <div><strong>${s.hour}</strong> · ${s.channel}</div>
-          <span class="pill gold">${s.aspect_ratio}</span>
-        </div>
-      `).join("");
+      // Horarios reales (con días para slots no diarios como imperios_doc)
+      document.getElementById("scheduleList").innerHTML = (data.schedule || []).map((s) => {
+        const wds = Array.isArray(s.weekdays) ? s.weekdays : [0, 1, 2, 3, 4, 5, 6];
+        const freqTag = wds.length < 7 ? ` · <span style="color:var(--sky);font-weight:700;">${esc(formatWeekdaysEs(wds))}</span>` : "";
+        return `
+          <div class="schedule-row">
+            <div><strong>${esc(s.hour)}</strong> · ${esc(s.channel)}${freqTag}</div>
+            <span class="pill gold">${esc(s.aspect_ratio)}</span>
+          </div>
+        `;
+      }).join("");
 
-      if (data.cloud_actions_url) {
+      if (data.cloud_actions_url && /^https:\/\//i.test(String(data.cloud_actions_url))) {
         document.getElementById("cloudActionsBtn").href = data.cloud_actions_url;
       }
 
@@ -637,31 +695,31 @@
         return "🎯 ";
       };
       document.getElementById("recsList").innerHTML = (data.recommendations || []).map((r) => {
-        const cls = (r.priority || "").toLowerCase();
-        const pillCls = cls === "alta" ? "rose" : (cls === "media" ? "gold" : (cls === "fuerte" ? "sky" : ""));
-        const stTxt = r.status ? `${statusIcon(r.status)}${r.status} · ` : "";
+        const clsRaw = String(r.priority || "").toLowerCase().replace(/[^a-z]/g, "");
+        const pillCls = clsRaw === "alta" ? "rose" : (clsRaw === "media" ? "gold" : (clsRaw === "fuerte" ? "sky" : ""));
+        const stTxt = r.status ? `${statusIcon(r.status)}${esc(r.status)} · ` : "";
         return `
-          <article class="rec-card ${cls}">
-            <span class="pill ${pillCls}">${stTxt}${r.category}</span>
-            <h3>${r.title}</h3>
-            <p>${r.detail}</p>
+          <article class="rec-card ${clsRaw}">
+            <span class="pill ${pillCls}">${stTxt}${esc(r.category)}</span>
+            <h3>${esc(r.title)}</h3>
+            <p>${esc(r.detail)}</p>
           </article>
         `;
       }).join("");
 
       const applied = gp.applied_upgrades || [];
       document.getElementById("appliedUpgradesList").innerHTML = applied.length
-        ? applied.map((item) => `<div style="padding:5px 0;border-bottom:1px solid var(--border);color:#e2e8f0;">✅ ${item}</div>`).join("")
+        ? applied.map((item) => `<div style="padding:5px 0;border-bottom:1px solid var(--border);color:#e2e8f0;">✅ ${esc(item)}</div>`).join("")
         : "Sin registros aún.";
 
       const roadmap = gp.resource_roadmap || [];
       document.getElementById("resourceRoadmapList").innerHTML = roadmap.map((rm) => `
         <div class="schedule-row">
           <div style="padding-right:8px;">
-            <div style="font-weight:700;">${rm.stage}</div>
-            <div class="muted-note">${rm.stack}</div>
+            <div style="font-weight:700;">${esc(rm.stage)}</div>
+            <div class="muted-note">${esc(rm.stack)}</div>
           </div>
-          <span class="pill gold">${rm.cost}</span>
+          <span class="pill gold">${esc(rm.cost)}</span>
         </div>
       `).join("");
 
