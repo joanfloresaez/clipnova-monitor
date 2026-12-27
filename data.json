@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-27T09:02:18+00:00",
+  "generated_at": "2026-12-27T10:54:26+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28324,
+    "views": 28327,
     "videos": 121,
     "best_tier1_pct": 12.11,
     "best_tier2_pct": 1.1,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 20716,
+      "views": 20719,
       "videos_count": 40,
       "shorts_count": 40,
       "long_count": 0,
       "uploads_90d": 40,
-      "shorts_views_90d": 20716,
+      "shorts_views_90d": 20719,
       "watch_hours_est_365d": 0.0,
       "total_likes": 307,
       "total_comments": 0,
-      "avg_views_per_video": 517.9,
+      "avg_views_per_video": 518.0,
       "like_rate_pct": 1.48,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las estatuas cambian de color?",
       "published_at": "2026-12-27T01:30:47Z",
-      "views": 140,
+      "views": 141,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 37,
@@ -294,7 +294,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo se mueven solas las rocas del Valle de la Muerte?",
       "published_at": "2026-12-26T12:21:56Z",
-      "views": 115,
+      "views": 116,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 46,
@@ -845,7 +845,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Lluvia de peces vivos en Honduras? Descubre",
       "published_at": "2026-12-22T12:31:34Z",
-      "views": 221,
+      "views": 222,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 48,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-27T09:02:18+00:00",
+    "updated_at": "2026-12-27T10:54:26+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1232.4,
+      "views_per_day": 1232.6,
       "subs_per_week": 12.4,
       "history_tail": [
         {
@@ -1151,11 +1151,11 @@
         },
         {
           "date": "2026-12-27",
-          "ts": "2026-12-27T09:02:18+00:00",
+          "ts": "2026-12-27T10:54:26+00:00",
           "subscribers": 38,
-          "views": 28324,
+          "views": 28327,
           "videos": 121,
-          "shorts_views": 20716,
+          "shorts_views": 20719,
           "shorts_subs": 20,
           "politic_views": 2716,
           "politic_subs": 9,
@@ -1167,7 +1167,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 517.9,
+      "avg_curiosidades_short_views": 518.0,
       "avg_politic_short_views": 114.1,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
