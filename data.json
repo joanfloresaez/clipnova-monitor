@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "7.4.0",
-  "generated_at": "2026-12-27T17:15:32+00:00",
+  "generated_at": "2026-12-27T17:18:13+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28439,
-    "videos": 124,
+    "views": 28441,
+    "videos": 125,
     "best_tier1_pct": 12.11,
     "best_tier2_pct": 1.1,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 20804,
+      "views": 20808,
       "videos_count": 41,
       "shorts_count": 41,
       "long_count": 0,
       "uploads_90d": 41,
-      "shorts_views_90d": 20804,
+      "shorts_views_90d": 20808,
       "watch_hours_est_365d": 0.0,
       "total_likes": 307,
       "total_comments": 0,
-      "avg_views_per_video": 507.4,
+      "avg_views_per_video": 507.5,
       "like_rate_pct": 1.48,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2717,
+      "views": 2716,
       "videos_count": 38,
       "shorts_count": 24,
       "long_count": 14,
       "uploads_90d": 38,
-      "shorts_views_90d": 2626,
+      "shorts_views_90d": 2625,
       "watch_hours_est_365d": 2.9,
       "total_likes": 48,
       "total_comments": 5,
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
       "views": 2659,
-      "videos_count": 18,
-      "shorts_count": 18,
+      "videos_count": 19,
+      "shorts_count": 19,
       "long_count": 0,
-      "uploads_90d": 18,
+      "uploads_90d": 19,
       "shorts_views_90d": 2659,
       "watch_hours_est_365d": 0.0,
       "total_likes": 63,
       "total_comments": 0,
-      "avg_views_per_video": 147.7,
+      "avg_views_per_video": 139.9,
       "like_rate_pct": 2.37,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2259,
+      "views": 2258,
       "videos_count": 27,
       "shorts_count": 27,
       "long_count": 0,
       "uploads_90d": 27,
-      "shorts_views_90d": 2259,
+      "shorts_views_90d": 2258,
       "watch_hours_est_365d": 0.0,
       "total_likes": 34,
       "total_comments": 1,
-      "avg_views_per_video": 83.7,
+      "avg_views_per_video": 83.6,
       "like_rate_pct": 1.51,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "Ni7Xo0CW7gM",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "¿Por qué caes siempre en esta trampa de precios?",
+      "published_at": "2026-12-27T17:17:45Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 63,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/Ni7Xo0CW7gM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Ni7Xo0CW7gM",
+      "audit_score": 100,
+      "vision_score": 87,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_alonso_noir"
+    },
+    {
       "video_id": "FFuZZaBEdEQ",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "GPT-Ada vs Claude Fable 5.2: 37.1 vs 15.6 benchmarks explicado",
       "published_at": "2026-12-27T15:50:23Z",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 55,
@@ -199,12 +218,12 @@
       "channel_title": "NovaExplained",
       "title": "Why Restaurant Menus Trick You!",
       "published_at": "2026-12-27T14:19:47Z",
-      "views": 23,
+      "views": 22,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 45,
       "format": "Short",
-      "like_rate_pct": 4.3,
+      "like_rate_pct": 4.5,
       "thumbnail": "https://i.ytimg.com/vi/ud8D8C49vJo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ud8D8C49vJo",
       "audit_score": 100,
@@ -218,7 +237,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las nubes no se caen si pesan millones?",
       "published_at": "2026-12-27T12:20:02Z",
-      "views": 38,
+      "views": 40,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 53,
@@ -237,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las estatuas cambian de color?",
       "published_at": "2026-12-27T01:30:47Z",
-      "views": 188,
+      "views": 190,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 37,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "uoZlbRTc8j4",
-      "channel_key": "imperios",
-      "channel_title": "ClipNova Imperios",
-      "title": "¡74.000 millones perdidos! El engaño de Enron",
-      "published_at": "2026-12-20T17:39:07Z",
-      "views": 6,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 68,
-      "format": "Short",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/uoZlbRTc8j4/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/uoZlbRTc8j4",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-27T17:15:32+00:00",
+    "updated_at": "2026-12-27T17:18:13+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 2,
-      "views_per_day": 1239.2,
+      "views_per_day": 1239.3,
       "subs_per_week": 12.4,
       "history_tail": [
         {
@@ -1151,29 +1151,29 @@
         },
         {
           "date": "2026-12-27",
-          "ts": "2026-12-27T17:15:32+00:00",
+          "ts": "2026-12-27T17:18:13+00:00",
           "subscribers": 38,
-          "views": 28439,
-          "videos": 124,
-          "shorts_views": 20804,
+          "views": 28441,
+          "videos": 125,
+          "shorts_views": 20808,
           "shorts_subs": 20,
-          "politic_views": 2717,
+          "politic_views": 2716,
           "politic_subs": 9,
           "imperios_views": 2659,
           "imperios_subs": 7,
-          "explained_en_views": 2259,
+          "explained_en_views": 2258,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 507.4,
+      "avg_curiosidades_short_views": 507.5,
       "avg_politic_short_views": 109.4,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
       "pending_curiosidades": 17,
       "pending_politica": 9,
-      "pending_imperios": 13,
+      "pending_imperios": 12,
       "pending_english": 19,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
@@ -1219,14 +1219,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2259 v) e Imperios (2659 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2258 v) e Imperios (2659 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 507 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 508 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1264,14 +1264,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2259 v) e Imperios (2659 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2258 v) e Imperios (2659 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 507 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 508 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1419,12 +1419,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Efecto Anclaje: cómo la primera cifra que ves manipula tus compras",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "Efecto de Mera Exposición: por qué te termina gustando lo que odiabas",
       "format": "9:16"
     },
@@ -1439,6 +1433,12 @@
       "channel_key": "imperios",
       "topic": "Efecto Carro Wagon: por qué compras solo porque todos los demás lo hacen",
       "format": "16:9"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "La psicología detrás del gaslighting en relaciones de pareja tóxicas",
+      "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
