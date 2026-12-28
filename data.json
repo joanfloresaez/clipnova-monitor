@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T11:12:34+00:00",
+  "generated_at": "2026-12-28T11:28:16+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28901,
+    "views": 28902,
     "videos": 127,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
@@ -18,12 +18,12 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 21171,
+      "views": 21172,
       "videos_count": 42,
       "shorts_count": 21,
       "long_count": 21,
       "uploads_90d": 42,
-      "shorts_views_90d": 5509,
+      "shorts_views_90d": 5510,
       "watch_hours_est_365d": 76.8,
       "total_likes": 310,
       "total_comments": 0,
@@ -408,7 +408,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo se mueven solas las rocas del Valle de la Muerte?",
       "published_at": "2026-12-26T12:21:56Z",
-      "views": 129,
+      "views": 130,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 46,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T11:12:34+00:00",
+    "updated_at": "2026-12-28T11:28:16+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1196.0,
+      "views_per_day": 1196.1,
       "subs_per_week": 11.7,
       "history_tail": [
         {
@@ -1166,11 +1166,11 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T11:12:34+00:00",
+          "ts": "2026-12-28T11:28:16+00:00",
           "subscribers": 38,
-          "views": 28901,
+          "views": 28902,
           "videos": 127,
-          "shorts_views": 21171,
+          "shorts_views": 21172,
           "shorts_subs": 20,
           "politic_views": 2750,
           "politic_subs": 9,
@@ -1186,10 +1186,10 @@
       "avg_politic_short_views": 110.6,
       "avg_politic_long_views": 6.4,
       "videos_over_1k": 8,
-      "pending_curiosidades": 16,
-      "pending_politica": 8,
-      "pending_imperios": 12,
-      "pending_english": 19,
+      "pending_curiosidades": 20,
+      "pending_politica": 13,
+      "pending_imperios": 11,
+      "pending_english": 21,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1440,103 +1440,103 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué el cuerpo humano se encoge ligeramente al final del día",
+      "topic": "La razón científica por la que el agua fría calma el hipo al instante",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué los gatos caen siempre de pie gracias a la física de rotación",
+      "topic": "Por qué las huellas de los perros son tan húmedas para regular su temperatura",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "El fenómeno físico que hace que las pompas de jabón formen colores arcoíris",
+      "topic": "El misterio físico por el cual el hielo cruje al entrar en contacto con el whisky",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "Por qué las papas fritas crujen y qué determina su textura perfecta",
+      "topic": "Por qué las manzanas flotan en el agua gracias a que contienen un 25% de aire",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La razón por la cual los camaleones cambian de color sin usar pigmentos",
+      "topic": "La razón biológica por la que bostezar en grupo enfría el cerebro humano",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "La crisis logística del mar Rojo y su impacto directo en los precios globales",
-      "format": "9:16"
-    },
-    {
-      "channel": "Clipnova politic",
-      "channel_key": "politics",
-      "topic": "La ruta marítima del Ártico: la nueva obsesión comercial de Rusia y China",
+      "topic": "El control del estrecho de Bab el-Mandeb: la garganta marítima que asfixia el comercio entre Asia y Europa",
       "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "El dominio del litio en el triángulo sudamericano: geopolítica de los minerales raros",
+      "topic": "Gemini Helium vs Gemini 4 Pro: qué significa realmente Pro en los nuevos modelos de Google",
       "format": "9:16"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "Google divide el trabajo de su IA: Neon diseña el plan y Gemini Helium ejecuta",
+      "topic": "La batalla del litio en el triángulo sudamericano: geopolítica de baterías entre EE.UU., China y la región",
+      "format": "9:16"
+    },
+    {
+      "channel": "Clipnova politic",
+      "channel_key": "politics",
+      "topic": "GOOGL Stock Jumps 3.8% as Gemini Helium Launch Boosts AI Optimism: Can GOOGL Reclaim $300?",
       "format": "16:9"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Efecto de Mera Exposición: por qué te termina gustando lo que odiabas",
+      "topic": "Efecto Forer: por qué crees que los horóscopos y test de personalidad describen exactamente tu vida",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Sesgo de Supervivencia: el error lógico que arruina tus decisiones financieras",
+      "topic": "Efecto señuelo: cómo los cines y supermercados manipulan tus compras con opciones absurdas",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Efecto Manada: por qué compras cosas solo porque los demás lo hacen",
+      "topic": "Efecto de mera exposición: cómo la repetición constante hace que compres cosas que no necesitas",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "La psicología detrás del gaslighting en relaciones de pareja tóxicas",
+      "topic": "Celsius Network: la caída de 4.700 millones de dólares en el criptoimperio que prometía intereses imposibles",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why plastic grocery bags are so annoying to open",
+      "topic": "Why ketchup bottles have that specific 550-degree numbering trick",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why sliding doors in stores always detect you too late",
+      "topic": "The ingenious engineering behind why stairs always have odd numbers",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why canned soda cans make that specific pop sound",
+      "topic": "Why grocery store carts always pull to one side on purpose",
       "format": "9:16"
     },
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why shopping carts always have that one squeaky wheel",
+      "topic": "The hidden reason why red traffic lights use that exact shade",
       "format": "9:16"
     }
   ],
