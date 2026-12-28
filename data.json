@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T17:13:04+00:00",
+  "generated_at": "2026-12-28T17:35:17+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 39,
-    "views": 28959,
-    "videos": 129,
+    "views": 28961,
+    "videos": 130,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
     "daily_quota": 7
@@ -18,12 +18,12 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 21223,
+      "views": 21226,
       "videos_count": 43,
       "shorts_count": 22,
       "long_count": 21,
       "uploads_90d": 43,
-      "shorts_views_90d": 5561,
+      "shorts_views_90d": 5564,
       "watch_hours_est_365d": 76.8,
       "total_likes": 311,
       "total_comments": 0,
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
       "views": 2682,
-      "videos_count": 19,
-      "shorts_count": 10,
+      "videos_count": 20,
+      "shorts_count": 11,
       "long_count": 9,
-      "uploads_90d": 19,
+      "uploads_90d": 20,
       "shorts_views_90d": 260,
       "watch_hours_est_365d": 14.2,
       "total_likes": 64,
       "total_comments": 0,
-      "avg_views_per_video": 141.2,
+      "avg_views_per_video": 134.1,
       "like_rate_pct": 2.39,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,12 +138,12 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2299,
+      "views": 2298,
       "videos_count": 27,
       "shorts_count": 18,
       "long_count": 9,
       "uploads_90d": 27,
-      "shorts_views_90d": 1367,
+      "shorts_views_90d": 1366,
       "watch_hours_est_365d": 5.9,
       "total_likes": 33,
       "total_comments": 1,
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "wpb4U6hztN8",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "Por qué el horóscopo siempre acierta en tu vida",
+      "published_at": "2026-12-28T17:34:47Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 57,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/wpb4U6hztN8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/wpb4U6hztN8",
+      "audit_score": 100,
+      "vision_score": 85,
+      "visual_engine": "macro_chiaroscuro",
+      "voice": "hf_cronos_epic"
+    },
+    {
       "video_id": "EsrTIaIhMTY",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "Litio sudamericano: El tablero estratégico entre China, EE.UU. y la región",
       "published_at": "2026-12-28T16:06:32Z",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 57,
@@ -199,7 +218,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el agua fría detiene el hipo al instante?",
       "published_at": "2026-12-28T12:36:40Z",
-      "views": 44,
+      "views": 47,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 44,
@@ -218,7 +237,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué tu taza cambia el sabor del café?",
       "published_at": "2026-12-28T01:36:17Z",
-      "views": 172,
+      "views": 171,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 31,
@@ -294,7 +313,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Restaurant Menus Trick You!",
       "published_at": "2026-12-27T14:19:47Z",
-      "views": 60,
+      "views": 59,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 45,
@@ -313,7 +332,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las nubes no se caen si pesan millones?",
       "published_at": "2026-12-27T12:20:02Z",
-      "views": 110,
+      "views": 111,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 53,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "Tmzeo85LKzU",
-      "channel_key": "explained_en",
-      "channel_title": "NovaExplained",
-      "title": "Why Are Airplane Seats Always Blue?",
-      "published_at": "2026-12-21T14:33:04Z",
-      "views": 171,
-      "likes": 2,
-      "comments": 0,
-      "duration_seconds": 51,
-      "format": "Short",
-      "like_rate_pct": 1.2,
-      "thumbnail": "https://i.ytimg.com/vi/Tmzeo85LKzU/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/Tmzeo85LKzU",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T17:13:04+00:00",
+    "updated_at": "2026-12-28T17:35:17+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1199.2,
+      "views_per_day": 1199.3,
       "subs_per_week": 12.1,
       "history_tail": [
         {
@@ -1166,17 +1166,17 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T17:13:04+00:00",
+          "ts": "2026-12-28T17:35:17+00:00",
           "subscribers": 39,
-          "views": 28959,
-          "videos": 129,
-          "shorts_views": 21223,
+          "views": 28961,
+          "videos": 130,
+          "shorts_views": 21226,
           "shorts_subs": 20,
           "politic_views": 2755,
           "politic_subs": 10,
           "imperios_views": 2682,
           "imperios_subs": 7,
-          "explained_en_views": 2299,
+          "explained_en_views": 2298,
           "explained_en_subs": 2
         }
       ]
@@ -1188,7 +1188,7 @@
       "videos_over_1k": 8,
       "pending_curiosidades": 19,
       "pending_politica": 12,
-      "pending_imperios": 11,
+      "pending_imperios": 10,
       "pending_english": 21,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
@@ -1234,7 +1234,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2682 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2298 v) e Imperios (2682 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1279,7 +1279,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2682 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2298 v) e Imperios (2682 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1494,12 +1494,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Efecto Forer: por qué crees que los horóscopos y test de personalidad describen exactamente tu vida",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "Efecto señuelo: cómo los cines y supermercados manipulan tus compras con opciones absurdas",
       "format": "9:16"
     },
@@ -1513,6 +1507,12 @@
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
       "topic": "Celsius Network: la caída de 4.700 millones de dólares en el criptoimperio que prometía intereses imposibles",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "Efecto Pygmalion: cómo las altas o bajas expectativas de tus jefes manipulan tu rendimiento real",
       "format": "9:16"
     },
     {
