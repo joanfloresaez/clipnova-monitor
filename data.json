@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T20:27:25+00:00",
+  "generated_at": "2026-12-28T21:00:34+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 39,
-    "views": 28985,
+    "views": 28990,
     "videos": 131,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 21237,
+      "views": 21244,
       "videos_count": 43,
       "shorts_count": 22,
       "long_count": 21,
       "uploads_90d": 43,
-      "shorts_views_90d": 5575,
+      "shorts_views_90d": 5582,
       "watch_hours_est_365d": 76.8,
       "total_likes": 312,
       "total_comments": 0,
-      "avg_views_per_video": 493.9,
+      "avg_views_per_video": 494.0,
       "like_rate_pct": 1.47,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2692,
+      "views": 2686,
       "videos_count": 20,
       "shorts_count": 11,
       "long_count": 9,
       "uploads_90d": 20,
-      "shorts_views_90d": 270,
+      "shorts_views_90d": 264,
       "watch_hours_est_365d": 14.2,
       "total_likes": 64,
       "total_comments": 0,
-      "avg_views_per_video": 134.6,
+      "avg_views_per_video": 134.3,
       "like_rate_pct": 2.38,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2299,
+      "views": 2303,
       "videos_count": 28,
       "shorts_count": 19,
       "long_count": 9,
       "uploads_90d": 28,
-      "shorts_views_90d": 1367,
+      "shorts_views_90d": 1371,
       "watch_hours_est_365d": 5.9,
       "total_likes": 33,
       "total_comments": 1,
-      "avg_views_per_video": 82.1,
-      "like_rate_pct": 1.44,
+      "avg_views_per_video": 82.2,
+      "like_rate_pct": 1.43,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.27,
@@ -179,8 +179,8 @@
       "channel_key": "explained_en",
       "channel_title": "NovaExplained",
       "title": "Why Heinz Ketchup Bottles Have That Weird Number!",
-      "published_at": "2026-12-28T20:26:53Z",
-      "views": 0,
+      "published_at": "2026-12-28T20:27:26Z",
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 43,
@@ -199,7 +199,7 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué el horóscopo siempre acierta en tu vida",
       "published_at": "2026-12-28T17:35:21Z",
-      "views": 10,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 57,
@@ -237,7 +237,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el agua fría detiene el hipo al instante?",
       "published_at": "2026-12-28T12:36:40Z",
-      "views": 47,
+      "views": 55,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 44,
@@ -256,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué tu taza cambia el sabor del café?",
       "published_at": "2026-12-28T01:36:17Z",
-      "views": 175,
+      "views": 174,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 31,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T20:27:25+00:00",
+    "updated_at": "2026-12-28T21:00:34+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1200.7,
+      "views_per_day": 1200.9,
       "subs_per_week": 12.1,
       "history_tail": [
         {
@@ -1166,23 +1166,23 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T20:27:25+00:00",
+          "ts": "2026-12-28T21:00:34+00:00",
           "subscribers": 39,
-          "views": 28985,
+          "views": 28990,
           "videos": 131,
-          "shorts_views": 21237,
+          "shorts_views": 21244,
           "shorts_subs": 20,
           "politic_views": 2757,
           "politic_subs": 10,
-          "imperios_views": 2692,
+          "imperios_views": 2686,
           "imperios_subs": 7,
-          "explained_en_views": 2299,
+          "explained_en_views": 2303,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 493.9,
+      "avg_curiosidades_short_views": 494.0,
       "avg_politic_short_views": 106.4,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
@@ -1234,7 +1234,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2692 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2303 v) e Imperios (2686 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1279,7 +1279,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2692 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2303 v) e Imperios (2686 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
