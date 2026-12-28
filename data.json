@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T09:28:59+00:00",
+  "generated_at": "2026-12-28T11:12:34+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28897,
+    "views": 28901,
     "videos": 127,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 21170,
+      "views": 21171,
       "videos_count": 42,
       "shorts_count": 21,
       "long_count": 21,
       "uploads_90d": 42,
-      "shorts_views_90d": 5508,
+      "shorts_views_90d": 5509,
       "watch_hours_est_365d": 76.8,
       "total_likes": 310,
       "total_comments": 0,
-      "avg_views_per_video": 504.0,
+      "avg_views_per_video": 504.1,
       "like_rate_pct": 1.46,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2748,
+      "views": 2750,
       "videos_count": 39,
       "shorts_count": 10,
       "long_count": 29,
       "uploads_90d": 39,
-      "shorts_views_90d": 356,
+      "shorts_views_90d": 358,
       "watch_hours_est_365d": 28.9,
       "total_likes": 48,
       "total_comments": 5,
@@ -138,12 +138,12 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2297,
+      "views": 2298,
       "videos_count": 27,
       "shorts_count": 18,
       "long_count": 9,
       "uploads_90d": 27,
-      "shorts_views_90d": 1365,
+      "shorts_views_90d": 1366,
       "watch_hours_est_365d": 5.9,
       "total_likes": 33,
       "total_comments": 1,
@@ -237,7 +237,7 @@
       "channel_title": "Clipnova politic",
       "title": "GPT-Ada vs Claude Fable 5.2: 37.1 vs 15.6 benchmarks explicado",
       "published_at": "2026-12-27T15:50:23Z",
-      "views": 24,
+      "views": 26,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 55,
@@ -275,7 +275,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las nubes no se caen si pesan millones?",
       "published_at": "2026-12-27T12:20:02Z",
-      "views": 108,
+      "views": 109,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 53,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T09:28:59+00:00",
+    "updated_at": "2026-12-28T11:12:34+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1195.8,
+      "views_per_day": 1196.0,
       "subs_per_week": 11.7,
       "history_tail": [
         {
@@ -1166,24 +1166,24 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T09:28:59+00:00",
+          "ts": "2026-12-28T11:12:34+00:00",
           "subscribers": 38,
-          "views": 28897,
+          "views": 28901,
           "videos": 127,
-          "shorts_views": 21170,
+          "shorts_views": 21171,
           "shorts_subs": 20,
-          "politic_views": 2748,
+          "politic_views": 2750,
           "politic_subs": 9,
           "imperios_views": 2682,
           "imperios_subs": 7,
-          "explained_en_views": 2297,
+          "explained_en_views": 2298,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 504.0,
-      "avg_politic_short_views": 110.5,
+      "avg_curiosidades_short_views": 504.1,
+      "avg_politic_short_views": 110.6,
       "avg_politic_long_views": 6.4,
       "videos_over_1k": 8,
       "pending_curiosidades": 16,
@@ -1227,14 +1227,14 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (110 vs 6 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (111 vs 6 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2297 v) e Imperios (2682 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2298 v) e Imperios (2682 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1272,14 +1272,14 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (110 vs 6 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (111 vs 6 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2297 v) e Imperios (2682 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2298 v) e Imperios (2682 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
