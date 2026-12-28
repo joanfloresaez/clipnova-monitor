@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T01:36:20+00:00",
+  "generated_at": "2026-12-28T01:38:25+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28668,
+    "views": 28645,
     "videos": 127,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 20957,
+      "views": 20935,
       "videos_count": 42,
       "shorts_count": 21,
       "long_count": 21,
       "uploads_90d": 42,
-      "shorts_views_90d": 5295,
+      "shorts_views_90d": 5273,
       "watch_hours_est_365d": 76.8,
       "total_likes": 308,
       "total_comments": 0,
-      "avg_views_per_video": 499.0,
+      "avg_views_per_video": 498.5,
       "like_rate_pct": 1.47,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 9,
-      "views": 2741,
+      "views": 2740,
       "videos_count": 39,
       "shorts_count": 10,
       "long_count": 29,
       "uploads_90d": 39,
-      "shorts_views_90d": 350,
+      "shorts_views_90d": 349,
       "watch_hours_est_365d": 28.8,
       "total_likes": 48,
       "total_comments": 5,
@@ -237,7 +237,7 @@
       "channel_title": "Clipnova politic",
       "title": "GPT-Ada vs Claude Fable 5.2: 37.1 vs 15.6 benchmarks explicado",
       "published_at": "2026-12-27T15:50:23Z",
-      "views": 18,
+      "views": 17,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 55,
@@ -294,12 +294,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las estatuas cambian de color?",
       "published_at": "2026-12-27T01:30:47Z",
-      "views": 278,
+      "views": 257,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 37,
       "format": "Short",
-      "like_rate_pct": 0.7,
+      "like_rate_pct": 0.8,
       "thumbnail": "https://i.ytimg.com/vi/tA7NtwiCgdc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/tA7NtwiCgdc",
       "audit_score": 100,
@@ -408,7 +408,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Cómo se mueven solas las rocas del Valle de la Muerte?",
       "published_at": "2026-12-26T12:21:56Z",
-      "views": 123,
+      "views": 122,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 46,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T01:36:20+00:00",
+    "updated_at": "2026-12-28T01:38:25+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1183.1,
+      "views_per_day": 1181.8,
       "subs_per_week": 11.7,
       "history_tail": [
         {
@@ -1166,13 +1166,13 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T01:36:20+00:00",
+          "ts": "2026-12-28T01:38:25+00:00",
           "subscribers": 38,
-          "views": 28668,
+          "views": 28645,
           "videos": 127,
-          "shorts_views": 20957,
+          "shorts_views": 20935,
           "shorts_subs": 20,
-          "politic_views": 2741,
+          "politic_views": 2740,
           "politic_subs": 9,
           "imperios_views": 2676,
           "imperios_subs": 7,
@@ -1182,7 +1182,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 499.0,
+      "avg_curiosidades_short_views": 498.5,
       "avg_politic_short_views": 110.2,
       "avg_politic_long_views": 6.3,
       "videos_over_1k": 8,
@@ -1241,7 +1241,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 499 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 498 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1286,7 +1286,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 499 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 498 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
