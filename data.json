@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T19:16:43+00:00",
+  "generated_at": "2026-12-28T20:27:25+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 39,
-    "views": 28982,
-    "videos": 130,
+    "views": 28985,
+    "videos": 131,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
     "daily_quota": 7
@@ -58,12 +58,12 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 10,
-      "views": 2756,
+      "views": 2757,
       "videos_count": 40,
       "shorts_count": 11,
       "long_count": 29,
       "uploads_90d": 40,
-      "shorts_views_90d": 363,
+      "shorts_views_90d": 364,
       "watch_hours_est_365d": 28.9,
       "total_likes": 49,
       "total_comments": 5,
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2690,
+      "views": 2692,
       "videos_count": 20,
       "shorts_count": 11,
       "long_count": 9,
       "uploads_90d": 20,
-      "shorts_views_90d": 268,
+      "shorts_views_90d": 270,
       "watch_hours_est_365d": 14.2,
       "total_likes": 64,
       "total_comments": 0,
-      "avg_views_per_video": 134.5,
+      "avg_views_per_video": 134.6,
       "like_rate_pct": 2.38,
       "monetization": {
         "tier1_fan_funding": {
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
       "views": 2299,
-      "videos_count": 27,
-      "shorts_count": 18,
+      "videos_count": 28,
+      "shorts_count": 19,
       "long_count": 9,
-      "uploads_90d": 27,
+      "uploads_90d": 28,
       "shorts_views_90d": 1367,
       "watch_hours_est_365d": 5.9,
       "total_likes": 33,
       "total_comments": 1,
-      "avg_views_per_video": 85.1,
+      "avg_views_per_video": 82.1,
       "like_rate_pct": 1.44,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "FWnGuGzxwwo",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Heinz Ketchup Bottles Have That Weird Number!",
+      "published_at": "2026-12-28T20:26:53Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 43,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/FWnGuGzxwwo/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/FWnGuGzxwwo",
+      "audit_score": 100,
+      "vision_score": 86,
+      "visual_engine": "toon_ink",
+      "voice": "hf_en_ava"
+    },
+    {
       "video_id": "wpb4U6hztN8",
       "channel_key": "imperios",
       "channel_title": "ClipNova Imperios",
       "title": "Por qué el horóscopo siempre acierta en tu vida",
       "published_at": "2026-12-28T17:35:21Z",
-      "views": 8,
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 57,
@@ -199,7 +218,7 @@
       "channel_title": "Clipnova politic",
       "title": "Litio sudamericano: El tablero estratégico entre China, EE.UU. y la región",
       "published_at": "2026-12-28T16:06:32Z",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 57,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "yVRcrtVZnrg",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "GPT-6.3 Astra de OpenAI: Agentes autónomos y costo de US$40 por millón",
-      "published_at": "2026-12-21T16:04:51Z",
-      "views": 7,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 45,
-      "format": "Short",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/yVRcrtVZnrg/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/yVRcrtVZnrg",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T19:16:43+00:00",
+    "updated_at": "2026-12-28T20:27:25+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1200.5,
+      "views_per_day": 1200.7,
       "subs_per_week": 12.1,
       "history_tail": [
         {
@@ -1166,15 +1166,15 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T19:16:43+00:00",
+          "ts": "2026-12-28T20:27:25+00:00",
           "subscribers": 39,
-          "views": 28982,
-          "videos": 130,
+          "views": 28985,
+          "videos": 131,
           "shorts_views": 21237,
           "shorts_subs": 20,
-          "politic_views": 2756,
+          "politic_views": 2757,
           "politic_subs": 10,
-          "imperios_views": 2690,
+          "imperios_views": 2692,
           "imperios_subs": 7,
           "explained_en_views": 2299,
           "explained_en_subs": 2
@@ -1189,7 +1189,7 @@
       "pending_curiosidades": 19,
       "pending_politica": 12,
       "pending_imperios": 10,
-      "pending_english": 21,
+      "pending_english": 20,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1234,7 +1234,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2690 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2692 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1279,7 +1279,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2690 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2299 v) e Imperios (2692 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
@@ -1518,12 +1518,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why ketchup bottles have that specific 550-degree numbering trick",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The ingenious engineering behind why stairs always have odd numbers",
       "format": "9:16"
     },
@@ -1537,6 +1531,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The hidden reason why red traffic lights use that exact shade",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why shipping containers are painted in that specific corrugated style",
       "format": "9:16"
     }
   ],
