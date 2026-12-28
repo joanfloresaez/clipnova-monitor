@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T07:52:42+00:00",
+  "generated_at": "2026-12-28T09:28:59+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 38,
-    "views": 28891,
+    "views": 28897,
     "videos": 127,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 21164,
+      "views": 21170,
       "videos_count": 42,
       "shorts_count": 21,
       "long_count": 21,
       "uploads_90d": 42,
-      "shorts_views_90d": 5502,
+      "shorts_views_90d": 5508,
       "watch_hours_est_365d": 76.8,
       "total_likes": 310,
       "total_comments": 0,
-      "avg_views_per_video": 503.9,
+      "avg_views_per_video": 504.0,
       "like_rate_pct": 1.46,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué tu taza cambia el sabor del café?",
       "published_at": "2026-12-28T01:36:17Z",
-      "views": 162,
+      "views": 167,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 31,
@@ -294,7 +294,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las estatuas cambian de color?",
       "published_at": "2026-12-27T01:30:47Z",
-      "views": 298,
+      "views": 299,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 37,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T07:52:42+00:00",
+    "updated_at": "2026-12-28T09:28:59+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1195.4,
+      "views_per_day": 1195.8,
       "subs_per_week": 11.7,
       "history_tail": [
         {
@@ -1166,11 +1166,11 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T07:52:42+00:00",
+          "ts": "2026-12-28T09:28:59+00:00",
           "subscribers": 38,
-          "views": 28891,
+          "views": 28897,
           "videos": 127,
-          "shorts_views": 21164,
+          "shorts_views": 21170,
           "shorts_subs": 20,
           "politic_views": 2748,
           "politic_subs": 9,
@@ -1182,7 +1182,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 503.9,
+      "avg_curiosidades_short_views": 504.0,
       "avg_politic_short_views": 110.5,
       "avg_politic_long_views": 6.4,
       "videos_over_1k": 8,
