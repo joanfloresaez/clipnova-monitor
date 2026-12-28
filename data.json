@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-28T15:11:02+00:00",
+  "generated_at": "2026-12-28T16:06:45+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 39,
-    "views": 28911,
-    "videos": 128,
+    "views": 28913,
+    "videos": 129,
     "best_tier1_pct": 12.95,
     "best_tier2_pct": 1.96,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 20,
-      "views": 21177,
+      "views": 21180,
       "videos_count": 43,
       "shorts_count": 22,
       "long_count": 21,
       "uploads_90d": 43,
-      "shorts_views_90d": 5515,
+      "shorts_views_90d": 5518,
       "watch_hours_est_365d": 76.8,
       "total_likes": 311,
       "total_comments": 0,
-      "avg_views_per_video": 492.5,
+      "avg_views_per_video": 492.6,
       "like_rate_pct": 1.47,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,16 +58,16 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 10,
-      "views": 2754,
-      "videos_count": 39,
-      "shorts_count": 10,
+      "views": 2753,
+      "videos_count": 40,
+      "shorts_count": 11,
       "long_count": 29,
-      "uploads_90d": 39,
-      "shorts_views_90d": 361,
+      "uploads_90d": 40,
+      "shorts_views_90d": 360,
       "watch_hours_est_365d": 28.9,
       "total_likes": 49,
       "total_comments": 5,
-      "avg_views_per_video": 70.6,
+      "avg_views_per_video": 68.8,
       "like_rate_pct": 1.78,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "EsrTIaIhMTY",
+      "channel_key": "politics",
+      "channel_title": "Clipnova politic",
+      "title": "Litio sudamericano: El tablero estratégico entre China, EE.UU. y la región",
+      "published_at": "2026-12-28T16:06:32Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 57,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/EsrTIaIhMTY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/EsrTIaIhMTY",
+      "audit_score": 97,
+      "vision_score": 92,
+      "visual_engine": "politic_cinema",
+      "voice": "hf_cronos_epic"
+    },
+    {
       "video_id": "Jad7PNa8nME",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el agua fría detiene el hipo al instante?",
       "published_at": "2026-12-28T12:36:40Z",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 44,
@@ -199,7 +218,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué tu taza cambia el sabor del café?",
       "published_at": "2026-12-28T01:36:17Z",
-      "views": 171,
+      "views": 172,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 31,
@@ -389,7 +408,7 @@
       "channel_title": "Clipnova politic",
       "title": "Claves verificadas: Google Lyria 4, Gemini Decision 2 y MedGemma 2",
       "published_at": "2026-12-26T15:52:29Z",
-      "views": 1,
+      "views": 0,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 59,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "QmOYqdFHUgM",
-      "channel_key": "shorts",
-      "channel_title": "ClipNova Shorts",
-      "title": "¿Qué dice el misterioso Manuscrito Voynich?",
-      "published_at": "2026-12-21T12:34:04Z",
-      "views": 6,
-      "likes": 0,
-      "comments": 0,
-      "duration_seconds": 40,
-      "format": "Short",
-      "like_rate_pct": 0.0,
-      "thumbnail": "https://i.ytimg.com/vi/QmOYqdFHUgM/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/QmOYqdFHUgM",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-28T15:11:02+00:00",
+    "updated_at": "2026-12-28T16:06:45+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 3,
-      "views_per_day": 1196.6,
+      "views_per_day": 1196.7,
       "subs_per_week": 12.1,
       "history_tail": [
         {
@@ -1166,13 +1166,13 @@
         },
         {
           "date": "2026-12-28",
-          "ts": "2026-12-28T15:11:02+00:00",
+          "ts": "2026-12-28T16:06:45+00:00",
           "subscribers": 39,
-          "views": 28911,
-          "videos": 128,
-          "shorts_views": 21177,
+          "views": 28913,
+          "videos": 129,
+          "shorts_views": 21180,
           "shorts_subs": 20,
-          "politic_views": 2754,
+          "politic_views": 2753,
           "politic_subs": 10,
           "imperios_views": 2682,
           "imperios_subs": 7,
@@ -1182,12 +1182,12 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 492.5,
-      "avg_politic_short_views": 110.7,
+      "avg_curiosidades_short_views": 492.6,
+      "avg_politic_short_views": 106.2,
       "avg_politic_long_views": 6.5,
       "videos_over_1k": 8,
       "pending_curiosidades": 19,
-      "pending_politica": 13,
+      "pending_politica": 12,
       "pending_imperios": 11,
       "pending_english": 21,
       "top_video_title": "¡Robaron Londres con un queso!",
@@ -1227,7 +1227,7 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (111 vs 6 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (106 vs 6 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
@@ -1241,7 +1241,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 492 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 493 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1272,7 +1272,7 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (111 vs 6 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (106 vs 6 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
@@ -1286,7 +1286,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 492 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 493 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1482,13 +1482,13 @@
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "La batalla del litio en el triángulo sudamericano: geopolítica de baterías entre EE.UU., China y la región",
-      "format": "9:16"
+      "topic": "GOOGL Stock Jumps 3.8% as Gemini Helium Launch Boosts AI Optimism: Can GOOGL Reclaim $300?",
+      "format": "16:9"
     },
     {
       "channel": "Clipnova politic",
       "channel_key": "politics",
-      "topic": "GOOGL Stock Jumps 3.8% as Gemini Helium Launch Boosts AI Optimism: Can GOOGL Reclaim $300?",
+      "topic": "El corredor comercial norte-sur de Rusia hacia la India: cómo esquivan las sanciones occidentales",
       "format": "16:9"
     },
     {
