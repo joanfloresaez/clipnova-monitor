@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-29T16:08:57+00:00",
+  "generated_at": "2026-12-29T17:10:03+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 41,
-    "views": 29495,
+    "views": 29502,
     "videos": 135,
     "best_tier1_pct": 13.04,
     "best_tier2_pct": 2.01,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 21,
-      "views": 21658,
+      "views": 21669,
       "videos_count": 45,
       "shorts_count": 24,
       "long_count": 21,
       "uploads_90d": 45,
-      "shorts_views_90d": 5995,
+      "shorts_views_90d": 6006,
       "watch_hours_est_365d": 76.8,
       "total_likes": 316,
       "total_comments": 0,
-      "avg_views_per_video": 481.3,
+      "avg_views_per_video": 481.5,
       "like_rate_pct": 1.46,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,7 +58,7 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 11,
-      "views": 2777,
+      "views": 2774,
       "videos_count": 42,
       "shorts_count": 12,
       "long_count": 30,
@@ -67,7 +67,7 @@
       "watch_hours_est_365d": 29.3,
       "total_likes": 51,
       "total_comments": 5,
-      "avg_views_per_video": 66.1,
+      "avg_views_per_video": 66.0,
       "like_rate_pct": 1.84,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2750,
+      "views": 2749,
       "videos_count": 20,
       "shorts_count": 11,
       "long_count": 9,
       "uploads_90d": 20,
-      "shorts_views_90d": 328,
+      "shorts_views_90d": 327,
       "watch_hours_est_365d": 14.2,
       "total_likes": 66,
       "total_comments": 0,
-      "avg_views_per_video": 137.5,
+      "avg_views_per_video": 137.4,
       "like_rate_pct": 2.4,
       "monetization": {
         "tier1_fan_funding": {
@@ -199,7 +199,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el hielo cruje en el whisky?",
       "published_at": "2026-12-29T12:34:13Z",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 46,
@@ -218,7 +218,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los perros sudan por las patas?",
       "published_at": "2026-12-29T02:11:44Z",
-      "views": 326,
+      "views": 335,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 35,
@@ -275,12 +275,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué el horóscopo siempre acierta en tu vida",
       "published_at": "2026-12-28T17:35:21Z",
-      "views": 68,
+      "views": 67,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 57,
       "format": "Short",
-      "like_rate_pct": 2.9,
+      "like_rate_pct": 3.0,
       "thumbnail": "https://i.ytimg.com/vi/wpb4U6hztN8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/wpb4U6hztN8",
       "audit_score": 100,
@@ -332,7 +332,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué tu taza cambia el sabor del café?",
       "published_at": "2026-12-28T01:36:17Z",
-      "views": 191,
+      "views": 192,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 31,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-29T16:08:57+00:00",
+    "updated_at": "2026-12-29T17:10:03+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 4,
-      "views_per_day": 1164.3,
+      "views_per_day": 1164.7,
       "subs_per_week": 12.2,
       "history_tail": [
         {
@@ -1181,15 +1181,15 @@
         },
         {
           "date": "2026-12-29",
-          "ts": "2026-12-29T16:08:57+00:00",
+          "ts": "2026-12-29T17:10:03+00:00",
           "subscribers": 41,
-          "views": 29495,
+          "views": 29502,
           "videos": 135,
-          "shorts_views": 21658,
+          "shorts_views": 21669,
           "shorts_subs": 21,
-          "politic_views": 2777,
+          "politic_views": 2774,
           "politic_subs": 11,
-          "imperios_views": 2750,
+          "imperios_views": 2749,
           "imperios_subs": 7,
           "explained_en_views": 2310,
           "explained_en_subs": 2
@@ -1197,8 +1197,8 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 481.3,
-      "avg_politic_short_views": 102.7,
+      "avg_curiosidades_short_views": 481.5,
+      "avg_politic_short_views": 102.5,
       "avg_politic_long_views": 6.8,
       "videos_over_1k": 8,
       "pending_curiosidades": 17,
@@ -1242,21 +1242,21 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (103 vs 7 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (102 vs 7 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2310 v) e Imperios (2750 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2310 v) e Imperios (2749 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 481 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 482 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1287,21 +1287,21 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (103 vs 7 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (102 vs 7 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2310 v) e Imperios (2750 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2310 v) e Imperios (2749 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 481 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 482 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
