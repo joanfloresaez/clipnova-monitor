@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-29T07:43:23+00:00",
+  "generated_at": "2026-12-29T09:17:12+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 41,
-    "views": 29349,
+    "views": 29356,
     "videos": 133,
     "best_tier1_pct": 13.04,
     "best_tier2_pct": 2.01,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 21,
-      "views": 21534,
+      "views": 21536,
       "videos_count": 44,
       "shorts_count": 23,
       "long_count": 21,
       "uploads_90d": 44,
-      "shorts_views_90d": 5871,
+      "shorts_views_90d": 5873,
       "watch_hours_est_365d": 76.8,
       "total_likes": 315,
       "total_comments": 0,
-      "avg_views_per_video": 489.4,
+      "avg_views_per_video": 489.5,
       "like_rate_pct": 1.46,
       "monetization": {
         "tier1_fan_funding": {
@@ -98,17 +98,17 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2736,
+      "views": 2741,
       "videos_count": 20,
       "shorts_count": 11,
       "long_count": 9,
       "uploads_90d": 20,
-      "shorts_views_90d": 314,
+      "shorts_views_90d": 319,
       "watch_hours_est_365d": 14.2,
-      "total_likes": 65,
+      "total_likes": 66,
       "total_comments": 0,
-      "avg_views_per_video": 136.8,
-      "like_rate_pct": 2.38,
+      "avg_views_per_video": 137.1,
+      "like_rate_pct": 2.41,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.84,
@@ -237,12 +237,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué el horóscopo siempre acierta en tu vida",
       "published_at": "2026-12-28T17:35:21Z",
-      "views": 54,
-      "likes": 1,
+      "views": 59,
+      "likes": 2,
       "comments": 0,
       "duration_seconds": 57,
       "format": "Short",
-      "like_rate_pct": 1.9,
+      "like_rate_pct": 3.4,
       "thumbnail": "https://i.ytimg.com/vi/wpb4U6hztN8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/wpb4U6hztN8",
       "audit_score": 100,
@@ -389,12 +389,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las nubes no se caen si pesan millones?",
       "published_at": "2026-12-27T12:20:02Z",
-      "views": 114,
+      "views": 116,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 53,
       "format": "Short",
-      "like_rate_pct": 1.8,
+      "like_rate_pct": 1.7,
       "thumbnail": "https://i.ytimg.com/vi/MhRLoeLNrEY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/MhRLoeLNrEY",
       "audit_score": 96,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-29T07:43:23+00:00",
+    "updated_at": "2026-12-29T09:17:12+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 4,
-      "views_per_day": 1156.6,
+      "views_per_day": 1157.0,
       "subs_per_week": 12.2,
       "history_tail": [
         {
@@ -1181,15 +1181,15 @@
         },
         {
           "date": "2026-12-29",
-          "ts": "2026-12-29T07:43:23+00:00",
+          "ts": "2026-12-29T09:17:12+00:00",
           "subscribers": 41,
-          "views": 29349,
+          "views": 29356,
           "videos": 133,
-          "shorts_views": 21534,
+          "shorts_views": 21536,
           "shorts_subs": 21,
           "politic_views": 2771,
           "politic_subs": 11,
-          "imperios_views": 2736,
+          "imperios_views": 2741,
           "imperios_subs": 7,
           "explained_en_views": 2308,
           "explained_en_subs": 2
@@ -1197,7 +1197,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 489.4,
+      "avg_curiosidades_short_views": 489.5,
       "avg_politic_short_views": 106.6,
       "avg_politic_long_views": 6.7,
       "videos_over_1k": 8,
@@ -1249,14 +1249,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2308 v) e Imperios (2736 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2308 v) e Imperios (2741 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 489 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 490 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1294,14 +1294,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2308 v) e Imperios (2736 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2308 v) e Imperios (2741 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 489 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 490 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
