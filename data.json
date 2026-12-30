@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-30T07:36:26+00:00",
+  "generated_at": "2026-12-30T09:11:07+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 42,
-    "views": 30146,
+    "views": 30184,
     "videos": 139,
     "best_tier1_pct": 13.13,
     "best_tier2_pct": 2.06,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 22,
-      "views": 22166,
+      "views": 22204,
       "videos_count": 46,
       "shorts_count": 25,
       "long_count": 21,
       "uploads_90d": 46,
-      "shorts_views_90d": 6503,
+      "shorts_views_90d": 6541,
       "watch_hours_est_365d": 76.8,
       "total_likes": 321,
       "total_comments": 0,
-      "avg_views_per_video": 481.9,
+      "avg_views_per_video": 482.7,
       "like_rate_pct": 1.45,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,12 +180,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las manzanas flotan siempre en el agua?",
       "published_at": "2026-12-30T01:30:49Z",
-      "views": 165,
+      "views": 202,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 40,
       "format": "Short",
-      "like_rate_pct": 1.2,
+      "like_rate_pct": 1.0,
       "thumbnail": "https://i.ytimg.com/vi/OcSdZQFsS3g/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/OcSdZQFsS3g",
       "audit_score": 100,
@@ -275,12 +275,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el hielo cruje en el whisky?",
       "published_at": "2026-12-29T12:34:13Z",
-      "views": 25,
+      "views": 26,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 46,
       "format": "Short",
-      "like_rate_pct": 4.0,
+      "like_rate_pct": 3.8,
       "thumbnail": "https://i.ytimg.com/vi/DEusfvBV-FY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/DEusfvBV-FY",
       "audit_score": 100,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-30T07:36:26+00:00",
+    "updated_at": "2026-12-30T09:11:07+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 5,
-      "views_per_day": 1138.7,
+      "views_per_day": 1140.5,
       "subs_per_week": 11.9,
       "history_tail": [
         {
@@ -1196,11 +1196,11 @@
         },
         {
           "date": "2026-12-30",
-          "ts": "2026-12-30T07:36:26+00:00",
+          "ts": "2026-12-30T09:11:07+00:00",
           "subscribers": 42,
-          "views": 30146,
+          "views": 30184,
           "videos": 139,
-          "shorts_views": 22166,
+          "shorts_views": 22204,
           "shorts_subs": 22,
           "politic_views": 2815,
           "politic_subs": 11,
@@ -1212,7 +1212,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 481.9,
+      "avg_curiosidades_short_views": 482.7,
       "avg_politic_short_views": 103.7,
       "avg_politic_long_views": 6.9,
       "videos_over_1k": 8,
@@ -1271,7 +1271,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 482 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 483 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1316,7 +1316,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 482 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 483 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
