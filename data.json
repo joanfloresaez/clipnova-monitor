@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-30T22:41:26+00:00",
+  "generated_at": "2026-12-30T22:57:53+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 42,
-    "views": 30511,
+    "views": 30528,
     "videos": 142,
     "best_tier1_pct": 13.13,
     "best_tier2_pct": 2.06,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 22,
-      "views": 22323,
+      "views": 22340,
       "videos_count": 46,
       "shorts_count": 25,
       "long_count": 21,
       "uploads_90d": 46,
-      "shorts_views_90d": 6658,
+      "shorts_views_90d": 6675,
       "watch_hours_est_365d": 76.8,
       "total_likes": 321,
       "total_comments": 0,
-      "avg_views_per_video": 485.3,
+      "avg_views_per_video": 485.7,
       "like_rate_pct": 1.44,
       "monetization": {
         "tier1_fan_funding": {
@@ -179,7 +179,7 @@
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "Rusia e Irán trazan rutas comerciales secretas para esquivar sanciones",
-      "published_at": "2026-12-30T22:40:57Z",
+      "published_at": "2026-12-30T22:41:32Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -237,7 +237,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las manzanas flotan siempre en el agua?",
       "published_at": "2026-12-30T01:30:49Z",
-      "views": 236,
+      "views": 242,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 40,
@@ -351,7 +351,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los perros sudan por las patas?",
       "published_at": "2026-12-29T02:11:44Z",
-      "views": 725,
+      "views": 736,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 35,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-30T22:41:26+00:00",
+    "updated_at": "2026-12-30T22:57:53+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 5,
-      "views_per_day": 1156.9,
+      "views_per_day": 1157.8,
       "subs_per_week": 11.9,
       "history_tail": [
         {
@@ -1196,11 +1196,11 @@
         },
         {
           "date": "2026-12-30",
-          "ts": "2026-12-30T22:41:26+00:00",
+          "ts": "2026-12-30T22:57:53+00:00",
           "subscribers": 42,
-          "views": 30511,
+          "views": 30528,
           "videos": 142,
-          "shorts_views": 22323,
+          "shorts_views": 22340,
           "shorts_subs": 22,
           "politic_views": 2875,
           "politic_subs": 11,
@@ -1212,7 +1212,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 485.3,
+      "avg_curiosidades_short_views": 485.7,
       "avg_politic_short_views": 102.0,
       "avg_politic_long_views": 6.7,
       "videos_over_1k": 8,
@@ -1271,7 +1271,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 485 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 486 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1316,7 +1316,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 485 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 486 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
