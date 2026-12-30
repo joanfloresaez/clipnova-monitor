@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-30T19:18:10+00:00",
+  "generated_at": "2026-12-30T20:34:22+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 42,
-    "views": 30305,
-    "videos": 140,
+    "views": 30365,
+    "videos": 141,
     "best_tier1_pct": 13.13,
     "best_tier2_pct": 2.06,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 22,
-      "views": 22268,
+      "views": 22302,
       "videos_count": 46,
       "shorts_count": 25,
       "long_count": 21,
       "uploads_90d": 46,
-      "shorts_views_90d": 6604,
+      "shorts_views_90d": 6638,
       "watch_hours_est_365d": 76.8,
       "total_likes": 321,
       "total_comments": 0,
-      "avg_views_per_video": 484.1,
+      "avg_views_per_video": 484.8,
       "like_rate_pct": 1.44,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 11,
-      "views": 2844,
+      "views": 2872,
       "videos_count": 44,
       "shorts_count": 13,
       "long_count": 31,
       "uploads_90d": 44,
-      "shorts_views_90d": 410,
+      "shorts_views_90d": 437,
       "watch_hours_est_365d": 29.9,
       "total_likes": 51,
       "total_comments": 5,
-      "avg_views_per_video": 64.6,
-      "like_rate_pct": 1.79,
+      "avg_views_per_video": 65.3,
+      "like_rate_pct": 1.78,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.44,
@@ -98,16 +98,16 @@
       "title": "ClipNova Imperios",
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
-      "views": 2787,
+      "views": 2785,
       "videos_count": 21,
       "shorts_count": 11,
       "long_count": 10,
       "uploads_90d": 21,
-      "shorts_views_90d": 365,
+      "shorts_views_90d": 362,
       "watch_hours_est_365d": 14.2,
       "total_likes": 66,
       "total_comments": 0,
-      "avg_views_per_video": 132.7,
+      "avg_views_per_video": 132.6,
       "like_rate_pct": 2.37,
       "monetization": {
         "tier1_fan_funding": {
@@ -139,15 +139,15 @@
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
       "views": 2406,
-      "videos_count": 29,
-      "shorts_count": 20,
+      "videos_count": 30,
+      "shorts_count": 21,
       "long_count": 9,
-      "uploads_90d": 29,
+      "uploads_90d": 30,
       "shorts_views_90d": 1474,
       "watch_hours_est_365d": 5.9,
       "total_likes": 34,
       "total_comments": 1,
-      "avg_views_per_video": 83.0,
+      "avg_views_per_video": 80.2,
       "like_rate_pct": 1.41,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "q_bMGydzY8Q",
+      "channel_key": "explained_en",
+      "channel_title": "NovaExplained",
+      "title": "Why Grocery Carts Always Pull To One Side!",
+      "published_at": "2026-12-30T20:33:54Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 44,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/q_bMGydzY8Q/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/q_bMGydzY8Q",
+      "audit_score": 100,
+      "vision_score": 88,
+      "visual_engine": "toon_ink",
+      "voice": "hf_en_brian"
+    },
+    {
       "video_id": "1Pet7DwVTK0",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "Presas chinas en el Mekong estrangulan la agricultura del Sudeste",
       "published_at": "2026-12-30T16:04:04Z",
-      "views": 22,
+      "views": 49,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 43,
@@ -313,7 +332,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué los perros sudan por las patas?",
       "published_at": "2026-12-29T02:11:44Z",
-      "views": 673,
+      "views": 707,
       "likes": 5,
       "comments": 0,
       "duration_seconds": 35,
@@ -332,12 +351,12 @@
       "channel_title": "Clipnova politic",
       "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con IA más veloz",
       "published_at": "2026-12-28T22:41:24Z",
-      "views": 19,
+      "views": 20,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 294,
       "format": "16:9 Largo",
-      "like_rate_pct": 10.5,
+      "like_rate_pct": 10.0,
       "thumbnail": "https://i.ytimg.com/vi/JxXAz2w6GbU/hqdefault.jpg",
       "url": "https://youtu.be/JxXAz2w6GbU",
       "audit_score": 97,
@@ -370,12 +389,12 @@
       "channel_title": "ClipNova Imperios",
       "title": "Por qué el horóscopo siempre acierta en tu vida",
       "published_at": "2026-12-28T17:35:21Z",
-      "views": 105,
+      "views": 102,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 57,
       "format": "Short",
-      "like_rate_pct": 1.9,
+      "like_rate_pct": 2.0,
       "thumbnail": "https://i.ytimg.com/vi/wpb4U6hztN8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/wpb4U6hztN8",
       "audit_score": 100,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "FqdrZ3xEX3s",
-      "channel_key": "politics",
-      "channel_title": "Clipnova politic",
-      "title": "Google releva Gemini 4 Hydrogen por Helium con 40% menos tokens",
-      "published_at": "2026-12-22T22:39:25Z",
-      "views": 9,
-      "likes": 2,
-      "comments": 0,
-      "duration_seconds": 295,
-      "format": "16:9 Largo",
-      "like_rate_pct": 22.2,
-      "thumbnail": "https://i.ytimg.com/vi/FqdrZ3xEX3s/hqdefault.jpg",
-      "url": "https://youtu.be/FqdrZ3xEX3s",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-30T19:18:10+00:00",
+    "updated_at": "2026-12-30T20:34:22+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 5,
-      "views_per_day": 1146.6,
+      "views_per_day": 1149.6,
       "subs_per_week": 11.9,
       "history_tail": [
         {
@@ -1196,15 +1196,15 @@
         },
         {
           "date": "2026-12-30",
-          "ts": "2026-12-30T19:18:10+00:00",
+          "ts": "2026-12-30T20:34:22+00:00",
           "subscribers": 42,
-          "views": 30305,
-          "videos": 140,
-          "shorts_views": 22268,
+          "views": 30365,
+          "videos": 141,
+          "shorts_views": 22302,
           "shorts_subs": 22,
-          "politic_views": 2844,
+          "politic_views": 2872,
           "politic_subs": 11,
-          "imperios_views": 2787,
+          "imperios_views": 2785,
           "imperios_subs": 7,
           "explained_en_views": 2406,
           "explained_en_subs": 2
@@ -1212,14 +1212,14 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 484.1,
-      "avg_politic_short_views": 100.9,
-      "avg_politic_long_views": 7.0,
+      "avg_curiosidades_short_views": 484.8,
+      "avg_politic_short_views": 101.9,
+      "avg_politic_long_views": 7.1,
       "videos_over_1k": 8,
       "pending_curiosidades": 16,
       "pending_politica": 4,
       "pending_imperios": 9,
-      "pending_english": 19,
+      "pending_english": 18,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1238
     },
@@ -1257,21 +1257,21 @@
         "status": "Aplicado",
         "priority": "Alta",
         "category": "Politic Cinema Brief v7.4",
-        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (101 vs 7 vistas)",
+        "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (102 vs 7 vistas)",
         "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
       },
       {
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2406 v) e Imperios (2787 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2406 v) e Imperios (2785 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 484 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 485 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1302,21 +1302,21 @@
       "status": "Aplicado",
       "priority": "Alta",
       "category": "Politic Cinema Brief v7.4",
-      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (101 vs 7 vistas)",
+      "title": "Motor Politic Cinema activo (9:16 + 16:9) con embudo al Dossier (102 vs 7 vistas)",
       "detail": "Reemplazamos el formato antiguo de política por Politic Cinema Brief (3 modos: Editorial Doc ámbar-noir, News Flash con píldora roja y Geopolitics Map satelital), audio -14 LUFS, capítulos automáticos 00:00 en 16:9 y enlace automático desde cada Short 12:30 hacia el último Dossier 19:00."
     },
     {
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2406 v) e Imperios (2787 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2406 v) e Imperios (2785 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 484 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 485 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1548,12 +1548,6 @@
     {
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
-      "topic": "Why grocery store carts always pull to one side on purpose",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Explained",
-      "channel_key": "explained_en",
       "topic": "The hidden reason why red traffic lights use that exact shade",
       "format": "9:16"
     },
@@ -1567,6 +1561,12 @@
       "channel": "ClipNova Explained",
       "channel_key": "explained_en",
       "topic": "The clever physics behind why tennis balls are fuzzy neon green",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Explained",
+      "channel_key": "explained_en",
+      "topic": "Why airplane oxygen masks only give you 15 minutes of breathable air",
       "format": "9:16"
     }
   ],
