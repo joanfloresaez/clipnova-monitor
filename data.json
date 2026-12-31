@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-31T09:09:31+00:00",
+  "generated_at": "2026-12-31T11:06:20+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 42,
-    "views": 30767,
+    "views": 30772,
     "videos": 143,
     "best_tier1_pct": 13.13,
     "best_tier2_pct": 2.06,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 22,
-      "views": 22557,
+      "views": 22561,
       "videos_count": 47,
       "shorts_count": 26,
       "long_count": 21,
       "uploads_90d": 47,
-      "shorts_views_90d": 6891,
+      "shorts_views_90d": 6895,
       "watch_hours_est_365d": 76.9,
       "total_likes": 323,
       "total_comments": 0,
-      "avg_views_per_video": 479.9,
+      "avg_views_per_video": 480.0,
       "like_rate_pct": 1.43,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,7 +58,7 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 11,
-      "views": 2883,
+      "views": 2884,
       "videos_count": 45,
       "shorts_count": 13,
       "long_count": 32,
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué bostezar en grupo enfría tu cerebro?",
       "published_at": "2026-12-31T01:26:24Z",
-      "views": 92,
+      "views": 95,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 39,
@@ -199,7 +199,7 @@
       "channel_title": "Clipnova politic",
       "title": "Rusia e Irán trazan rutas comerciales secretas para esquivar sanciones",
       "published_at": "2026-12-30T22:41:32Z",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 264,
@@ -256,7 +256,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las manzanas flotan siempre en el agua?",
       "published_at": "2026-12-30T01:30:49Z",
-      "views": 278,
+      "views": 279,
       "likes": 3,
       "comments": 0,
       "duration_seconds": 40,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-31T09:09:31+00:00",
+    "updated_at": "2026-12-31T11:06:20+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 6,
-      "views_per_day": 1114.0,
+      "views_per_day": 1114.2,
       "subs_per_week": 11.3,
       "history_tail": [
         {
@@ -1211,13 +1211,13 @@
         },
         {
           "date": "2026-12-31",
-          "ts": "2026-12-31T09:09:31+00:00",
+          "ts": "2026-12-31T11:06:20+00:00",
           "subscribers": 42,
-          "views": 30767,
+          "views": 30772,
           "videos": 143,
-          "shorts_views": 22557,
+          "shorts_views": 22561,
           "shorts_subs": 22,
-          "politic_views": 2883,
+          "politic_views": 2884,
           "politic_subs": 11,
           "imperios_views": 2787,
           "imperios_subs": 7,
@@ -1227,7 +1227,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 479.9,
+      "avg_curiosidades_short_views": 480.0,
       "avg_politic_short_views": 102.2,
       "avg_politic_long_views": 6.9,
       "videos_over_1k": 8,
