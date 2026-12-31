@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-31T17:09:29+00:00",
+  "generated_at": "2026-12-31T17:31:29+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 43,
-    "views": 30803,
-    "videos": 146,
+    "views": 30816,
+    "videos": 147,
     "best_tier1_pct": 13.22,
     "best_tier2_pct": 2.11,
     "daily_quota": 7
@@ -18,17 +18,17 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 23,
-      "views": 22577,
+      "views": 22589,
       "videos_count": 48,
       "shorts_count": 27,
       "long_count": 21,
       "uploads_90d": 48,
-      "shorts_views_90d": 6911,
+      "shorts_views_90d": 6923,
       "watch_hours_est_365d": 76.9,
       "total_likes": 324,
       "total_comments": 0,
-      "avg_views_per_video": 470.4,
-      "like_rate_pct": 1.44,
+      "avg_views_per_video": 470.6,
+      "like_rate_pct": 1.43,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 13.22,
@@ -63,7 +63,7 @@
       "shorts_count": 14,
       "long_count": 32,
       "uploads_90d": 46,
-      "shorts_views_90d": 446,
+      "shorts_views_90d": 444,
       "watch_hours_est_365d": 30.2,
       "total_likes": 51,
       "total_comments": 5,
@@ -99,15 +99,15 @@
       "channel_id": "UCN6MTJf0SwXybcVj2J083Lg",
       "subscribers": 7,
       "views": 2787,
-      "videos_count": 21,
-      "shorts_count": 11,
+      "videos_count": 22,
+      "shorts_count": 12,
       "long_count": 10,
-      "uploads_90d": 21,
+      "uploads_90d": 22,
       "shorts_views_90d": 365,
       "watch_hours_est_365d": 14.2,
       "total_likes": 66,
       "total_comments": 0,
-      "avg_views_per_video": 132.7,
+      "avg_views_per_video": 126.7,
       "like_rate_pct": 2.37,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2549,
+      "views": 2550,
       "videos_count": 31,
       "shorts_count": 22,
       "long_count": 9,
       "uploads_90d": 31,
-      "shorts_views_90d": 1617,
+      "shorts_views_90d": 1618,
       "watch_hours_est_365d": 5.9,
       "total_likes": 34,
       "total_comments": 1,
-      "avg_views_per_video": 82.2,
+      "avg_views_per_video": 82.3,
       "like_rate_pct": 1.33,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "NVzSXeKkMxE",
+      "channel_key": "imperios",
+      "channel_title": "ClipNova Imperios",
+      "title": "¿Por qué compras las palomitas más caras del cine?",
+      "published_at": "2026-12-31T17:30:59Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 48,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/NVzSXeKkMxE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/NVzSXeKkMxE",
+      "audit_score": 100,
+      "vision_score": 88,
+      "visual_engine": "hybrid_v6",
+      "voice": "hf_alvaro_mystery"
+    },
+    {
       "video_id": "zSasHdfG_7A",
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "Congo y el cobalto: el campo de batalla de la transición energética",
       "published_at": "2026-12-31T16:04:16Z",
-      "views": 2,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 51,
@@ -218,12 +237,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el papel aluminio tiene una cara brillante?",
       "published_at": "2026-12-31T12:34:23Z",
-      "views": 13,
+      "views": 25,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
-      "like_rate_pct": 7.7,
+      "like_rate_pct": 4.0,
       "thumbnail": "https://i.ytimg.com/vi/oh47YxX0Suo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/oh47YxX0Suo",
       "audit_score": 100,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "qXPUY69MnsQ",
-      "channel_key": "imperios",
-      "channel_title": "ClipNova Imperios",
-      "title": "El truco psicológico para hacer que todos confíen en ti",
-      "published_at": "2026-12-23T17:33:54Z",
-      "views": 78,
-      "likes": 2,
-      "comments": 0,
-      "duration_seconds": 71,
-      "format": "Short",
-      "like_rate_pct": 2.6,
-      "thumbnail": "https://i.ytimg.com/vi/qXPUY69MnsQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/qXPUY69MnsQ",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-31T17:09:29+00:00",
+    "updated_at": "2026-12-31T17:31:29+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 6,
-      "views_per_day": 1115.7,
+      "views_per_day": 1116.3,
       "subs_per_week": 11.7,
       "history_tail": [
         {
@@ -1211,29 +1211,29 @@
         },
         {
           "date": "2026-12-31",
-          "ts": "2026-12-31T17:09:28+00:00",
+          "ts": "2026-12-31T17:31:29+00:00",
           "subscribers": 43,
-          "views": 30803,
-          "videos": 146,
-          "shorts_views": 22577,
+          "views": 30816,
+          "videos": 147,
+          "shorts_views": 22589,
           "shorts_subs": 23,
           "politic_views": 2890,
           "politic_subs": 11,
           "imperios_views": 2787,
           "imperios_subs": 7,
-          "explained_en_views": 2549,
+          "explained_en_views": 2550,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 470.4,
+      "avg_curiosidades_short_views": 470.6,
       "avg_politic_short_views": 98.7,
       "avg_politic_long_views": 7.0,
       "videos_over_1k": 8,
       "pending_curiosidades": 14,
       "pending_politica": 2,
-      "pending_imperios": 9,
+      "pending_imperios": 8,
       "pending_english": 17,
       "top_video_title": "¡Robaron Londres con un queso!",
       "top_video_views": 1239
@@ -1279,14 +1279,14 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2549 v) e Imperios (2787 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2550 v) e Imperios (2787 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 470 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 471 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1324,14 +1324,14 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2549 v) e Imperios (2787 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2550 v) e Imperios (2787 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 470 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 471 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1527,12 +1527,6 @@
     {
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
-      "topic": "Efecto señuelo: cómo los cines y supermercados manipulan tus compras con opciones absurdas",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Imperios",
-      "channel_key": "imperios",
       "topic": "Efecto de mera exposición: cómo la repetición constante hace que compres cosas que no necesitas",
       "format": "9:16"
     },
@@ -1546,6 +1540,12 @@
       "channel": "ClipNova Imperios",
       "channel_key": "imperios",
       "topic": "Efecto Pygmalion: cómo las altas o bajas expectativas de tus jefes manipulan tu rendimiento real",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Imperios",
+      "channel_key": "imperios",
+      "topic": "Efecto placebo social: cómo una falsa opinión mayoritaria puede cambiar lo que tus ojos ven",
       "format": "9:16"
     },
     {
