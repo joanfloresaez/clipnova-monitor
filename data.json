@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-31T20:28:10+00:00",
+  "generated_at": "2026-12-31T20:58:51+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 43,
-    "views": 30844,
+    "views": 30858,
     "videos": 148,
     "best_tier1_pct": 13.22,
     "best_tier2_pct": 2.11,
@@ -58,7 +58,7 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 11,
-      "views": 2896,
+      "views": 2897,
       "videos_count": 46,
       "shorts_count": 14,
       "long_count": 32,
@@ -138,16 +138,16 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2551,
+      "views": 2564,
       "videos_count": 32,
       "shorts_count": 23,
       "long_count": 9,
       "uploads_90d": 32,
-      "shorts_views_90d": 1619,
+      "shorts_views_90d": 1632,
       "watch_hours_est_365d": 5.9,
       "total_likes": 34,
       "total_comments": 1,
-      "avg_views_per_video": 79.7,
+      "avg_views_per_video": 80.1,
       "like_rate_pct": 1.33,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,7 +180,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Are Shipping Containers Wavy?",
       "published_at": "2026-12-31T20:28:05Z",
-      "views": 0,
+      "views": 14,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 48,
@@ -313,7 +313,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Grocery Carts Always Pull To One Side!",
       "published_at": "2026-12-30T20:34:23Z",
-      "views": 132,
+      "views": 131,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 44,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-31T20:28:10+00:00",
+    "updated_at": "2026-12-31T20:58:51+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 6,
-      "views_per_day": 1117.7,
+      "views_per_day": 1118.3,
       "subs_per_week": 11.7,
       "history_tail": [
         {
@@ -1211,24 +1211,24 @@
         },
         {
           "date": "2026-12-31",
-          "ts": "2026-12-31T20:28:10+00:00",
+          "ts": "2026-12-31T20:58:51+00:00",
           "subscribers": 43,
-          "views": 30844,
+          "views": 30858,
           "videos": 148,
           "shorts_views": 22599,
           "shorts_subs": 23,
-          "politic_views": 2896,
+          "politic_views": 2897,
           "politic_subs": 11,
           "imperios_views": 2798,
           "imperios_subs": 7,
-          "explained_en_views": 2551,
+          "explained_en_views": 2564,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 470.8,
-      "avg_politic_short_views": 98.9,
+      "avg_politic_short_views": 99.0,
       "avg_politic_long_views": 7.0,
       "videos_over_1k": 8,
       "pending_curiosidades": 14,
@@ -1279,7 +1279,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2551 v) e Imperios (2798 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2564 v) e Imperios (2798 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1324,7 +1324,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2551 v) e Imperios (2798 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2564 v) e Imperios (2798 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
