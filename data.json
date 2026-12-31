@@ -1,14 +1,14 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2026-12-31T16:04:12+00:00",
+  "generated_at": "2026-12-31T17:09:29+00:00",
   "timezone": "America/Santiago",
   "totals": {
-    "subscribers": 42,
-    "views": 30797,
+    "subscribers": 43,
+    "views": 30803,
     "videos": 146,
-    "best_tier1_pct": 13.13,
-    "best_tier2_pct": 2.06,
+    "best_tier1_pct": 13.22,
+    "best_tier2_pct": 2.11,
     "daily_quota": 7
   },
   "channels": [
@@ -17,7 +17,7 @@
       "connected": true,
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
-      "subscribers": 22,
+      "subscribers": 23,
       "views": 22577,
       "videos_count": 48,
       "shorts_count": 27,
@@ -31,8 +31,8 @@
       "like_rate_pct": 1.44,
       "monetization": {
         "tier1_fan_funding": {
-          "overall_pct": 13.13,
-          "subs_pct": 4.4,
+          "overall_pct": 13.22,
+          "subs_pct": 4.6,
           "subs_target": 500,
           "shorts_pct": 0.23,
           "shorts_target": 3000000,
@@ -42,8 +42,8 @@
           "uploads_target": 3
         },
         "tier2_adsense": {
-          "overall_pct": 2.06,
-          "subs_pct": 2.2,
+          "overall_pct": 2.11,
+          "subs_pct": 2.3,
           "subs_target": 1000,
           "shorts_pct": 0.07,
           "shorts_target": 10000000,
@@ -58,17 +58,17 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 11,
-      "views": 2888,
+      "views": 2890,
       "videos_count": 46,
       "shorts_count": 14,
       "long_count": 32,
       "uploads_90d": 46,
-      "shorts_views_90d": 444,
+      "shorts_views_90d": 446,
       "watch_hours_est_365d": 30.2,
       "total_likes": 51,
       "total_comments": 5,
       "avg_views_per_video": 62.8,
-      "like_rate_pct": 1.77,
+      "like_rate_pct": 1.76,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 11.44,
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2545,
+      "views": 2549,
       "videos_count": 31,
       "shorts_count": 22,
       "long_count": 9,
       "uploads_90d": 31,
-      "shorts_views_90d": 1613,
+      "shorts_views_90d": 1617,
       "watch_hours_est_365d": 5.9,
       "total_likes": 34,
       "total_comments": 1,
-      "avg_views_per_video": 82.1,
-      "like_rate_pct": 1.34,
+      "avg_views_per_video": 82.2,
+      "like_rate_pct": 1.33,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.27,
@@ -179,8 +179,8 @@
       "channel_key": "politics",
       "channel_title": "Clipnova politic",
       "title": "Congo y el cobalto: el campo de batalla de la transición energética",
-      "published_at": "2026-12-31T16:03:42Z",
-      "views": 0,
+      "published_at": "2026-12-31T16:04:16Z",
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 51,
@@ -199,7 +199,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Red Traffic Lights Use This Exact Shade",
       "published_at": "2026-12-31T14:35:47Z",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 47,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2026-12-31T16:04:12+00:00",
+    "updated_at": "2026-12-31T17:09:29+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,8 +1135,8 @@
     },
     "velocity": {
       "days_tracked": 6,
-      "views_per_day": 1115.4,
-      "subs_per_week": 11.3,
+      "views_per_day": 1115.7,
+      "subs_per_week": 11.7,
       "history_tail": [
         {
           "date": "2026-12-10",
@@ -1211,24 +1211,24 @@
         },
         {
           "date": "2026-12-31",
-          "ts": "2026-12-31T16:04:12+00:00",
-          "subscribers": 42,
-          "views": 30797,
+          "ts": "2026-12-31T17:09:28+00:00",
+          "subscribers": 43,
+          "views": 30803,
           "videos": 146,
           "shorts_views": 22577,
-          "shorts_subs": 22,
-          "politic_views": 2888,
+          "shorts_subs": 23,
+          "politic_views": 2890,
           "politic_subs": 11,
           "imperios_views": 2787,
           "imperios_subs": 7,
-          "explained_en_views": 2545,
+          "explained_en_views": 2549,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
       "avg_curiosidades_short_views": 470.4,
-      "avg_politic_short_views": 98.6,
+      "avg_politic_short_views": 98.7,
       "avg_politic_long_views": 7.0,
       "videos_over_1k": 8,
       "pending_curiosidades": 14,
@@ -1279,7 +1279,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2545 v) e Imperios (2787 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2549 v) e Imperios (2787 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1324,7 +1324,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2545 v) e Imperios (2787 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2549 v) e Imperios (2787 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
