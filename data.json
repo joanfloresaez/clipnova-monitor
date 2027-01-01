@@ -1,12 +1,12 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2027-01-01T11:04:58+00:00",
+  "generated_at": "2027-01-01T12:32:09+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 44,
-    "views": 30995,
-    "videos": 151,
+    "views": 31000,
+    "videos": 152,
     "best_tier1_pct": 13.31,
     "best_tier2_pct": 2.16,
     "daily_quota": 7
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 24,
-      "views": 22676,
-      "videos_count": 49,
-      "shorts_count": 28,
+      "views": 22681,
+      "videos_count": 50,
+      "shorts_count": 29,
       "long_count": 21,
-      "uploads_90d": 49,
-      "shorts_views_90d": 7009,
+      "uploads_90d": 50,
+      "shorts_views_90d": 7014,
       "watch_hours_est_365d": 76.9,
       "total_likes": 325,
       "total_comments": 0,
-      "avg_views_per_video": 462.8,
+      "avg_views_per_video": 453.6,
       "like_rate_pct": 1.43,
       "monetization": {
         "tier1_fan_funding": {
@@ -175,12 +175,31 @@
   ],
   "videos": [
     {
+      "video_id": "-vzpWCgSX80",
+      "channel_key": "shorts",
+      "channel_title": "ClipNova Shorts",
+      "title": "¿Por qué evolucionaron nuestras cejas?",
+      "published_at": "2027-01-01T12:31:41Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_seconds": 43,
+      "format": "Short",
+      "like_rate_pct": 0.0,
+      "thumbnail": "https://i.ytimg.com/vi/-vzpWCgSX80/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/-vzpWCgSX80",
+      "audit_score": 100,
+      "vision_score": 89,
+      "visual_engine": "toon_ink",
+      "voice": "hf_salome_narrativa"
+    },
+    {
       "video_id": "rysO1j9NkoU",
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las burbujas forman hexágonos perfectos?",
       "published_at": "2027-01-01T01:34:38Z",
-      "views": 23,
+      "views": 25,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 42,
@@ -313,12 +332,12 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué el papel aluminio tiene una cara brillante?",
       "published_at": "2026-12-31T12:34:23Z",
-      "views": 51,
+      "views": 54,
       "likes": 1,
       "comments": 0,
       "duration_seconds": 42,
       "format": "Short",
-      "like_rate_pct": 2.0,
+      "like_rate_pct": 1.9,
       "thumbnail": "https://i.ytimg.com/vi/oh47YxX0Suo/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/oh47YxX0Suo",
       "audit_score": 100,
@@ -1104,29 +1123,10 @@
       "vision_score": null,
       "visual_engine": "",
       "voice": ""
-    },
-    {
-      "video_id": "pMoPLPsJQTI",
-      "channel_key": "explained_en",
-      "channel_title": "NovaExplained",
-      "title": "Why Are School Buses This Exact Yellow?",
-      "published_at": "2026-12-24T14:32:13Z",
-      "views": 111,
-      "likes": 7,
-      "comments": 0,
-      "duration_seconds": 53,
-      "format": "Short",
-      "like_rate_pct": 6.3,
-      "thumbnail": "https://i.ytimg.com/vi/pMoPLPsJQTI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/pMoPLPsJQTI",
-      "audit_score": null,
-      "vision_score": null,
-      "visual_engine": "",
-      "voice": ""
     }
   ],
   "growth_plan": {
-    "updated_at": "2027-01-01T11:04:58+00:00",
+    "updated_at": "2027-01-01T12:32:09+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 7,
-      "views_per_day": 1073.7,
+      "views_per_day": 1074.0,
       "subs_per_week": 11.5,
       "history_tail": [
         {
@@ -1226,11 +1226,11 @@
         },
         {
           "date": "2027-01-01",
-          "ts": "2027-01-01T11:04:58+00:00",
+          "ts": "2027-01-01T12:32:09+00:00",
           "subscribers": 44,
-          "views": 30995,
-          "videos": 151,
-          "shorts_views": 22676,
+          "views": 31000,
+          "videos": 152,
+          "shorts_views": 22681,
           "shorts_subs": 24,
           "politic_views": 2923,
           "politic_subs": 11,
@@ -1242,11 +1242,11 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 462.8,
+      "avg_curiosidades_short_views": 453.6,
       "avg_politic_short_views": 99.4,
       "avg_politic_long_views": 7.4,
       "videos_over_1k": 8,
-      "pending_curiosidades": 13,
+      "pending_curiosidades": 12,
       "pending_politica": 1,
       "pending_imperios": 7,
       "pending_english": 16,
@@ -1301,7 +1301,7 @@
         "status": "En prueba",
         "priority": "Alta",
         "category": "Conversión a Suscriptores",
-        "title": "Shorts promedian 463 vistas: CTA hablado + rotación de 16 voces activos",
+        "title": "Shorts promedian 454 vistas: CTA hablado + rotación de 16 voces activos",
         "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
       },
       {
@@ -1346,7 +1346,7 @@
       "status": "En prueba",
       "priority": "Alta",
       "category": "Conversión a Suscriptores",
-      "title": "Shorts promedian 463 vistas: CTA hablado + rotación de 16 voces activos",
+      "title": "Shorts promedian 454 vistas: CTA hablado + rotación de 16 voces activos",
       "detail": "El cierre hablado ('¿Conocías este dato? Comenta abajo y suscríbete') y la rotación anti-repetición de las 16 voces Higgsfield ya operan en todos los slots. Acción manual de 1 min/día: fija un comentario con pregunta en el Short top del día para duplicar comentarios."
     },
     {
@@ -1500,12 +1500,6 @@
     {
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
-      "topic": "La razón por la cual las cejas humanas evolucionaron para expresar emociones complejas",
-      "format": "9:16"
-    },
-    {
-      "channel": "ClipNova Shorts",
-      "channel_key": "shorts",
       "topic": "Por qué el sonido del mar en una caracola es en realidad el eco de tu propio flujo sanguíneo",
       "format": "9:16"
     },
@@ -1525,6 +1519,12 @@
       "channel": "ClipNova Shorts",
       "channel_key": "shorts",
       "topic": "La razón científica por la que las cebollas hacen llorar y cómo evitarlo con frío",
+      "format": "9:16"
+    },
+    {
+      "channel": "ClipNova Shorts",
+      "channel_key": "shorts",
+      "topic": "Por qué las palomas asienten con la cabeza para enfocar su visión en movimiento",
       "format": "9:16"
     },
     {
