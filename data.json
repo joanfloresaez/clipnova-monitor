@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2027-01-01T07:39:40+00:00",
+  "generated_at": "2027-01-01T09:11:06+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 44,
-    "views": 30979,
+    "views": 30989,
     "videos": 151,
     "best_tier1_pct": 13.31,
     "best_tier2_pct": 2.16,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 24,
-      "views": 22670,
+      "views": 22676,
       "videos_count": 49,
       "shorts_count": 28,
       "long_count": 21,
       "uploads_90d": 49,
-      "shorts_views_90d": 7003,
+      "shorts_views_90d": 7009,
       "watch_hours_est_365d": 76.9,
       "total_likes": 325,
       "total_comments": 0,
-      "avg_views_per_video": 462.7,
+      "avg_views_per_video": 462.8,
       "like_rate_pct": 1.43,
       "monetization": {
         "tier1_fan_funding": {
@@ -58,7 +58,7 @@
       "title": "Clipnova politic",
       "channel_id": "UCJbnvLW_QFwH3U2isYCsd5w",
       "subscribers": 11,
-      "views": 2920,
+      "views": 2922,
       "videos_count": 47,
       "shorts_count": 14,
       "long_count": 33,
@@ -67,7 +67,7 @@
       "watch_hours_est_365d": 30.7,
       "total_likes": 51,
       "total_comments": 5,
-      "avg_views_per_video": 62.1,
+      "avg_views_per_video": 62.2,
       "like_rate_pct": 1.75,
       "monetization": {
         "tier1_fan_funding": {
@@ -138,17 +138,17 @@
       "title": "NovaExplained",
       "channel_id": "UCu40rJfxBrpttAnO7NN6a8w",
       "subscribers": 2,
-      "views": 2585,
+      "views": 2587,
       "videos_count": 32,
       "shorts_count": 23,
       "long_count": 9,
       "uploads_90d": 32,
-      "shorts_views_90d": 1653,
+      "shorts_views_90d": 1655,
       "watch_hours_est_365d": 5.9,
       "total_likes": 34,
       "total_comments": 1,
       "avg_views_per_video": 80.8,
-      "like_rate_pct": 1.32,
+      "like_rate_pct": 1.31,
       "monetization": {
         "tier1_fan_funding": {
           "overall_pct": 10.27,
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué las burbujas forman hexágonos perfectos?",
       "published_at": "2027-01-01T01:34:38Z",
-      "views": 18,
+      "views": 24,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 42,
@@ -218,7 +218,7 @@
       "channel_title": "Clipnova politic",
       "title": "Europa cambia gas ruso por dependencia de EE.UU. y Catar",
       "published_at": "2026-12-31T22:38:45Z",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 259,
@@ -237,7 +237,7 @@
       "channel_title": "NovaExplained",
       "title": "Why Are Shipping Containers Wavy?",
       "published_at": "2026-12-31T20:28:05Z",
-      "views": 32,
+      "views": 34,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 48,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2027-01-01T07:39:40+00:00",
+    "updated_at": "2027-01-01T09:11:06+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 7,
-      "views_per_day": 1073.0,
+      "views_per_day": 1073.5,
       "subs_per_week": 11.5,
       "history_tail": [
         {
@@ -1226,25 +1226,25 @@
         },
         {
           "date": "2027-01-01",
-          "ts": "2027-01-01T07:39:40+00:00",
+          "ts": "2027-01-01T09:11:06+00:00",
           "subscribers": 44,
-          "views": 30979,
+          "views": 30989,
           "videos": 151,
-          "shorts_views": 22670,
+          "shorts_views": 22676,
           "shorts_subs": 24,
-          "politic_views": 2920,
+          "politic_views": 2922,
           "politic_subs": 11,
           "imperios_views": 2804,
           "imperios_subs": 7,
-          "explained_en_views": 2585,
+          "explained_en_views": 2587,
           "explained_en_subs": 2
         }
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 462.7,
-      "avg_politic_short_views": 99.3,
-      "avg_politic_long_views": 7.3,
+      "avg_curiosidades_short_views": 462.8,
+      "avg_politic_short_views": 99.4,
+      "avg_politic_long_views": 7.4,
       "videos_over_1k": 8,
       "pending_curiosidades": 13,
       "pending_politica": 1,
@@ -1294,7 +1294,7 @@
         "status": "En prueba",
         "priority": "Fuerte",
         "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-        "title": "4 canales activos en nube · NovaExplained EN (2585 v) e Imperios (2804 v) despegando",
+        "title": "4 canales activos en nube · NovaExplained EN (2587 v) e Imperios (2804 v) despegando",
         "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
       },
       {
@@ -1339,7 +1339,7 @@
       "status": "En prueba",
       "priority": "Fuerte",
       "category": "A/B Multi-Motor (Toon-Ink vs Macro Doc)",
-      "title": "4 canales activos en nube · NovaExplained EN (2585 v) e Imperios (2804 v) despegando",
+      "title": "4 canales activos en nube · NovaExplained EN (2587 v) e Imperios (2804 v) despegando",
       "detail": "Ya rotan en automático Toon-Ink 3D Explainer, Macro Chiaroscuro Doc y Clásico ClipNova en 7 videos/día. En 7 días compararemos retención y vistas promedio por motor para asignar más slots al ganador de cada canal."
     },
     {
