@@ -1,11 +1,11 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2027-01-01T13:22:33+00:00",
+  "generated_at": "2027-01-01T15:08:25+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 44,
-    "views": 31000,
+    "views": 31003,
     "videos": 152,
     "best_tier1_pct": 13.31,
     "best_tier2_pct": 2.16,
@@ -18,16 +18,16 @@
       "title": "ClipNova Shorts",
       "channel_id": "UCwSNBH9Pf1uuD30nx1K9pYw",
       "subscribers": 24,
-      "views": 22681,
+      "views": 22684,
       "videos_count": 50,
       "shorts_count": 29,
       "long_count": 21,
       "uploads_90d": 50,
-      "shorts_views_90d": 7014,
+      "shorts_views_90d": 7017,
       "watch_hours_est_365d": 76.9,
       "total_likes": 325,
       "total_comments": 0,
-      "avg_views_per_video": 453.6,
+      "avg_views_per_video": 453.7,
       "like_rate_pct": 1.43,
       "monetization": {
         "tier1_fan_funding": {
@@ -180,7 +180,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué evolucionaron nuestras cejas?",
       "published_at": "2027-01-01T12:32:10Z",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "duration_seconds": 43,
@@ -655,7 +655,7 @@
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué tu taza cambia el sabor del café?",
       "published_at": "2026-12-28T01:36:17Z",
-      "views": 197,
+      "views": 198,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 31,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2027-01-01T13:22:33+00:00",
+    "updated_at": "2027-01-01T15:08:25+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1135,7 +1135,7 @@
     },
     "velocity": {
       "days_tracked": 7,
-      "views_per_day": 1074.0,
+      "views_per_day": 1074.1,
       "subs_per_week": 11.5,
       "history_tail": [
         {
@@ -1226,11 +1226,11 @@
         },
         {
           "date": "2027-01-01",
-          "ts": "2027-01-01T13:22:33+00:00",
+          "ts": "2027-01-01T15:08:25+00:00",
           "subscribers": 44,
-          "views": 31000,
+          "views": 31003,
           "videos": 152,
-          "shorts_views": 22681,
+          "shorts_views": 22684,
           "shorts_subs": 24,
           "politic_views": 2923,
           "politic_subs": 11,
@@ -1242,7 +1242,7 @@
       ]
     },
     "diagnostics": {
-      "avg_curiosidades_short_views": 453.6,
+      "avg_curiosidades_short_views": 453.7,
       "avg_politic_short_views": 99.4,
       "avg_politic_long_views": 7.4,
       "videos_over_1k": 8,
