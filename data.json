@@ -1,7 +1,7 @@
 {
   "app_name": "ClipNova Monitor",
   "version": "8.4.0",
-  "generated_at": "2027-01-01T12:32:09+00:00",
+  "generated_at": "2027-01-01T13:22:33+00:00",
   "timezone": "America/Santiago",
   "totals": {
     "subscribers": 44,
@@ -179,7 +179,7 @@
       "channel_key": "shorts",
       "channel_title": "ClipNova Shorts",
       "title": "¿Por qué evolucionaron nuestras cejas?",
-      "published_at": "2027-01-01T12:31:41Z",
+      "published_at": "2027-01-01T12:32:10Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -1126,7 +1126,7 @@
     }
   ],
   "growth_plan": {
-    "updated_at": "2027-01-01T12:32:09+00:00",
+    "updated_at": "2027-01-01T13:22:33+00:00",
     "phase": {
       "id": "fase_1_traccion",
       "label": "Fase 1 · Tracción Multi-Motor v8.3 ($0 USD/mes)",
@@ -1226,7 +1226,7 @@
         },
         {
           "date": "2027-01-01",
-          "ts": "2027-01-01T12:32:09+00:00",
+          "ts": "2027-01-01T13:22:33+00:00",
           "subscribers": 44,
           "views": 31000,
           "videos": 152,
